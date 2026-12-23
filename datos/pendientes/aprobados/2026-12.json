@@ -1,120 +1,255 @@
 [
   {
-    "slug": "fundacion-integra-2026-12-12",
-    "organizacion": "Fundación Integra",
-    "sector": "Educación",
-    "fecha": "2026-12-12",
-    "fecha_incidente": "2026-11-27",
+    "slug": "latam-airlines-2026-12-15",
+    "organizacion": "LATAM Airlines",
+    "sector": "Transporte",
+    "fecha": "2026-12-15",
+    "fecha_incidente": "2026-12-14",
     "tipo": "otro",
-    "estado": "confirmado",
-    "titulo": "Fundación Integra confirma ciberataque que afecta sus plataformas y el pago de sueldos",
-    "resumen": "Fundación Integra confirmó un incidente de ciberseguridad ocurrido el 27 de noviembre que afecta sus plataformas digitales. Según T13, la situación generó dificultades para pagar las remuneraciones de diciembre.",
-    "detalle": "Fundación Integra, red de jardines infantiles vinculada al Ministerio de Educación, confirmó en un comunicado citado por T13 que sufrió un incidente de ciberseguridad el 27 de noviembre de 2026. La institución dijo estar desplegando medidas para enfrentar sus consecuencias y recuperar el funcionamiento de sus plataformas.\n\nSegún T13, organizaciones sindicales advirtieron que el incidente complicaba el pago de las remuneraciones de diciembre. La fundación respondió que realiza «los máximos esfuerzos humanos y técnicos» para cumplir con sus obligaciones laborales.\n\nEl 13 de diciembre, T13 informó que el sitio web institucional seguía sin funcionar con normalidad. Al 22 de diciembre, integra.cl aún mostraba un aviso de inconvenientes técnicos y ofrecía canales alternativos de atención.\n\nEn las declaraciones recogidas por T13, la fundación no precisa el tipo de ataque ni qué sistemas fueron alcanzados, y tampoco confirma ni descarta una exposición de datos personales.",
-    "datos_expuestos": "La fundación no ha informado públicamente, en las fuentes revisadas, si hubo datos personales expuestos.",
+    "estado": "por_confirmar",
+    "titulo": "Caída de los canales digitales de LATAM: la empresa no explicó la causa",
+    "resumen": "Entre el 14 y el 18 de diciembre de 2026, el sitio web y la aplicación de LATAM Airlines presentaron intermitencias que dejaron sin servicio la compra de pasajes, el check-in en línea y LATAM Pass en Chile, Perú, Colombia y Brasil. La compañía no informó la causa y algunos medios especializados plantearon la posibilidad de un ciberataque, sin confirmación.",
+    "detalle": "Según Diario Financiero y BioBioChile, el 15 de diciembre de 2026 el sitio web y la aplicación móvil de LATAM Airlines estaban fuera de servicio. En su propio aviso en el sitio, citado por BioBioChile, la aerolínea señalaba que la compra de pasajes, los canjes y los servicios de LATAM Pass no estaban disponibles. La empresa habló solo de «intermitencias en algunos de sus sistemas», recomendó llegar con más anticipación al aeropuerto y hacer el check-in en los mostradores, y habilitó atención por WhatsApp, según los mismos medios y Pauta.\n\nDe acuerdo con el medio especializado El Aéreo, durante el martes 15 algunos medios informaron la posibilidad de un ciberataque, «sin tener claridad si los problemas estaban asociados a esta amenaza»; el mismo artículo subraya que LATAM no precisó el origen de las fallas. Ni Diario Financiero ni BioBioChile mencionan un ciberataque o un incidente de seguridad.\n\nSegún el boletín NewsChu del 20 de diciembre, que cita un comunicado de la aerolínea del 18 de diciembre, las intermitencias se extendieron entre el 14 y el 18 de diciembre, los vuelos no se vieron afectados y la compañía informó el restablecimiento de sus sistemas críticos. Hasta el cierre de esta búsqueda no hay información oficial sobre la causa ni sobre afectación de datos de pasajeros.",
+    "datos_expuestos": "No hay reportes de datos expuestos. Según el comunicado de la aerolínea citado por NewsChu, las interrupciones no comprometieron la seguridad de las operaciones ni las cuentas, millas y beneficios de LATAM Pass.",
     "afectados": null,
-    "respuesta": "Confirmó el incidente, inició una investigación interna y dijo haber implementado medidas adicionales para reforzar sus protocolos preventivos. En su sitio web indica que trabaja para restablecer el sistema «a la brevedad».",
+    "respuesta": "LATAM reconoció públicamente las intermitencias, derivó la atención a mostradores y WhatsApp, pidió disculpas por los inconvenientes y, según su comunicado del 18 de diciembre citado por NewsChu, informó el restablecimiento de sus sistemas críticos sin entregar detalles técnicos ni explicar el origen de la falla.",
     "fuentes": [
       {
-        "tipo": "oficial",
-        "titulo": "Aviso de inconvenientes técnicos en el sitio web institucional",
-        "medio": "Fundación Integra",
-        "url": "https://www.integra.cl/",
+        "tipo": "prensa",
+        "titulo": "Latam Airlines reporta caída de su sitio web y app, pero dice que mantiene sus vuelos operando con normalidad",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/empresas/industria/latam-airlines-reporta-caida-de-su-sitio-web-y-app-pero-mantiene-sus",
+        "fecha": "2026-12-15"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fallas en sistemas digitales de Latam Airlines complican gestión de servicios a pasajeros",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/fallas-en-sistemas-digitales-de-latam-airlines-complican-gestion-de-servicios-a-pasajeros.shtml",
+        "fecha": "2026-12-15"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "LATAM confirma problemas en sus plataformas y sugieren llegar con mayor anticipación al aeropuerto",
+        "medio": "Pauta",
+        "url": "https://www.pauta.cl/actualidad/2026/12/15/latam-confirma-problemas-en-sus-plataformas-y-sugieren-llegar-con-mayor-anticipacion-al-aeropuerto.html",
+        "fecha": "2026-12-15"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "LATAM completa un día de fallas tecnológicas que afectan sus plataformas y servicios digitales",
+        "medio": "El Aéreo",
+        "url": "https://elaereo.com/2026/12/latam-completa-un-dia-de-fallas-tecnologicas-que-afectan-sus-plataformas-y-servicios-digitales/",
         "fecha": null
       },
       {
+        "tipo": "otro",
+        "titulo": "Boletín Informativo [10] NewsChu",
+        "medio": "NewsChu (Substack)",
+        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-10",
+        "fecha": "2026-12-20"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "",
+    "notas": "Caso dudoso en cuanto a su naturaleza: ningún medio confirmó un ciberataque ni una brecha de datos, y LATAM solo habló de «intermitencias». La mención a un posible ciberataque viene de El Aéreo, que a su vez atribuye la hipótesis a «algunos medios» sin identificarlos; Diario Financiero, BioBioChile y Pauta no la recogen. Se incluye como por_confirmar por analogía con el caso de AFP Cuprum, pero puede tratarse de una falla técnica sin relación con seguridad: conviene revisar antes de publicar. No encontré el comunicado oficial del 18 de diciembre en el sitio de LATAM; la referencia proviene del boletín NewsChu, que lo cita. Revisar si LATAM Airlines tiene logo en static/logos/logos.tsv; si no, queda pendiente anotar fuente, licencia y autor."
+  },
+  {
+    "slug": "itau-2026-12-10",
+    "organizacion": "Banco Itaú Chile",
+    "sector": "Banca",
+    "fecha": "2026-12-10",
+    "fecha_incidente": "2026-12-07",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Itaú se querella por fraude de $1.046 millones con credenciales de una jefa de operaciones",
+    "resumen": "Banco Itaú presentó una querella por un fraude de $1.046.380.200 cometido el 7 de diciembre de 2026 en su sucursal de Las Condes. Según el escrito citado por la prensa, una cajera usó las credenciales de su jefa de operaciones para validar en la plataforma bancaria depósitos de cheques como si fueran efectivo, mientras un grupo de personas distraía al personal del mesón.",
+    "detalle": "Según la querella del banco reseñada por The Clinic y Enfoque Digital, la mañana del 7 de diciembre de 2026 un grupo coordinado se presentó en la sucursal de Las Condes de Banco Itaú. Cuatro personas provocaron un alboroto dejando caer monedas en el mesón de cajas, con el propósito aparente de distraer a los funcionarios, mientras se ingresaban dos operaciones de depósito a cuentas de empresas de servicios informáticos. En total se retiraron $1.046.380.200.\n\nLa clave del fraude, de acuerdo con el mismo relato, fue informática: la cajera habría ingresado las operaciones marcando los montos como efectivo y no como documentos, con lo que el dinero quedó acreditado de inmediato y sin la retención que corresponde al canje de cheques. Para autorizar operaciones de ese monto se requería un perfil superior, y según el banco la validación se hizo con las credenciales de la jefa de operaciones de la sucursal. Itaú señala en la querella que aún investiga cómo la funcionaria obtuvo esas claves.\n\nLa acción penal se presentó ante el 4° Juzgado de Garantía de Santiago contra tres personas, entre ellas la cajera, y vincula a dos empresas que recibieron los fondos. Según Enfoque Digital, la Fiscalía Local de Las Condes coordina las diligencias, con revisión de cámaras, registros de transacciones y seguimiento de los flujos de dinero posteriores. Revista Seguridad & Defensa agrega que los documentos presentados en el mesón habrían sido cheques clonados del banco BCI, dato que no aparece en las demás publicaciones revisadas.",
+    "datos_expuestos": "No hay antecedentes de datos personales de clientes expuestos. Lo comprometido fueron credenciales internas: las claves de la jefa de operaciones de la sucursal, usadas para autorizar las operaciones.",
+    "afectados": null,
+    "respuesta": "Banco Itaú presentó una querella criminal ante el 4° Juzgado de Garantía de Santiago contra tres personas y declaró que investiga cómo se obtuvieron las credenciales de la jefa de operaciones. Según Enfoque Digital, reforzó los protocolos de auditoría en sus sucursales. No ha emitido un comunicado público sobre el caso.",
+    "fuentes": [
+      {
         "tipo": "prensa",
-        "titulo": "Fundación Integra confirma ciberataque y dificultades en el pago de remuneraciones",
-        "medio": "T13",
-        "url": "https://www.t13.cl/videos/t13-central/fundacion-integra-confirma-ciberataque-y-dificultades-en-el-pago-de-remuneraciones-12-12-2026",
-        "fecha": "2026-12-12"
+        "titulo": "Un alboroto con monedas, una cajera imputada y dos empresas involucradas: el cinematográfico y millonario fraude a Banco Itaú en Las Condes",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2026/12/10/un-alboroto-con-monedas-una-cajera-imputada-y-dos-empresas-involucradas-el-cinematografico-y-millonario-fraude-a-banco-itau-en-las-condes/",
+        "fecha": "2026-12-10"
       },
       {
         "tipo": "prensa",
-        "titulo": "Su sitio web sigue sin funcionar: qué se sabe del ciberataque que afectó a Fundación Integra",
-        "medio": "T13",
-        "url": "https://www.t13.cl/noticia/nacional/su-sitio-web-sigue-sin-funcionar-se-sabe-del-ciberataque-afecto-fundacion-integ-13-12-2026",
-        "fecha": "2026-12-13"
+        "titulo": "Fraude millonario a Banco Itaú en Las Condes: cajera imputada y dos empresas vinculadas a maniobra con monedas",
+        "medio": "Enfoque Digital",
+        "url": "https://enfoquedigital.cl/fraude-millonario-a-banco-itau-en-las-condes-cajera-imputada-y-dos-empresas-vinculadas-a-maniobra-con-monedas/",
+        "fecha": "2026-12-10"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Caso fraude en Banco Itaú, las principales conclusiones y lecciones del incidente",
+        "medio": "Revista Seguridad & Defensa",
+        "url": "https://revistaseguridad.cl/2026/12/11/caso-fraude-en-banco-itau-las-principales-conclusiones-y-lecciones-del-incidente/",
+        "fecha": "2026-12-11"
       }
     ],
     "organismos": [
       {
-        "nombre": "Sindicatos de Fundación Integra",
-        "rol": "Advirtieron, según T13, dificultades para el pago de las remuneraciones de diciembre",
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella criminal del banco contra tres personas",
+        "confirmado": true
+      },
+      {
+        "nombre": "Fiscalía Local de Las Condes",
+        "rol": "Coordina las diligencias de la investigación, según Enfoque Digital",
+        "confirmado": false
+      },
+      {
+        "nombre": "BCI",
+        "rol": "Banco al que pertenecerían los cheques clonados presentados en el mesón, según Revista Seguridad & Defensa",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales de acceso de una jefa de operaciones de sucursal",
+        "confirmado": true,
+        "nota": "Según la querella del banco citada por The Clinic; Itaú dice investigar aún cómo se obtuvieron"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Verificar si Banco Itaú Chile ya tiene logo en static/logos/logos.tsv (existe la ficha itau-2024-07-09). Discrepancias y vacíos: (1) el monto $1.046.380.200 y el uso de las credenciales de la jefa de operaciones provienen de la querella citada por la prensa, no de un comunicado del banco, que no se ha pronunciado públicamente; (2) solo Revista Seguridad & Defensa menciona que los documentos eran cheques clonados de BCI y que la cajera actuó en complicidad: el resto habla de una cajera imputada sin precisar el origen de los cheques; (3) no se sabe cómo se obtuvieron las claves de la jefa de operaciones (¿entrega voluntaria, robo, mala práctica de resguardo?); (4) la URL de The Clinic devuelve 403 a lectores automáticos, el contenido se verificó por buscador y por la réplica de Enfoque Digital. Revisar si en enero hay formalización, para actualizar la ficha."
+  },
+  {
+    "slug": "gajardo-consultores-2026-12-04",
+    "organizacion": "Gajardo Consultores",
+    "sector": "Servicios profesionales",
+    "fecha": "2026-12-04",
+    "fecha_incidente": null,
+    "tipo": "ransomware",
+    "estado": "por_confirmar",
+    "titulo": "El grupo The Gentlemen reclama un ataque a la consultora Gajardo Consultores",
+    "resumen": "A comienzos de diciembre de 2026 el grupo de ransomware The Gentlemen incluyó a la consultora contable y tributaria chilena Gajardo Consultores en su sitio de filtraciones. La empresa no se ha pronunciado y no hay confirmación independiente del ataque.",
+    "detalle": "El boletín NewsChu del 5 de diciembre de 2026, del sitio especializado Security-CHU, informó que el grupo de ransomware The Gentlemen publicó a Gajardo Consultores (Chile) en su sitio de filtraciones. El boletín de la newsletter Me Filtraron correspondiente a la tercera semana de diciembre también registra a Gajardo Consultores como víctima reclamada por ese actor, junto con Fundación Integra.\n\nNinguna de las dos publicaciones entrega detalles sobre qué información habría sido sustraída, el volumen comprometido ni la fecha del ataque, y ambas se basan en el aviso del propio grupo criminal, no en una verificación independiente. The Gentlemen opera con doble extorsión: cifra archivos y amenaza con publicar la información robada.\n\nNo encontré pronunciamientos de la empresa ni cobertura de medios generales, ni registros de denuncias ante la Fiscalía, la PDI o la ANCI asociadas a este caso.",
+    "datos_expuestos": "No hay información pública sobre qué datos habrían sido sustraídos.",
+    "afectados": null,
+    "respuesta": "No se conocen declaraciones ni comunicados de la empresa.",
+    "fuentes": [
+      {
+        "tipo": "otro",
+        "titulo": "Boletín Informativo [8] NewsChu",
+        "medio": "NewsChu (Substack) / Security-CHU",
+        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-8",
+        "fecha": "2026-12-05"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Filtraciones de Diciembre",
+        "medio": "Me Filtraron",
+        "url": "https://news.mefiltraron.com/p/filtraciones-de-diciembre-43c",
+        "fecha": null
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "",
+    "notas": "Caso sostenido solo por dos newsletters especializadas que reportan la publicación del grupo criminal en su sitio de filtraciones; no hay confirmación de la empresa ni cobertura de medios generales. Si el criterio del registro es más estricto con este tipo de fuentes, correspondería descartarlo. Rastreadores de ransomware (que no uso como fuente) estiman el ataque el 2 de diciembre y el reclamo el 4 de diciembre; por eso `fecha_incidente` queda en null. Por el giro de la empresa (asesoría contable, tributaria y laboral a pymes, según los rastreadores) un ataque podría involucrar datos tributarios y laborales de terceros, pero eso no está verificado. Sin logo conocido: queda pendiente para revisión."
+  },
+  {
+    "actualiza": true,
+    "slug": "fundacion-integra-2026-12-12",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "resumen": "Fundación Integra confirmó un incidente de ciberseguridad ocurrido el 27 de noviembre de 2026 que afectó sus plataformas digitales y, según T13, dificultó el pago de las remuneraciones de diciembre. El grupo de ransomware WallStreet la incluyó en su sitio de filtraciones el 1 de diciembre y el 8 de diciembre publicó información que, según el sitio especializado Security-CHU, corresponde a nóminas, certificados y cédulas de identidad de personal y a documentación de jardines infantiles.",
+    "novedad": "El 1 de diciembre de 2026, el grupo de ransomware WallStreet incluyó a Fundación Integra en su sitio de filtraciones de la dark web y, al vencer su cuenta regresiva, el 8 de diciembre publicó la información que dice haber sustraído, según el sitio especializado Security-CHU. Ese medio estima el volumen en torno a 96 GB, con reservas sobre la cifra exacta, y describe material organizado por regiones y clasificado como de infraestructura, jurídico y pedagógico: nóminas de personal, certificados (de antecedentes, de título y de inhabilidades), cédulas de identidad de trabajadores e información de jardines infantiles. Según la misma publicación, hasta ese momento no se observaron datos de niños ni de apoderados.\n\nSecurity-CHU señala que la fundación emitió comunicados sobre la recuperación de sus sistemas, pero no se pronunció sobre la presencia de datos personales robados en la dark web. En su boletín del 20 de diciembre de 2026, el mismo autor indicaba que el sitio web institucional aún no había sido restablecido.",
+    "datos_expuestos": "Según Security-CHU, entre el material publicado hay nóminas de personal, cédulas de identidad de trabajadores, certificados de antecedentes, de título y de inhabilidades, y documentación de jardines infantiles por región. El mismo sitio indica que no observó datos de niños ni de apoderados.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque a Fundación Integra Chile: WallStreet publica datos de jardines infantiles y empleados",
+        "medio": "Security-CHU",
+        "url": "https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html",
+        "fecha": "2026-12-08"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Boletín Informativo [10] NewsChu",
+        "medio": "NewsChu (Substack)",
+        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-10",
+        "fecha": "2026-12-20"
+      }
+    ],
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "Nóminas de personal",
+        "confirmado": false,
+        "nota": "Según Security-CHU, que revisó la publicación del grupo WallStreet."
+      },
+      {
+        "dato": "Cédula de identidad de trabajadores",
+        "confirmado": false,
+        "nota": "Según Security-CHU."
+      },
+      {
+        "dato": "Certificados de antecedentes, de título y de inhabilidades",
+        "confirmado": false,
+        "nota": "Según Security-CHU."
+      },
+      {
+        "dato": "Documentación interna de jardines infantiles (infraestructura, jurídica y pedagógica)",
+        "confirmado": false,
+        "nota": "Según Security-CHU."
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "La atribución a WallStreet y el contenido publicado provienen de Security-CHU (medio especializado) a partir del sitio de filtraciones del grupo; la fundación no ha confirmado ni desmentido que haya datos personales publicados, por lo que los elementos de `datos` quedan como no confirmados. El tipo se cambia a ransomware por esta atribución. El volumen de 96 GB es una estimación del propio medio, que la plantea con signos de interrogación. No verifiqué por fuente oficial si el sitio web seguía caído después del 20 de diciembre."
+  },
+  {
+    "actualiza": true,
+    "slug": "anglo-american-los-bronces-2026-12-22",
+    "novedad": "El 23 de diciembre de 2026, tras la declaración como imputado del CEO global de Anglo American, Duncan Wanblad, ante la Fiscalía Metropolitana Oriente, el Ministerio Público confirmó que abrió una arista por el presunto ciberataque a la compañía. La fiscal especializada en medio ambiente Ana María Aldana señaló que las diligencias por ese hecho están a cargo de Cibercrimen, según recogieron El Desconcierto, Meganoticias y Radio Concierto.\n\nLa indagatoria por el presunto ciberataque corre en paralelo a la investigación principal por los derrames al río Mapocho y al estero San Francisco ocurridos el 25 y 27 de noviembre y el 18 de diciembre de 2026, en la que la Fiscalía trabaja con un equipo multidisciplinario. Al 23 de diciembre, la empresa seguía sin confirmar públicamente una filtración de datos o una vulneración de sus sistemas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Sin cautelares para CEO de Anglo American: Fiscalía indaga tres hechos y abre arista por presunto ciberataque",
+        "medio": "El Desconcierto",
+        "url": "https://eldesconcierto.cl/actualidad/sin-cautelares-ceo-anglo-american-fiscalia-indaga-tres-hechos-y-abre-arista-presunto-ciberataque-n5465191",
+        "fecha": "2026-12-23"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fiscalía revela nuevos detalles tras declaración del CEO de Anglo American: Investigan presunto ciberataque",
+        "medio": "Meganoticias",
+        "url": "https://www.meganoticias.cl/nacional/539348-fiscalia-revela-nuevos-detalles-tras-declaracion-de-ceo-de-anglo-american-duncan-wanblad-derrames-los-bronces-23-12-2026.html",
+        "fecha": "2026-12-23"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque, muerte de animales y derrames: las nuevas líneas de investigación que complican a Anglo American",
+        "medio": "Radio Concierto",
+        "url": "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american",
+        "fecha": "2026-12-23"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio Público (Fiscalía Metropolitana Oriente)",
+        "rol": "Abrió una arista por el presunto ciberataque, según declaró la fiscal Ana María Aldana el 23 de diciembre de 2026",
+        "confirmado": true
+      },
+      {
+        "nombre": "Cibercrimen",
+        "rol": "Tiene a su cargo las diligencias por el presunto ciberataque, según la fiscal Ana María Aldana",
         "confirmado": false
       }
     ],
     "datos": [],
-    "notas": "FECHA: se usa el 12-12, la nota de prensa más antigua que se encontró. El caso ya circulaba antes: el blog Security-Chu dice haber alertado el 1-12 y su boletín del 5-12 menciona un comunicado de Integra. Si se ubica ese comunicado con fecha, corresponde ajustar `fecha` y el slug. FUENTES: no se leyó el comunicado original, solo lo que cita T13. De la nota en video del 12-12 solo se pudo leer el titular y la bajada. El título de la fuente oficial es descriptivo, porque el aviso de integra.cl no tiene titular. TIPO: se puso «otro» porque ni Integra ni T13 hablan de ransomware. POSIBLE FILTRACIÓN: Security-Chu (https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html) afirma que el grupo de ransomware WallStreet publicó el 8-12 datos de la fundación, con documentos de personal (cédulas, certificados de antecedentes y de título, nóminas) e información de jardines por región, y que no vio datos de niños ni apoderados. No se encontró medio serio ni fuente oficial que lo confirme, por lo que quedó fuera del texto publicable. Si se confirma, habría que cambiar `tipo` a ransomware y completar `datos`. No se encontró mención a ANCI, Fiscalía ni PDI. OTRAS PISTAS NO INCLUIDAS: (1) Buda.com: brecha con datos de unas 190.000 personas en Chile, Colombia y Perú, comunicada el 26-11-2026; no está en el registro, pero queda fuera del rango de fechas. Conviene agregarla aparte: https://blog.buda.com/incidente-de-seguridad-nov-2026/ (visto solo en resultados de búsqueda, sin leer los artículos). (2) Gajardo Consultores: solo aparece reivindicado por el grupo The Gentlemen y en rastreadores de ransomware. (3) LATAM Airlines: caída de sitio y app desde el 14-12, sin causa informada ni ciberataque confirmado. (4) MiFonasa: supuesta falla de autenticación reportada por un investigador según el boletín NewsChu, sin confirmación en prensa u organismo oficial. (5) BioBioChile (15-12) informó tres intrusiones en empresas chilenas por la falla NemesIIS, sin nombrarlas. (6) Líder BCI: nota de LUN del 2-12 sobre estafas; no se pudo leer el cuerpo y no hay indicio de brecha propia. (7) T13 menciona un ataque a los SLEP en septiembre de 2026, que tampoco está en el registro y no se investigó. Las búsquedas en Reddit no devolvieron ningún hilo. Anglo American: no se encontraron novedades respecto de lo ya registrado."
-  },
-  {
-    "slug": "afp-cuprum-2026-12-11",
-    "organizacion": "AFP Cuprum",
-    "sector": "Previsión",
-    "fecha": "2026-12-11",
-    "fecha_incidente": null,
-    "tipo": "proveedor",
-    "estado": "por_confirmar",
-    "titulo": "AFP Cuprum: caída de canales digitales coincide con incidente de seguridad de su matriz",
-    "resumen": "El sitio web y el centro telefónico de AFP Cuprum estuvieron varios días sin servicio mientras su matriz estadounidense, Principal, enfrentaba un incidente de seguridad. La prensa plantea un posible vínculo, que no está confirmado oficialmente.",
-    "detalle": "BioBioChile informó el 11 de diciembre de 2026 que el sitio web y el centro de asesoría telefónica de AFP Cuprum estaban caídos. Según reclamos de usuarios citados por el medio, los problemas venían al menos desde el 7 de diciembre. Un aviso en el sitio decía que ambos canales no estaban disponibles temporalmente, sin explicar la causa.\n\nLa interrupción coincidió con un incidente en Principal Financial Group, matriz de la AFP. En un documento presentado ante la SEC, la compañía informó que el 2 de diciembre identificó actividad sospechosa en su entorno tecnológico y que desconectó algunos sistemas para proteger la información de sus clientes. También señaló que cree haber contenido esa actividad y que sigue investigando su alcance. El documento no menciona a Cuprum ni a Chile.\n\nBioBioChile planteó que la caída podría estar vinculada al incidente de la matriz. En las fuentes revisadas no hay una confirmación de Cuprum sobre ese vínculo.\n\nLa Superintendencia de Pensiones tomó conocimiento del caso el 9 de diciembre y ofició a la AFP para que entregara antecedentes, según BioBioChile y El Reporte Diario.\n\nRankia informó el 15 de diciembre que la portada del sitio y el acceso a la cuenta ya cargaban, y que no había confirmación de que las cuentas, los datos o los ahorros de los afiliados hubieran sido afectados.",
-    "datos_expuestos": "No hay confirmación de que se hayan expuesto datos de afiliados de Cuprum. Principal dice que aún investiga el alcance del incidente en sus sistemas.",
-    "afectados": null,
-    "respuesta": "Cuprum publicó un aviso de indisponibilidad temporal y, según Rankia, derivó los trámites a su aplicación, su WhatsApp oficial y sus sucursales. Principal informó el incidente a la SEC y, según la prensa, aseguró que los ahorros de pensiones están seguros.",
-    "fuentes": [
-      {
-        "tipo": "oficial",
-        "titulo": "Form 8-K, Item 8.01 Other Events",
-        "medio": "Principal Financial Group (SEC)",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001126328/000110465926136587/tm2631756d2_8k.htm",
-        "fecha": "2026-12-11"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "AFP Cuprum sufre caída de sitio web en medio de incidente de seguridad mundial de Principal, su matriz",
-        "medio": "BioBioChile",
-        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/por-que-se-cayo-el-sitio-de-afp-cuprum-interrupcion-podria-estar-ligada-a-incidente-en-eeuu.shtml",
-        "fecha": "2026-12-11"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Sitio web de AFP Cuprum lleva varios días caído: Se produce en medio de incidente de seguridad de su matriz estadounidense",
-        "medio": "Meganoticias",
-        "url": "https://www.meganoticias.cl/nacional/538484-sitio-web-afp-cuprum-caido-casi-una-semana-incidente-mundial-seguridad-matriz-estadounidense-principal-11-12-2026.html",
-        "fecha": "2026-12-11"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Sitio web de AFP Cuprum cumple casi una semana caído por incidente global",
-        "medio": "El Reporte Diario",
-        "url": "https://reportediario.cl/2026/12/12/sitio-web-de-afp-cuprum-cumple-casi-una-semana-caido-por-incidente-global-ch-c2ce992ca3165188",
-        "fecha": "2026-12-12"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "¿Tu AFP fue hackeada? Lo que se sabe del caso Cuprum y cómo revisar tus fondos",
-        "medio": "Rankia",
-        "url": "https://www.rankia.cl/noticias/afp/7590089-afp-fue-hackeada-que-sabe-caso-cuprum-como-revisar-tus-fondos",
-        "fecha": "2026-12-15"
-      }
-    ],
-    "organismos": [
-      {
-        "nombre": "Principal Financial Group",
-        "rol": "Matriz de la AFP; informó un incidente de seguridad en sus propios sistemas",
-        "confirmado": true
-      },
-      {
-        "nombre": "Superintendencia de Pensiones",
-        "rol": "Tomó conocimiento el 9 de diciembre y ofició a Cuprum para pedir antecedentes, según confirmó a El Reporte Diario",
-        "confirmado": true
-      },
-      {
-        "nombre": "SEC (Estados Unidos)",
-        "rol": "Recibió el formulario 8-K en que Principal informó el incidente",
-        "confirmado": true
-      }
-    ],
-    "datos": [],
-    "notas": "DECISIÓN EDITORIAL: el incidente de Principal está confirmado, pero que haya causado la caída de Cuprum es una inferencia de la prensa. BioBioChile dice que «podría» estar ligado; El Reporte Diario lo afirma con más fuerza, sin fuente oficial. Por eso queda «por_confirmar». Si el registro exige un ataque confirmado a la organización chilena, conviene esperar antes de publicarlo. FECHAS: el 2-12 es el día en que Principal detectó la actividad sospechosa, no una fecha confirmada para Cuprum, por eso `fecha_incidente` es null. El inicio de la caída el 7-12 proviene de reclamos de usuarios en redes citados por la prensa. SUPERINTENDENCIA: el oficio consta por la prensa; no se encontró un comunicado en spensiones.cl. AHORROS: la afirmación de que están seguros la atribuye la prensa a Principal y no aparece en el 8-K. ESTADO: al 22-12 la portada de cuprum.cl cargaba sin avisos del incidente; no se revisó el acceso a la cuenta ni se encontró un comunicado de restablecimiento. No se encontró pronunciamiento de la ANCI. El hackeo a Cuprum de marzo de 2019 es un caso distinto."
+    "notas": "La fiscal habla de «Cibercrimen» sin precisar si se refiere a la Brigada Investigadora del Cibercrimen de la PDI o a una unidad del Ministerio Público; conviene confirmarlo antes de publicar el nombre completo del organismo. Tampoco está claro si la arista investiga el presunto ciberataque como delito contra la empresa o si busca determinar el origen de los documentos difundidos en medio de la crisis ambiental por los derrames de Los Bronces. La empresa sigue sin confirmar filtración de datos."
   }
 ]
