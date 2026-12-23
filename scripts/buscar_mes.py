@@ -75,7 +75,11 @@ def existentes(mes):
     pendiente = PENDIENTES / f"{mes}.json"
     if pendiente.exists():
         for n in json.loads(pendiente.read_text(encoding="utf-8")):
-            lineas.append(f"- {n['slug']} | {n['organizacion']} | {n['fecha']} | {n['titulo']} (pendiente de revisión)")
+            if n.get("actualiza"):
+                # Las actualizaciones solo traen lo que cambia: ni organización ni fecha, salvo que cambien.
+                lineas.append(f"- {n['slug']} (actualización pendiente de revisión): {n.get('novedad', '')[:300]}")
+            else:
+                lineas.append(f"- {n['slug']} | {n['organizacion']} | {n['fecha']} | {n['titulo']} (pendiente de revisión)")
     return "\n".join(lineas) or "(ninguno)"
 
 

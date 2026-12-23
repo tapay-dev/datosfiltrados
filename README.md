@@ -137,7 +137,7 @@ Para publicar lo que encuentre:
 3. Corre `python3 scripts/aprobar.py AAAA-MM`: crea la migración siguiente en `migrations/` y archiva los pendientes.
 4. Vuelve a desplegar, o reinicia el servidor en local, para aplicarla.
 
-En `jobs/` están las unidades de systemd para ejecutar la búsqueda los lunes a las 09:00. Antes de instalarlas, ajusta `WorkingDirectory` en el `.service`.
+En `jobs/` están las unidades de systemd para ejecutar la búsqueda todos los días a las 15:00. Antes de instalarlas, ajusta `WorkingDirectory` en el `.service`.
 
 ```bash
 cp jobs/datosfiltrados-buscar.service jobs/datosfiltrados-buscar.timer ~/.config/systemd/user/
