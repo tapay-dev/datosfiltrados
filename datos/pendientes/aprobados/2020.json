@@ -1,0 +1,712 @@
+[
+  {
+    "slug": "carabineros-comisaria-virtual-2020-12-04",
+    "organizacion": "Carabineros de Chile (plataforma Comisaría Virtual)",
+    "sector": "Sector público",
+    "fecha": "2020-12-04",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "CPLT detecta divulgación masiva de RUT desde la plataforma Comisaría Virtual",
+    "resumen": "El 4 de diciembre de 2020 el Consejo para la Transparencia informó que, tras una fiscalización realizada entre abril y julio de 2020, detectó que la plataforma Comisaría Virtual de Carabineros divulgaba cientos de RUT de solicitantes de permisos temporales, junto con comuna, fechas, tipo de permiso y estado de la solicitud.",
+    "detalle": "Según el Consejo para la Transparencia, la fiscalización se hizo entre abril y julio de 2020 usando cuentas de usuario simuladas para pedir permisos temporales durante la pandemia. El organismo constató que la base de datos generada por la plataforma exponía cientos de RUT de personas naturales, además de información de empresas solicitantes, comunas, fechas de emisión, estados y tipos de autorización. El período auditado abarcó solicitudes de marzo a junio de 2020, cuando se registraron más de 33,7 millones de pedidos de permisos, de los cuales un 91% fue efectivamente emitido.\n\nEl CPLT advirtió que ese cruce de datos permitía inferir rutinas de las personas, como la frecuencia de compras o de visitas médicas. Su presidenta, Gloria de la Fuente, señaló que el acceso a datos personales no ocurre solo por hackeos, sino también por prácticas que favorecen su exposición, e insistió en la urgencia de la ley de protección de datos pendiente para contar con mecanismos de fiscalización y sanción.\n\nEntre sus recomendaciones, el Consejo pidió implementar políticas de privacidad claras, mejorar la protección de los datos personales e inscribir las bases de datos en el registro del Registro Civil, obligación que no se estaba cumpliendo. El 30 de noviembre de 2020 remitió recomendaciones actualizadas a los órganos de la Administración del Estado y reconoció que puede requerir información, pero no tiene facultades para sancionar.",
+    "datos_expuestos": "RUT de personas que solicitaron permisos temporales y salvoconductos, junto con comuna, tipo y estado del permiso y fecha de emisión, además de datos de empresas solicitantes; el cruce permitía inferir hábitos y rutinas.",
+    "afectados": null,
+    "respuesta": "No consta en las fuentes revisadas una respuesta pública de Carabineros. El CPLT emitió recomendaciones a los organismos del Estado y pidió avanzar en la ley de protección de datos personales.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "CPLT detectó divulgación masiva de RUT contenidos en base de datos de plataforma Comisaría Virtual",
+        "medio": "Consejo para la Transparencia",
+        "url": "https://www.consejotransparencia.cl/cplt-detecto-divulgacion-masiva-de-rut-contenidos-en-base-de-datos-de-plataforma-comisaria-virtual/",
+        "fecha": "2020-12-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CPLT muestra preocupación tras detectar entrega masiva de RUT desde Comisaría Virtual de Carabineros",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2020/12/04/1005779/CPLT-Carabineros-Filtracion.html",
+        "fecha": "2020-12-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Advierten «divulgación masiva» de datos personales desde Comisaría Virtual de Carabineros",
+        "medio": "TVU",
+        "url": "https://www.tvu.cl/prensa/2020/12/04/advierten-divulgacion-masiva-de-datos-personales-desde-comisaria-virtual-de-carabineros.html",
+        "fecha": "2020-12-04"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Consejo para la Transparencia (CPLT)",
+        "rol": "Fiscalizó la plataforma, detectó la divulgación masiva de RUT y emitió recomendaciones a los organismos del Estado",
+        "confirmado": true
+      },
+      {
+        "nombre": "Servicio de Registro Civil e Identificación",
+        "rol": "Registro donde debían inscribirse las bases de datos, obligación que el CPLT constató incumplida",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "RUT",
+        "confirmado": true,
+        "nota": "Consta en la fiscalización del Consejo para la Transparencia"
+      },
+      {
+        "dato": "Comuna de la solicitud",
+        "confirmado": true,
+        "nota": "Según el CPLT"
+      },
+      {
+        "dato": "Tipo y estado del permiso solicitado",
+        "confirmado": true,
+        "nota": "Según el CPLT; permitía inferir rutinas como compras o visitas médicas"
+      },
+      {
+        "dato": "Fecha de emisión del permiso",
+        "confirmado": true,
+        "nota": "Según el CPLT"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No se trata de un ataque externo sino de una exposición de datos por diseño de la plataforma, detectada en una fiscalización oficial. El CPLT habla de «cientos de datos» sin entregar una cifra de personas afectadas, por lo que dejé `afectados` en null. No encontré respuesta pública de Carabineros ni del Ministerio del Interior; conviene buscarla antes de publicar. Falta revisar logo de Carabineros en static/logos/logos.tsv."
+  },
+  {
+    "slug": "cencosud-2020-11-14",
+    "organizacion": "Cencosud",
+    "sector": "Retail",
+    "fecha": "2020-11-14",
+    "fecha_incidente": "2020-11-13",
+    "tipo": "ransomware",
+    "estado": "por_confirmar",
+    "titulo": "Ransomware Egregor golpea a Cencosud y publica 38,8 GB; la empresa niega la filtración",
+    "resumen": "El 14 de noviembre de 2020 se conoció un ataque del ransomware Egregor contra Cencosud que afectó la operación de tiendas, sobre todo en Argentina, con una exigencia de rescate. El 24 de noviembre los atacantes publicaron 38,8 GB de archivos y especialistas verificaron que incluían datos de clientes y trabajadores de Chile y Argentina, mientras la compañía calificó las informaciones como falsas.",
+    "detalle": "Según Cooperativa, el ataque se conoció la noche del viernes 13 y el sábado 14 de noviembre de 2020 y fue atribuido al ransomware Egregor, que afectó principalmente a tiendas en Argentina pero tuvo alcance regional. El experto Germán Fernández planteó que los atacantes podrían haber ingresado a través del protocolo de escritorio remoto de Windows. Los responsables afirmaron haber descargado información sensible y amenazaron con publicarla si no se pagaba un rescate.\n\nEl 24 de noviembre, según BioBioChile y El Desconcierto, el grupo liberó un paquete de 38,8 GB de documentos. El asesor en ciberseguridad de la Fundación Datos Protegidos revisó el material y encontró planillas con nombres, números de documento, números de cliente y direcciones. Los archivos incluían listas de contacto, registros de asistencia, información de garantías, datos de tarjetas de crédito, causas laborales y contratos con proveedores de Chile y Argentina, con material fechado entre 2008 y 2019. BioBioChile precisó que entre los más de 34.000 registros de transacciones con tarjeta de tiendas argentinas no aparecían nombres, teléfonos ni direcciones asociados, lo que limitaba el riesgo de fraude con esos datos puntuales.\n\nCencosud no emitió un comunicado oficial. Consultada por BioBioChile, la empresa declinó comentar; su subgerenta de Asuntos Corporativos dijo a El Desconcierto que no comentaría «noticias que son falsas», restó valor a los hallazgos de los especialistas y negó interrupciones operativas. Los medios y organizaciones que cubrieron el caso destacaron que en Chile no existía entonces una obligación legal de notificar brechas de datos.",
+    "datos_expuestos": "Según Fundación Datos Protegidos y BioBioChile, los archivos publicados incluían nombres, números de documento, números de cliente y direcciones en planillas, además de registros de transacciones con tarjetas de crédito de tiendas en Argentina, documentos laborales y contratos con proveedores.",
+    "afectados": null,
+    "respuesta": "La compañía no entregó un comunicado oficial: declinó comentar ante BioBioChile y, a través de su subgerenta de Asuntos Corporativos, calificó las informaciones como «noticias que son falsas» y negó interrupciones operativas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers atacan el sistema informático de Cencosud y piden rescate, según reportes",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/economia/retail/hackers-atacan-el-sistema-informatico-de-cencosud-y-piden-rescate-segun/2020-11-14/213916.html",
+        "fecha": "2020-11-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Lo que se sabe (y lo que no) de la filtración de datos que Cencosud se niega a reconocer",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2020/12/04/lo-que-se-sabe-y-lo-que-no-de-la-filtracion-de-datos-que-cencosud-se-niega-a-reconocer.shtml",
+        "fecha": "2020-12-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo a Cencosud: Fundación Datos Protegidos comprueba filtración que la compañía insiste en desmentir",
+        "medio": "El Desconcierto",
+        "url": "https://eldesconcierto.cl/2020/12/04/hackeo-a-cencosud-fundacion-datos-protegidos-comprueba-filtracion-de-datos-que-la-compania-insiste-en-desmentir",
+        "fecha": "2020-12-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Denuncian masivo hackeo a Cencosud en que habrían extraído datos de clientes",
+        "medio": "Chilevisión",
+        "url": "https://chilevision.cl/noticias/reportajes/cronicas/denuncian-masivo-hackeo-a-cencosud-en-que-habrian-extraido-datos-de",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Retail giant Cencosud hit by Egregor Ransomware attack, stores impacted",
+        "medio": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/retail-giant-cencosud-hit-by-egregor-ransomware-attack-stores-impacted/",
+        "fecha": "2020-11-14"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Fundación Datos Protegidos",
+        "rol": "Revisó el material publicado por los atacantes y verificó que contenía datos personales de clientes y trabajadores",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombre",
+        "confirmado": false,
+        "nota": "Según la revisión de Fundación Datos Protegidos citada por El Desconcierto"
+      },
+      {
+        "dato": "Número de documento de identidad",
+        "confirmado": false,
+        "nota": "Según Fundación Datos Protegidos"
+      },
+      {
+        "dato": "Dirección",
+        "confirmado": false,
+        "nota": "Según Fundación Datos Protegidos"
+      },
+      {
+        "dato": "Número de cliente",
+        "confirmado": false,
+        "nota": "Según Fundación Datos Protegidos"
+      },
+      {
+        "dato": "Datos de transacciones con tarjetas de crédito",
+        "confirmado": false,
+        "nota": "Según BioBioChile, más de 34.000 registros de tiendas en Argentina, sin nombres ni direcciones asociadas"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Estado dudoso: la regla del registro indica marcar «desmentido» cuando la organización niega, y una ejecutiva de Cencosud calificó las noticias como falsas, pero la empresa nunca emitió un comunicado oficial y la filtración fue verificada por terceros (Fundación Datos Protegidos, investigadores citados por BioBioChile y cobertura internacional). Lo dejé en «por_confirmar» para no dar por desmentido algo documentado; conviene revisar ese criterio. No consta intervención del SERNAC ni de otro organismo en 2020. La fecha del incidente (13 de noviembre) viene del relato de prensa, no de la empresa. Falta revisar logo de Cencosud en static/logos/logos.tsv."
+  },
+  {
+    "slug": "enel-chile-2020-10-30",
+    "organizacion": "Enel Chile",
+    "sector": "Energía",
+    "fecha": "2020-10-30",
+    "fecha_incidente": "2020-10-19",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Dos ciberataques a la red TI global de Enel inquietan al sector eléctrico chileno",
+    "resumen": "Diario Financiero reveló el 30 de octubre de 2020 que Enel sufrió ese año dos ciberataques a su red informática global, el 7 de junio y el 19 de octubre, este último con ransomware. La empresa afirmó que no hubo impacto en la continuidad del servicio y la SEC pidió antecedentes al Coordinador Eléctrico Nacional.",
+    "detalle": "Según Diario Financiero, el 7 de junio de 2020 un virus informático afectó la red ofimática (TI) de Enel a nivel mundial y bloqueó computadores conectados a la red corporativa, impactando sobre todo procesos de reporte y transmisión de información de ingreso manual. Las conexiones se restablecieron mediante protocolos de limpieza global.\n\nEl 19 de octubre de 2020 un ransomware atacó la red TI interna de Enel en varios países. La compañía señaló haber aislado rápidamente la red y sostuvo que «el ataque no tuvo ningún impacto en la continuidad operativa del servicio».\n\nEl 22 de octubre la Superintendencia de Electricidad y Combustibles (SEC) solicitó información al Coordinador Eléctrico Nacional sobre los procesos de detección, los protocolos de comunicación y las medidas adoptadas para resguardar la seguridad de los sistemas eléctricos del país, en un contexto de inquietud de las autoridades sectoriales por la exposición de la infraestructura crítica.",
+    "datos_expuestos": "No hay información pública sobre datos personales de clientes o trabajadores comprometidos: la empresa se refirió a su red ofimática y a la continuidad del servicio, sin mencionar exfiltración de información.",
+    "afectados": null,
+    "respuesta": "Enel reconoció ambos eventos, dijo haber aislado la red interna y restablecido las conexiones con protocolos de limpieza global, y afirmó que no hubo impacto en la continuidad operativa del servicio ni, en el caso de junio, más allá de procesos de reporte interno.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Los ciberataques contra Enel que inquietan a las autoridades del sector eléctrico",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/empresas/energia/los-ciberataques-contra-enel-que-inquietan-a-las-autoridades-del-sector",
+        "fecha": "2020-10-30"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Superintendencia de Electricidad y Combustibles (SEC)",
+        "rol": "Pidió el 22 de octubre de 2020 información al Coordinador Eléctrico sobre detección, protocolos y medidas de resguardo",
+        "confirmado": true
+      },
+      {
+        "nombre": "Coordinador Eléctrico Nacional",
+        "rol": "Requerido por la SEC para informar sobre los procesos de detección y los protocolos del sistema eléctrico",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Los ataques fueron a la red informática del grupo Enel a nivel global; la fuente chilena no precisa qué sistemas de Enel Chile se vieron afectados ni si hubo datos comprometidos en el país. Medios internacionales atribuyeron el ataque de octubre al ransomware Netwalker, pero no lo verifiqué en fuentes chilenas ni en comunicados de la compañía, por lo que no lo afirmo. Solo tengo una fuente chilena (DF). Falta revisar logo de Enel Chile en static/logos/logos.tsv."
+  },
+  {
+    "slug": "gobierno-digital-2020-10-14",
+    "organizacion": "División de Gobierno Digital (Segpres)",
+    "sector": "Sector público",
+    "fecha": "2020-10-14",
+    "fecha_incidente": "2020-10-08",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Gobierno confirma hackeo a Gobierno Digital y descarta filtración de ClaveÚnica",
+    "resumen": "En octubre de 2020 el Gobierno confirmó dos intromisiones en los servidores de la División de Gobierno Digital, dependiente de la Segpres, y denunció el caso por sabotaje informático. El atacante difundió archivos en redes sociales; el Gobierno sostuvo que no existe una base con contraseñas de ClaveÚnica y que están cifradas. La PDI detuvo el 21 de octubre a un ingeniero informático de 26 años.",
+    "detalle": "Según la versión del Gobierno recogida por BioBioChile, hubo dos eventos independientes: el jueves 8 de octubre un «defacement» del sitio de Gobierno Digital, catalogado como menor, y el viernes 9 un segundo acceso más grave detectado por el equipo de Ciberseguridad del Ministerio del Interior. Ese mismo 9 de octubre el presunto autor difundió por redes sociales, junto a terceros, archivos con descargas masivas de bases de datos de la plataforma. El caso se denunció ante la Fiscalía Metropolitana Centro Norte por sabotaje informático.\n\nEl jefe de la división, Carlos Gómez, afirmó que «no existe una base de datos donde estén las contraseñas de ClaveÚnica», que lo almacenado son códigos cifrados de los que no se obtiene la contraseña original y que no se encontró evidencia de acceso no autorizado a esa base. Expertos en ciberseguridad citados por El Mostrador sostuvieron, en cambio, que la vulneración fue de «carácter crítico» y que quedaron expuestos certificados, llaves privadas, tokens y credenciales de sistemas interconectados, afectando cuentas de hasta cinco millones de usuarios. Las cifras de información sustraída publicadas por la prensa y por analistas van desde 1,9 GB hasta 19 GB.\n\nLa Contraloría ofició a la división para que explicara lo ocurrido y senadores de oposición oficiaron a La Moneda pidiendo esclarecer las circunstancias del ataque. Según el Ministerio del Interior, 1,5 millones de personas cambiaron su ClaveÚnica tras el episodio. El 21 de octubre la Brigada Investigadora del Cibercrimen de la PDI detuvo en Limache a un ingeniero informático de 26 años, consultor en pruebas de penetración, y al día siguiente quedó en prisión preventiva; según la PDI, el ataque habría comenzado en agosto, casi un mes antes de la denuncia.",
+    "datos_expuestos": "Según expertos citados por El Mostrador, quedaron expuestas credenciales y llaves de sistemas estatales interconectados (certificados, llaves privadas, tokens y claves de API), además de archivos con datos personales de usuarios de plataformas del Estado. El Gobierno descartó el acceso a la base de contraseñas de ClaveÚnica.",
+    "afectados": null,
+    "respuesta": "El Gobierno confirmó el acceso ilícito, denunció el caso ante la Fiscalía por sabotaje informático, sostuvo que las contraseñas de ClaveÚnica están cifradas y que no hay evidencia de acceso a esa base, recomendó a los usuarios cambiar su clave y aceleró el nombramiento de un nuevo coordinador de ciberseguridad.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Hackeo a Clave Única: demandan esclarecimiento de las circunstancias del ataque y sanciones a los responsables",
+        "medio": "Senado de Chile",
+        "url": "https://www.senado.cl/comunicaciones/noticias/hackeo-clave-unica-demandan-esclarecimiento-de-las-circunstancias-del",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers acceden a base de datos de Gobierno Digital y recomiendan actualizar Clave Única",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2020/10/14/hackers-acceden-a-base-de-datos-de-gobierno-digital-y-recomiendan-actualizar-clave-unica.shtml",
+        "fecha": "2020-10-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Gobierno Digital y hackeo a Clave Única: Hubo dos intromisiones, pero contraseñas están cifradas",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2020/10/15/gobierno-digital-y-hackeo-a-clave-unica-hubo-dos-intromisiones-pero-contrasenas-estan-cifradas.shtml",
+        "fecha": "2020-10-15"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Contraloría oficia a Gobierno Digital por ataque que pudo dejar expuestas las Claves Únicas",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2020/10/14/contraloria-oficia-a-gobierno-digital-por-ataque-que-pudo-dejar-expuestas-las-claves-unicas.shtml",
+        "fecha": "2020-10-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Vulneración de «carácter crítico»: expertos en ciberseguridad aseguran que hackeo a Gobierno Digital afectó a cuentas de 5 millones de usuarios",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/pais/2020/10/16/vulneracion-de-caracter-critico-expertos-en-ciberseguridad-aseguran-que-hackeo-a-gobierno-digital-afecto-a-cuentas-de-5-millones-de-usuarios/",
+        "fecha": "2020-10-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "En prisión queda imputado por hackeo a Gobierno Digital: Vulneración ocurrió casi un mes antes de la denuncia",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2020/10/22/1001488/Formalizacion-hackeo-Gobierno-Digital.html",
+        "fecha": "2020-10-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "PDI aseguró tener evidencia concluyente contra detenido por hackeo a Gobierno Digital",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2020/10/22/pdi-aseguro-tener-evidencia-concluyente-contra-detenido-por-hackeo-a-gobierno-digital.shtml",
+        "fecha": "2020-10-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "El ataque al corazón digital de La Moneda",
+        "medio": "Pauta",
+        "url": "https://www.pauta.cl/actualidad/2020/10/14/el-ataque-al-corazon-digital-de-la-moneda.html",
+        "fecha": "2020-10-14"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Fiscalía Metropolitana Centro Norte",
+        "rol": "Recibió la denuncia del Ejecutivo e investiga por sabotaje informático",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI, Brigada Investigadora del Cibercrimen",
+        "rol": "Realizó las diligencias y detuvo al imputado el 21 de octubre de 2020",
+        "confirmado": true
+      },
+      {
+        "nombre": "Contraloría General de la República",
+        "rol": "Ofició a la División de Gobierno Digital por el ataque",
+        "confirmado": true
+      },
+      {
+        "nombre": "Senado",
+        "rol": "Senadores de oposición oficiaron a La Moneda para esclarecer el ataque",
+        "confirmado": true
+      },
+      {
+        "nombre": "Equipo de Ciberseguridad del Ministerio del Interior",
+        "rol": "Detectó el segundo acceso, el más grave",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales y llaves de sistemas del Estado (certificados, llaves privadas, tokens y claves de API)",
+        "confirmado": false,
+        "nota": "Según expertos en ciberseguridad citados por El Mostrador"
+      },
+      {
+        "dato": "Datos personales de usuarios de plataformas estatales",
+        "confirmado": false,
+        "nota": "Según expertos citados por El Mostrador; el Gobierno descartó acceso a la base de ClaveÚnica"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Hay cifras discrepantes sobre el volumen sustraído (1,9 GB según parte de la prensa; 9 GB y 19 GB según analistas) y sobre el alcance (el Gobierno descarta acceso a ClaveÚnica, expertos hablan de cinco millones de cuentas). Los listados de plataformas supuestamente afectadas (Registro Civil, Comisaría Virtual, Extranjería, ChileAtiende) circularon en blogs especializados y no los pude verificar en fuentes oficiales, por lo que no los incluí. No verifiqué el desenlace judicial del imputado. Falta revisar logo (Gobierno Digital / Segpres) en static/logos/logos.tsv."
+  },
+  {
+    "slug": "bancoestado-2020-09-07",
+    "organizacion": "BancoEstado",
+    "sector": "Banca",
+    "fecha": "2020-09-07",
+    "fecha_incidente": "2020-09-05",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware obliga a BancoEstado a cerrar sus sucursales en todo el país",
+    "resumen": "El sábado 5 de septiembre de 2020 BancoEstado detectó un ransomware que cifró equipos de su red y lo obligó a mantener cerradas sus más de 500 sucursales el lunes 7, aunque los cajeros, el sitio y la app siguieron operando. El banco se querelló por sabotaje informático y dijo que no detectó vulneración de cuentas de clientes.",
+    "detalle": "Según la querella del banco reseñada por La Tercera, el incidente se detectó el sábado 5 de septiembre cuando un funcionario reportó que su computador mostraba un mensaje de archivos cifrados. El equipo inicial estaba en la sucursal de Bandera 60, en Santiago Centro, y expertos citados por la prensa apuntaron a un correo malicioso (phishing o spear phishing) como vector de entrada. El CSIRT de Gobierno y especialistas atribuyeron el ataque al ransomware Sodinokibi, del grupo REvil, y el organismo mantuvo una «alerta cibernética alta».\n\nEl banco desconectó equipos de la red e hizo respaldos priorizando la continuidad operativa. El lunes 7 de septiembre la red de más de 500 sucursales no abrió, mientras el sitio web, la banca en línea, las aplicaciones móviles y los cajeros automáticos siguieron funcionando. Las cifras de equipos afectados varían según la fuente entre unos 12.000 y 15.000.\n\nBancoEstado reportó el hecho a la CMF, que alertó al resto del sistema financiero y pidió a las instituciones revisar sus sistemas; el Banco Central activó protocolos de contingencia. La CMF inició además una supervisión in situ y, según El Mostrador, sostuvo que «no es descartable» que el malware hubiera estado infiltrado por más tiempo del informado por el banco. El banco presentó una querella por sabotaje informático y la Fiscalía, con la PDI, inició la investigación. La Comisión de Economía del Senado citó a la institución para conocer los detalles del ataque.",
+    "datos_expuestos": "El banco afirmó que lo extraído correspondía a programas y datos del sistema operativo, no a información personal de clientes, y que hasta ese momento no había detectado vulneración de cuentas ni del patrimonio de la institución, sin descartarlo a futuro.",
+    "afectados": null,
+    "respuesta": "BancoEstado desconectó los equipos afectados, mantuvo cerradas las sucursales mientras recuperaba sus sistemas, informó a la CMF, presentó una querella por sabotaje informático y aseguró que no hubo afectación de los fondos de sus más de 13 millones de clientes.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Comisión de Economía conoció detalles del ciberataque del BancoEstado",
+        "medio": "Senado de Chile",
+        "url": "https://www.senado.cl/comunicaciones/noticias/comision-de-economia-conocio-detalles-del-ciberataque-del-bancoestado",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "BancoEstado se querella por sabotaje informático y Fiscalía con la PDI inician investigación",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2020/09/07/997254/BancoEstado-ciberataque-clientes.html",
+        "fecha": "2020-09-07"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Querella de BancoEstado revela que el ciberataque primero se detectó en sucursal de Bandera en Santiago Centro",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso/noticia/querella-de-bancoestado-revela-que-el-ciberataque-inicio-en-sucursal-de-bandera-en-santiago-centro/IPQINN7EVRBHDHQEJJHNXT4O2U/",
+        "fecha": null
+      },
+      {
+        "tipo": "regulador",
+        "titulo": "Ciberataque: CMF solicita a instituciones financieras revisar sistemas y Banco Central activa protocolos de contingencia",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2020/09/07/997281/cmf-banco-estado.html",
+        "fecha": "2020-09-07"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CMF inició supervisión in situ en BancoEstado por ataque de ransomware y la estatal instruyó a sus ejecutivos a no conectarse a la red",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso/noticia/cmf-inicio-supervision-in-situ-en-bancoestado-por-ataque-de-ransomware-y-la-estatal-instruyo-a-sus-ejecutivos-a-no-conectarse-a-la-red/2QEL4J43HZF6BJ5ENWKRJAJXVQ/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque: CMF contradice versión del BancoEstado y asegura que «no es descartable» que el virus se haya infiltrado por más tiempo",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/2020/09/09/ciberataque-cmf-contradice-version-del-bancoestado-y-asegura-que-no-es-descartable-que-el-virus-se-haya-infiltrado-por-mas-tiempo/",
+        "fecha": "2020-09-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Banco Estado: Ransomware Sodinokibi sería el responsable del cierre de sucursales y CSIRT del Gobierno mantiene «Alerta Cibernética Alta»",
+        "medio": "TrendTIC",
+        "url": "https://www.trendtic.cl/2020/09/banco-estado-ransomware-sodinokibi-seria-el-responsable-del-cierre-de-sucursales-y-csirt-del-gobierno-mantiene-alerta-cibernetica-alta/",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Comisión para el Mercado Financiero (CMF)",
+        "rol": "Recibió el reporte del banco, alertó al sistema financiero, pidió revisar sistemas e inició una supervisión in situ",
+        "confirmado": true
+      },
+      {
+        "nombre": "Banco Central de Chile",
+        "rol": "Activó protocolos de contingencia y monitoreó el incidente junto a la CMF",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT de Gobierno",
+        "rol": "Mantuvo alerta cibernética alta y atribuyó el malware al ransomware Sodinokibi (REvil)",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Inició la investigación tras la querella del banco",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI",
+        "rol": "Realiza las diligencias de la investigación",
+        "confirmado": true
+      },
+      {
+        "nombre": "Comisión de Economía del Senado",
+        "rol": "Citó al banco para conocer los detalles del ciberataque",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Las cifras de equipos afectados varían entre 12.000, 14.000 y 15.000 según la fuente; la querella y el banco no entregaron una cifra única. La atribución a REvil/Sodinokibi proviene del CSIRT y de expertos, no de un comunicado del banco. No incluí `datos` porque el banco sostuvo que no se extrajo información personal de clientes; si se confirma lo contrario, corresponde actualizar. Revisar si BancoEstado ya tiene logo en static/logos/logos.tsv (existen fichas previas)."
+  },
+  {
+    "slug": "minsal-2020-05-11",
+    "organizacion": "Ministerio de Salud",
+    "sector": "Salud",
+    "fecha": "2020-05-11",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Minsal denuncia filtración de su base georreferenciada de casos de covid-19",
+    "resumen": "El 11 de mayo de 2020, tras la publicación por el medio Interferencia de mapas con la ubicación de casos de covid-19, el Ministerio de Salud anunció una denuncia por la filtración de su base georreferenciada reservada y advirtió riesgo de discriminación. El Consejo para la Transparencia pidió antecedentes y el INDH señaló que la publicación vulneraba el derecho a la privacidad.",
+    "detalle": "Interferencia publicó una serie de mapas construidos con una base de datos georreferenciada del Minsal, de acceso restringido, con casos positivos de covid-19 en comunas de la Región Metropolitana y un nivel de detalle que, según las organizaciones que analizaron el caso, permitía aproximarse a la calle de residencia. El medio señaló haber obtenido acceso limitado a esa información por distintas fuentes y haber trabajado con datos actualizados al 8 de mayo.\n\nEl 11 de mayo el ministerio anunció que denunciaría la filtración y advirtió sobre el «riesgo de discriminación y violencia» para las personas identificables. La subsecretaria de Salud Pública, Paula Daza, sostuvo inicialmente que la información correspondía a datos epidemiológicos públicos, pero el entonces ministro Jaime Mañalich reconoció después que se trataba de información reservada, usada para el trabajo con alcaldes, y confirmó que los datos eran efectivos.\n\nEl Consejo para la Transparencia recordó que los datos de salud de pacientes tienen especial protección y anunció que solicitaría antecedentes al Minsal. El 14 de mayo, el Consejo del INDH declaró que la publicación de datos georreferenciados de pacientes con covid-19 vulnera el derecho a la privacidad y a la protección de los datos personales, y organizaciones como Derechos Digitales cuestionaron públicamente la publicación.",
+    "datos_expuestos": "Ubicación georreferenciada del domicilio de personas con diagnóstico positivo de covid-19, es decir, datos de salud asociados a una localización precisa.",
+    "afectados": null,
+    "respuesta": "El Minsal anunció una denuncia por la filtración y advirtió riesgo de discriminación y violencia contra las personas afectadas; la subsecretaria Daza sostuvo primero que los datos eran públicos y el ministro Mañalich luego reconoció la filtración de información reservada y anunció una investigación administrativa.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "«Riesgo de discriminación y violencia»: Minsal denunciará filtración de mapa georreferenciado de casos positivos",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2020/05/11/985792/Minsal-denuncia-filtracion-mapa-georreferenciado.html",
+        "fecha": "2020-05-11"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CPLT recuerda que datos de pacientes tienen «especial protección» y solicitará al Minsal antecedentes tras filtración",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2020/05/11/985837/CPLT-Filtracion-Minsal.html",
+        "fecha": "2020-05-11"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Exclusivo: Estos son los mapas de contagio de Covid-19 que Mañalich mantiene en secreto",
+        "medio": "Interferencia",
+        "url": "https://interferencia.cl/articulos/exclusivo-estos-son-los-mapas-de-contagio-de-covid-19-que-manalich-mantiene-en-secreto",
+        "fecha": null
+      },
+      {
+        "tipo": "otro",
+        "titulo": "INDH indica que publicación de datos georreferenciados de pacientes con COVID-19 vulnera el derecho a la privacidad y a la protección de los datos personales",
+        "medio": "Diario Constitucional",
+        "url": "https://www.diarioconstitucional.cl/2020/05/14/indh-indica-que-publicacion-de-datos-georreferenciados-de-pacientes-con-covid19-vulnera-el-derecho-a-la-privacidad-y-a-la-proteccion-de-los-datos-personales/",
+        "fecha": "2020-05-14"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "¿Pero qué necesidad? La filtración de datos de salud del MINSAL no es una contribución a la transparencia en política pública",
+        "medio": "Derechos Digitales",
+        "url": "https://www.derechosdigitales.org/recursos/pero-que-necesidad-la-filtracion-de-datos-de-salud-del-minsal-no-es-una-contribucion-a-la-transparencia-en-politica-publica/",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Consejo para la Transparencia (CPLT)",
+        "rol": "Pidió antecedentes al Minsal y recordó la especial protección de los datos de salud",
+        "confirmado": true
+      },
+      {
+        "nombre": "Instituto Nacional de Derechos Humanos (INDH)",
+        "rol": "Su Consejo declaró que la publicación vulnera el derecho a la privacidad y a la protección de datos personales",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Destinatario de la denuncia anunciada por el ministerio",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Ubicación georreferenciada del domicilio de personas con covid-19",
+        "confirmado": true,
+        "nota": "El ministro Mañalich reconoció que la base reservada se filtró y que los datos eran efectivos"
+      },
+      {
+        "dato": "Estado de salud (diagnóstico positivo de covid-19)",
+        "confirmado": true,
+        "nota": "Reconocido por el Minsal al anunciar la denuncia"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Caso atípico: la difusión pública la hizo un medio de comunicación con datos reservados del propio ministerio, no un atacante. Queda por verificar si la denuncia anunciada se presentó efectivamente y en qué terminó la investigación administrativa; tampoco hay cifra de personas incluidas en la base. Conviene decidir en revisión si estos casos de filtración interna a la prensa entran en el registro. Falta revisar logo del Minsal en static/logos/logos.tsv.",
+    "sigla": "Minsal"
+  },
+  {
+    "slug": "seremi-salud-maule-2020-03-24",
+    "organizacion": "Seremi de Salud del Maule",
+    "sector": "Salud",
+    "fecha": "2020-03-24",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Filtran lista con datos de pacientes covid y personas en cuarentena del Maule",
+    "resumen": "En marzo de 2020 circuló por WhatsApp y redes sociales un listado bajo custodia de la Seremi de Salud del Maule con nombre, RUT, domicilio, correo y teléfono de personas contagiadas con covid-19 o en observación sanitaria. El intendente regional presentó una denuncia en la Fiscalía y la seremi anunció una investigación interna.",
+    "detalle": "Según Cooperativa y BioBioChile, el listado contenía nombres completos, RUT, domicilios, correos electrónicos y teléfonos de personas con covid-19 confirmado o bajo observación sanitaria en la Región del Maule, y fue difundido en grupos de WhatsApp y portales de Talca, llegando también por algunos minutos a redes sociales. Las personas afectadas superaban las cincuenta.\n\nLa planilla estaba bajo custodia de la Seremi de Salud del Maule y había sido elaborada para que inspectores regionales fiscalizaran el cumplimiento de las cuarentenas y el estado de salud de quienes estaban en observación. Según Cooperativa, también fue compartida con una cuenta de correo del Ejército.\n\nEl intendente Pablo Milad calificó el hecho como «repudiable» y lo denunció ante la Fiscalía Regional como una falta a la probidad administrativa. La seremi Marlenne Durán reconoció el carácter confidencial de los datos difundidos y anunció una investigación interna. En abril de 2020, BioBioChile informó que la seremi sería interrogada en el marco de la investigación penal.",
+    "datos_expuestos": "Nombre completo, RUT, domicilio, correo electrónico y teléfono de personas con covid-19 confirmado o en observación sanitaria, junto con su condición de salud, que es un dato sensible.",
+    "afectados": 50,
+    "respuesta": "La seremi Marlenne Durán reconoció que se difundieron datos confidenciales y anunció una investigación interna; el intendente regional presentó una denuncia ante la Fiscalía Regional del Maule por falta a la probidad administrativa.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Filtración de lista de pacientes positivos y en cuarentena por Covid-19 en el Maule llega a la justicia",
+        "medio": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/region-del-maule/filtracion-de-lista-de-pacientes-positivos-y-en-cuarentena-por-covid-19/2020-03-24/133118.html",
+        "fecha": "2020-03-24"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fiscalía investiga filtración de datos de pacientes con Covid-19 en región del Maule",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-del-maule/2020/03/24/fiscalia-investiga-filtracion-de-datos-de-pacientes-con-covid-19-en-region-del-maule.shtml",
+        "fecha": "2020-03-24"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Interrogarán a seremi de Salud del Maule tras filtración de listado con datos sensibles de pacientes",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-del-maule/2020/04/29/interrogaran-a-seremi-de-salud-del-maule-tras-filtracion-de-listado-con-datos-sensibles-de-pacientes.shtml",
+        "fecha": "2020-04-29"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Intendencia de la Región del Maule",
+        "rol": "Presentó la denuncia por falta a la probidad administrativa",
+        "confirmado": true
+      },
+      {
+        "nombre": "Fiscalía Regional del Maule",
+        "rol": "Recibió la denuncia e investiga la filtración",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ejército de Chile",
+        "rol": "Una cuenta de correo institucional del Ejército habría recibido el listado, según Cooperativa",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombre completo",
+        "confirmado": true,
+        "nota": "La seremi reconoció que se difundieron datos confidenciales de los pacientes"
+      },
+      {
+        "dato": "RUT",
+        "confirmado": true,
+        "nota": "Según el listado descrito por Cooperativa y BioBioChile"
+      },
+      {
+        "dato": "Domicilio",
+        "confirmado": true,
+        "nota": "Según el listado descrito por Cooperativa y BioBioChile"
+      },
+      {
+        "dato": "Teléfono",
+        "confirmado": true,
+        "nota": "Según el listado descrito por Cooperativa y BioBioChile"
+      },
+      {
+        "dato": "Correo electrónico",
+        "confirmado": true,
+        "nota": "Según el listado descrito por Cooperativa"
+      },
+      {
+        "dato": "Condición de salud (covid-19 positivo o en observación sanitaria)",
+        "confirmado": true,
+        "nota": "La seremi reconoció el carácter sensible de la información difundida"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No hay fecha exacta de la filtración: los medios indican que el listado circuló por WhatsApp en los días previos al 24 de marzo de 2020. La cifra de afectados («más de 50 personas») viene de la prensa y no de un documento oficial; se registró como 50 para no sobreestimar. No verifiqué el resultado final de la investigación penal ni del sumario interno. Falta revisar logo (Seremi de Salud del Maule / Ministerio de Salud) en static/logos/logos.tsv."
+  },
+  {
+    "slug": "minrel-2020-03-09",
+    "organizacion": "Ministerio de Relaciones Exteriores",
+    "sector": "Sector público",
+    "fecha": "2020-03-09",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "desmentido",
+    "titulo": "Gobierno descarta vulneración tras exponer correos y RUT de funcionarios de Cancillería",
+    "resumen": "El 9 de marzo de 2020 se difundió por Twitter un enlace con correos, supuestas contraseñas y RUT de funcionarios del Ministerio de Relaciones Exteriores, atribuido a un perfil que decía representar a un grupo de informáticos de Indonesia. El CSIRT de Gobierno respondió que se trataba de cuentas obsoletas y que los sistemas del ministerio no fueron afectados.",
+    "detalle": "Según OhMyGeek, el 9 de marzo de 2020 circuló en Twitter una URL con un listado de correos electrónicos, cadenas presentadas como contraseñas y números de RUT de trabajadores de la Cancillería. El perfil que lo difundió se atribuyó la intervención de una base de datos del ministerio y se presentó como un grupo de informáticos de Indonesia.\n\nEl CSIRT de Gobierno señaló que los usuarios correspondían a cuentas obsoletas del ministerio y que las contraseñas no coincidían con las políticas de seguridad institucionales, agregando que los sistemas informáticos del Minrel no fueron afectados. El propio medio constató que parte de la información llevaba más de diez años publicada en sitios oficiales y que lo presentado como contraseñas era en realidad información cifrada, aunque algunos de los correos y RUT correspondían a funcionarios vigentes.\n\nEl ministerio informó que, como medida preventiva, revisaría y analizaría sus sistemas informáticos.",
+    "datos_expuestos": "Correos institucionales y RUT de funcionarios, junto con cadenas presentadas como contraseñas que, según el medio que revisó el material, correspondían a información cifrada. Parte del listado llevaba más de una década publicado en sitios oficiales.",
+    "afectados": null,
+    "respuesta": "El CSIRT de Gobierno descartó afectación de los sistemas del ministerio y atribuyó los datos a cuentas obsoletas con contraseñas que no cumplían las políticas institucionales. El Minrel anunció una revisión preventiva de sus sistemas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Expusieron correos y contraseñas del Ministerio de Relaciones Exteriores y Gobierno sale a aclarar la situación",
+        "medio": "OhMyGeek",
+        "url": "https://ohmygeek.net/2020/03/09/hack-ministerio-de-relaciones-exteriores/",
+        "fecha": "2020-03-09"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "CSIRT de Gobierno",
+        "rol": "Descartó que los sistemas del ministerio hubieran sido afectados y atribuyó los datos a cuentas obsoletas",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Correo institucional de funcionarios",
+        "confirmado": false,
+        "nota": "Según OhMyGeek, que constató coincidencias con funcionarios vigentes"
+      },
+      {
+        "dato": "RUT de funcionarios",
+        "confirmado": false,
+        "nota": "Según OhMyGeek"
+      },
+      {
+        "dato": "Cadenas presentadas como contraseñas",
+        "confirmado": false,
+        "nota": "El CSIRT afirmó que no eran válidas; el medio concluyó que eran datos cifrados"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Solo encontré una fuente (OhMyGeek, medio especializado) que nombre al ministerio; no hallé cobertura en prensa general ni comunicado oficial publicado del Minrel o del CSIRT, por lo que conviene decidir en revisión si el caso cumple el estándar de fuentes del registro. La atribución a un grupo de Indonesia proviene del propio perfil que difundió el enlace. Falta revisar logo del ministerio en static/logos/logos.tsv."
+  },
+  {
+    "slug": "santander-2020-01-22",
+    "organizacion": "Banco Santander Chile",
+    "sector": "Banca",
+    "fecha": "2020-01-22",
+    "fecha_incidente": "2019-09-27",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Santander se querella por fraude de $470 millones a una cuenta empresa",
+    "resumen": "Banco Santander presentó en enero de 2020 una querella criminal por la sustracción de $470 millones desde la cuenta de un cliente empresa, ocurrida el 27 de septiembre de 2019. Según la querella, citada por Diario Financiero y Chócale, los autores superaron las tres capas de autenticación del portal y una funcionaria de sucursal entregó una tarjeta de coordenadas nueva a un desconocido pese al rechazo de la huella dactilar.",
+    "detalle": "Según la querella reseñada por Diario Financiero, la transferencia fraudulenta se hizo el 27 de septiembre de 2019 a las 12:17 horas desde la cuenta de un cliente empresa hacia otra cuenta del mismo banco. Para concretarla se usaron las tres medidas de seguridad del portal Office Banking: la contraseña, el código de la tarjeta de coordenadas («Superclave») y un código de seis dígitos enviado por SMS.\n\nEl banco plantea en la acción que la contraseña se habría obtenido mediante un fraude informático de tipo phishing o similar, y que para el código SMS los responsables habrían suplantado la identidad del cliente ante la compañía telefónica para conseguir una nueva SIM. Ese mismo 27 de septiembre, a las 10:14 horas, una funcionaria de la sucursal Agustinas entregó una tarjeta de coordenadas nueva a una persona que se hizo pasar por el apoderado de la empresa, pese a que el sistema de huella dactilar había arrojado un rechazo y sin seguir el protocolo de consultar al jefe de operaciones, según consigna Chócale a partir del mismo documento.\n\nEl banco alcanzó a retener $152 millones y restituyó al cliente los $318 millones restantes. La querella se presentó el 17 de enero de 2020 ante el 7º Juzgado de Garantía de Santiago y en ella el banco pidió que la PDI investigue el caso y que se interrogue a los propios funcionarios involucrados en la entrega de la tarjeta.",
+    "datos_expuestos": "Credenciales de banca empresa de un solo cliente: contraseña del portal Office Banking, tarjeta de coordenadas y código de verificación por SMS, además de la suplantación de identidad del apoderado ante la sucursal y, presuntamente, ante la compañía telefónica.",
+    "afectados": 1,
+    "respuesta": "El banco retuvo $152 millones, restituyó al cliente los $318 millones perdidos y presentó una querella criminal ante el 7º Juzgado de Garantía de Santiago, pidiendo diligencias de la PDI, incluido el interrogatorio de funcionarios de la sucursal Agustinas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Santander presenta querella criminal por fraude de $ 470 millones y solicita que la PDI indague el caso",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/mercados/banca-fintech/santander-presenta-querella-criminal-por-millonario-fraude-y-solicita",
+        "fecha": "2020-01-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Cómo robaron $470 millones de una cuenta del Banco Santander",
+        "medio": "Chócale",
+        "url": "https://chocale.cl/2020/01/robo-cuenta-empresa-banco-santander/",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "7º Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella del banco el 17 de enero de 2020",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI",
+        "rol": "El banco pidió su intervención para investigar el fraude",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Contraseña del portal de banca empresa (Office Banking)",
+        "confirmado": true,
+        "nota": "Según la querella del banco reseñada por Diario Financiero"
+      },
+      {
+        "dato": "Código de tarjeta de coordenadas (Superclave)",
+        "confirmado": true,
+        "nota": "Según la querella; la tarjeta fue entregada en sucursal a un tercero que suplantó al apoderado"
+      },
+      {
+        "dato": "Código de verificación enviado por SMS",
+        "confirmado": true,
+        "nota": "Según la querella, los autores habrían obtenido una SIM nueva suplantando al cliente"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "El hecho ocurrió en septiembre de 2019, pero se conoció públicamente con la querella de enero de 2020. No hay declaración pública de la compañía telefónica involucrada ni se identifica a la empresa cliente (tampoco corresponde publicarla). Es un fraude con credenciales de un único cliente empresa, no una filtración de bases de datos: conviene revisar si el cálculo automático de riesgo lo refleja. Revisar si Banco Santander Chile ya tiene logo en static/logos/logos.tsv (existe ficha previa santander-2024-05-14)."
+  }
+]

@@ -1,0 +1,861 @@
+[
+  {
+    "slug": "alma-2022-11-02",
+    "organizacion": "Observatorio ALMA (Atacama Large Millimeter/submillimeter Array)",
+    "sector": "Ciencia e investigación",
+    "fecha": "2022-11-02",
+    "fecha_incidente": "2022-10-29",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ciberataque obliga al Observatorio ALMA a suspender todas sus observaciones astronómicas",
+    "resumen": "El Observatorio ALMA informó que un ciberataque ocurrido la madrugada del 29 de octubre de 2022 afectó sus sistemas informáticos y lo obligó a detener todas las observaciones astronómicas y a bajar su sitio web. El observatorio dijo que la amenaza fue contenida y que no se comprometieron las antenas ni los datos científicos.",
+    "detalle": "Según el comunicado del observatorio recogido por BioBioChile, The Clinic y Radio Universidad de Chile el 2 de noviembre de 2022, el ataque se produjo durante la madrugada del sábado 29 de octubre y afectó los servidores informáticos de ALMA, lo que obligó a suspender todas las observaciones astronómicas y a dejar fuera de línea su sitio web público. El correo electrónico quedó funcionando de forma limitada.\n\nALMA sostuvo que la amenaza fue contenida y que un equipo de especialistas trabajaba en restablecer los sistemas afectados, sin que se vieran comprometidas las antenas, el correlacionador ni los datos científicos del archivo. En ese momento no era posible estimar un plazo de retorno a la operación normal.\n\nEn una actualización oficial del 18 de noviembre de 2022, el observatorio informó que había restablecido el correo electrónico y desplegado nuevas herramientas de colaboración para que su personal retomara el trabajo, que su Equipo de Gestión de Crisis había elaborado un plan de recuperación con expertos en ciberseguridad de ESO, NAOJ y NRAO, y que la máxima prioridad era reanudar las observaciones antes de fin de año.\n\nSegún Emol, la PDI informó el 25 de marzo de 2023 que su Brigada Investigadora del Cibercrimen Metropolitana identificó a los responsables del ataque de ransomware sufrido por el observatorio ALMA, en el norte de Chile, a fines de octubre de 2022. La policía atribuyó el ataque a una organización criminal internacional que operaba en la darknet, identificada como \"Hive\".\n\nDe acuerdo con la misma información, el ataque cifró miles de archivos en servidores físicos y virtuales del observatorio. Tras el análisis forense digital, la PDI señaló haber determinado la variante de ransomware utilizada y haber logrado desencriptar miles de los archivos afectados. El subprefecto José Acuña indicó que \"se logró determinar la variante con la que habían sido atacados\".\n\nNo se pagó rescate, práctica que las autoridades recomiendan evitar.",
+    "datos_expuestos": "El observatorio afirmó que el archivo científico y los sistemas de antenas y correlacionador quedaron aislados y no se vieron comprometidos. No informó datos personales afectados.",
+    "afectados": null,
+    "respuesta": "ALMA detuvo las observaciones, aisló los sistemas críticos, bajó su sitio web, conformó un Equipo de Gestión de Crisis y trabajó con especialistas en ciberseguridad de ESO, NAOJ y NRAO en un plan de recuperación.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "ALMA Update on the Recovery from October 29 Cyberattack",
+        "medio": "ALMA Science Portal (ESO)",
+        "url": "https://almascience.eso.org/news/alma-update-on-the-recovery-from-october-29-cyberattack",
+        "fecha": "2022-11-18"
+      },
+      {
+        "tipo": "oficial",
+        "titulo": "Update: ALMA's Recovery from October 29 Cyberattack",
+        "medio": "National Radio Astronomy Observatory (NRAO)",
+        "url": "https://public.nrao.edu/news/alma-services-affected-by-cyberattack/",
+        "fecha": "2022-11-18"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Observatorio ALMA sufre ciberataque en sus sistemas informáticos: suspendieron trabajos astronómicos",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2022/11/02/observatorio-alma-sufre-ciberataque-en-sus-sistemas-informaticos-suspendieron-trabajos-astronomicos.shtml",
+        "fecha": "2022-11-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "«La amenaza ha sido contenida»: la explicación del Observatorio ALMA tras sufrir ciberataque que los obligó a suspender actividades",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2022/11/02/observatorio-alma-ciberataque/",
+        "fecha": "2022-11-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Observatorio ALMA denunció haber sufrido un ciberataque: suspendió observaciones",
+        "medio": "Diario y Radio Universidad de Chile",
+        "url": "https://radio.uchile.cl/2022/11/02/observatorio-alma-denuncio-haber-sufrido-un-ciberataque-suspendio-observaciones/",
+        "fecha": "2022-11-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "PDI identifica a responsables de hackeo de observatorio ALMA y logra desencriptar miles de archivos",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2023/03/25/1090374/alma-ciberataque-pdi.html",
+        "fecha": "2023-03-25"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "ESO, NAOJ y NRAO",
+        "rol": "Socios del observatorio que aportaron expertos en ciberseguridad al plan de recuperación",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI, Brigada Investigadora del Cibercrimen Metropolitana",
+        "rol": "Investigó el caso, identificó a los responsables y desencriptó miles de archivos",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "ALMA",
+    "notas": "ALMA no identificó públicamente al atacante ni habló de rescate; el sitio Ransomnews atribuye el caso al ransomware Hive, atribución no confirmada por el observatorio. Circuló también una cifra de unos 40 GB exfiltrados de un servidor, que no pudo verificarse en fuentes primarias y por eso no se incluye en el detalle. ALMA es un proyecto internacional con instalaciones en la Región de Antofagasta (San Pedro de Atacama); algunos medios lo situaron erróneamente en la Región de Atacama. Revisar logo de ALMA en static/logos/logos.tsv."
+  },
+  {
+    "slug": "cna-2022-09-30",
+    "organizacion": "Comisión Nacional de Acreditación",
+    "sector": "Sector público",
+    "fecha": "2022-09-30",
+    "fecha_incidente": null,
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Hackers publican archivos de la CNA con datos de 156 funcionarios tras negarse a pagar rescate",
+    "resumen": "La Comisión Nacional de Acreditación confirmó un ataque informático, ocurrido alrededor de junio de 2022, tras el cual se publicaron en línea cientos de archivos internos con datos personales de 156 funcionarios y exfuncionarios. Según BioBioChile, los responsables serían los operadores del ransomware LockBit.",
+    "detalle": "El 30 de septiembre de 2022, BioBioChile informó que un grupo de hackers extrajo y liberó cientos de archivos de la Comisión Nacional de Acreditación, el organismo autónomo que acredita a las instituciones de educación superior. Según el medio, el ataque habría ocurrido en torno a junio de 2022 y la publicación se produjo semanas después, cuando la CNA se negó a pagar el rescate exigido. Los responsables serían los operadores del ransomware LockBit.\n\nEntre los archivos difundidos había licencias médicas y rendiciones de viáticos de funcionarios, memorandos, resoluciones exentas, informes internos y antecedentes de procesos de apelación de universidades. BioBioChile señaló que la información corresponde a 156 funcionarios y exfuncionarios, con unos 5,8 GB de datos que incluían nombres, RUT y fotocopias de cédulas de identidad.\n\nConsultada por la prensa, la CNA confirmó: «efectivamente recibimos un ataque informático», y agregó que de inmediato se hizo la denuncia a los organismos competentes y que el caso quedó bajo investigación. Según el mismo reporte, el CSIRT del Ministerio del Interior participó en las labores de contención.",
+    "datos_expuestos": "Nombres, RUT y copias de cédulas de identidad de 156 funcionarios y exfuncionarios, además de licencias médicas, rendiciones de viáticos y documentos internos de la comisión, según BioBioChile.",
+    "afectados": 156,
+    "respuesta": "La CNA confirmó públicamente el ataque, dijo haber denunciado los hechos a los organismos competentes de inmediato e informó que había una investigación en curso. No pagó el rescate exigido.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Entidades públicas bajo ataque: hackers extraen y liberan cientos de archivos de la CNA",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2022/09/30/entidades-publicas-bajo-ataque-hackers-extraen-y-liberan-cientos-de-archivos-de-la-cna.shtml",
+        "fecha": "2022-09-30"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Comisión Nacional de Acreditación reporta filtración de datos y archivos tras hackeo",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2022/09/30/1074312/ciberataque-filtracion-archivos-cna.html",
+        "fecha": "2022-09-30"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Comisión Nacional de Acreditación fue víctima de hackeo",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/tecnologia/internet/seguridad/comision-nacional-de-acreditacion-fue-victima-de-hackeo/2022-09-30/133810.html",
+        "fecha": "2022-09-30"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Filtran información reservada de la Comisión Nacional de Acreditación",
+        "medio": "La Hora",
+        "url": "https://lahora.cl/cronica/2022/09/30/filtran-informacion-reservada-de-la-comision-nacional-de-acreditacion/",
+        "fecha": "2022-09-30"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió la denuncia presentada por la comisión, según la propia CNA",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT de Gobierno (Ministerio del Interior)",
+        "rol": "Participó en las labores de contención del incidente, según BioBioChile",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombre",
+        "confirmado": false,
+        "nota": "Según BioBioChile, que revisó el listado de archivos publicados"
+      },
+      {
+        "dato": "RUT",
+        "confirmado": false,
+        "nota": "Según BioBioChile"
+      },
+      {
+        "dato": "Copias de cédula de identidad",
+        "confirmado": false,
+        "nota": "Según BioBioChile"
+      },
+      {
+        "dato": "Licencias médicas de funcionarios",
+        "confirmado": false,
+        "nota": "Según BioBioChile; incluyen información de salud"
+      },
+      {
+        "dato": "Rendiciones de viáticos y documentos administrativos internos",
+        "confirmado": false,
+        "nota": "Según BioBioChile y Emol"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "CNA",
+    "notas": "La fecha exacta del ataque no está publicada: las fuentes hablan de «alrededor de junio de 2022», por lo que fecha_incidente queda en null. La atribución a LockBit es de BioBioChile y no fue confirmada por la CNA. No se accedió al sitio de filtraciones donde se publicaron los archivos. Revisar logo de la CNA en static/logos/logos.tsv."
+  },
+  {
+    "slug": "ministerio-justicia-sename-2022-09-30",
+    "organizacion": "Ministerio de Justicia y Derechos Humanos",
+    "sector": "Sector público",
+    "fecha": "2022-09-30",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "por_confirmar",
+    "titulo": "Correos filtrados del Ministerio de Justicia exponen datos de niños del Sename",
+    "resumen": "Un reportaje de CIPER del 30 de septiembre de 2022 reveló que 384.397 correos de funcionarios del Ministerio de Justicia, extraídos entre noviembre de 2021 y enero de 2022, quedaron expuestos con datos sensibles de niños atendidos por el Sename y de causas de familia. El ministerio afirmó que nunca se le notificó un ciberataque.",
+    "detalle": "Según CIPER, la filtración comprende 384.397 mensajes —unos 62,1 GB— de casillas de funcionarios del Ministerio de Justicia y Derechos Humanos, con correos fechados entre agosto y noviembre de 2021 y una extracción que habría ocurrido entre noviembre de 2021 y enero de 2022. La autoría fue reivindicada por el grupo Anonymous.\n\nEl reportaje señala que entre el material hay datos sensibles de niños, niñas y adolescentes atendidos por el Sename: nombres, RUT, diagnósticos de salud, relatos de abusos sufridos, antecedentes de sus familiares y su condición de vulnerabilidad. También aparecen antecedentes de causas de familia y de violencia intrafamiliar, datos personales de funcionarios sometidos a sumario e información de campaña presidencial.\n\nConsultadas por CIPER, las autoridades entregaron versiones distintas: el exministro Hernán Larraín sostuvo que «no fue un hackeo propiamente tal y no se le dio mayor importancia», mientras que la actual administración del ministerio respondió que «jamás se notificó la existencia de un ciberataque».",
+    "datos_expuestos": "Según CIPER: nombres, RUT, diagnósticos de salud, relatos de abusos y antecedentes familiares de niños atendidos por el Sename, además de información de causas de familia y datos personales de funcionarios.",
+    "afectados": null,
+    "respuesta": "El Ministerio de Justicia respondió que nunca se le notificó la existencia de un ciberataque. El exministro Hernán Larraín afirmó que no fue un hackeo propiamente tal y que no se le dio mayor importancia.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo a correos del Ministerio de Justicia expone datos sensibles de menores del Sename y de casos de familia",
+        "medio": "CIPER Chile",
+        "url": "https://www.ciperchile.cl/2022/09/30/hackeo-a-correos-del-ministerio-de-justicia-expone-datos-sensibles-de-menores-del-sename-y-de-casos-de-familia/",
+        "fecha": "2022-09-30"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio de Justicia y Derechos Humanos",
+        "rol": "Afirmó que nunca se le notificó la existencia de un ciberataque",
+        "confirmado": true
+      },
+      {
+        "nombre": "Servicio Nacional de Menores (Sename)",
+        "rol": "Organismo cuyos niños, niñas y adolescentes atendidos quedaron con datos expuestos en los correos, según CIPER",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombre de niños, niñas y adolescentes",
+        "confirmado": false,
+        "nota": "Según CIPER, que revisó el material filtrado"
+      },
+      {
+        "dato": "RUT",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Diagnósticos de salud",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Relatos de abusos sufridos",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Antecedentes de familiares y condición de vulnerabilidad",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Antecedentes de causas de familia y de violencia intrafamiliar",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Datos personales de funcionarios sometidos a sumario",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "",
+    "notas": "Se marca por_confirmar porque el ministerio no reconoce un ciberataque: dice que nunca se le notificó, mientras el exministro lo minimiza («no fue un hackeo propiamente tal»). La existencia y el contenido del material los constató CIPER, no la institución. No hay cifra de personas afectadas, solo 384.397 mensajes y 62,1 GB. La extracción se sitúa entre noviembre de 2021 y enero de 2022, sin día exacto, por lo que fecha_incidente queda en null. No se accedió al repositorio con los correos. Revisar logo del Ministerio de Justicia en static/logos/logos.tsv."
+  },
+  {
+    "slug": "poder-judicial-2022-09-26",
+    "organizacion": "Poder Judicial de Chile",
+    "sector": "Sector público",
+    "fecha": "2022-09-26",
+    "fecha_incidente": "2022-09-26",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware infecta 150 computadores del Poder Judicial con Windows 7",
+    "resumen": "El Poder Judicial informó el 26 de septiembre de 2022 que un ransomware infectó unos 150 de sus 14.990 computadores, en equipos con Windows 7 y antivirus McAfee. El CSIRT lo atribuyó a LockBit Black; la institución dijo que no se afectaron los sistemas de tramitación ni los correos institucionales.",
+    "detalle": "Según informó Cooperativa el 26 de septiembre de 2022, la Corporación Administrativa del Poder Judicial detectó la presencia de un malware de tipo cryptolocker en equipos conectados a su red corporativa. Su subdirector, Zvonimir Koporcic, señaló que resultaron infectados unos 150 computadores de un parque de 14.990, es decir menos del 1%, todos con Windows 7 y antivirus McAfee.\n\nLa institución precisó que el virus cifró información almacenada en los equipos afectados pero que no comprometió los sistemas de tramitación judicial, los correos institucionales ni el funcionamiento de las salas de la Corte Suprema. Entre las medidas adoptadas informó la desconexión de los equipos infectados, el cambio de antivirus, un catastro nacional para dimensionar el impacto y trabajos de recuperación de la información cifrada. BioBioChile reportó que se emitió una alerta interna pidiendo a los funcionarios no abrir correos dudosos, y El Mostrador que se evaluaba la magnitud en la Región Metropolitana y en regiones.\n\nEl CSIRT de Gobierno confirmó que se trataba de un ataque del ransomware LockBit Black, según recogió WeLiveSecurity el 28 de septiembre. La institución no confirmó que se hubiera exigido un rescate ni que se hubiera sustraído información.",
+    "datos_expuestos": "Según el Poder Judicial, el ransomware cifró información guardada localmente en los equipos infectados. La institución no confirmó sustracción de información ni afectación de los sistemas de tramitación de causas.",
+    "afectados": null,
+    "respuesta": "El Poder Judicial desconectó los equipos infectados, cambió el antivirus, levantó un catastro nacional, inició la recuperación de la información cifrada y alertó a sus funcionarios sobre correos sospechosos.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Poder Judicial informa que un virus afecta a sus computadores",
+        "medio": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/judicial/poder-judicial-informa-que-un-virus-afecta-a-sus-computadores/2022-09-26/101908.html",
+        "fecha": "2022-09-26"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ransomware en PCs del Poder Judicial: emiten alerta y piden a funcionarios no abrir correos dudosos",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2022/09/26/ransomware-en-pcs-del-poder-judicial-emiten-alerta-y-piden-a-funcionarios-no-abrir-correos-dudosos.shtml",
+        "fecha": "2022-09-26"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Contaminan sistemas del Poder Judicial con virus informático: se evalúa magnitud en la Región Metropolitana y regiones",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/destacado/2022/09/26/contaminan-sistemas-del-poder-judicial-con-virus-informatico-se-evalua-magnitud-en-la-region-metropolitana-y-regiones/",
+        "fecha": "2022-09-26"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Ataque del ransomware LockBit afectó al Poder Judicial de Chile",
+        "medio": "WeLiveSecurity (ESET)",
+        "url": "https://www.welivesecurity.com/la-es/2022/09/28/ataque-ransomware-lockbit-poder-judicial-chile/",
+        "fecha": "2022-09-28"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Corporación Administrativa del Poder Judicial",
+        "rol": "Informó el incidente, cuantificó los equipos afectados y coordinó la contención",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT de Gobierno (Ministerio del Interior)",
+        "rol": "Publicó una alerta y atribuyó el ataque al ransomware LockBit Black",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Archivos almacenados localmente en los equipos infectados",
+        "confirmado": true,
+        "nota": "Según la Corporación Administrativa del Poder Judicial, citada por Cooperativa; quedaron cifrados"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "",
+    "notas": "Es un incidente distinto del ya registrado como poder-judicial-2026-05-28, que corresponde a la filtración de cuentas del portal de noticias en 2026. La atribución a LockBit Black proviene del CSIRT según WeLiveSecurity; no se encontró la alerta original en csirt.gob.cl. El Poder Judicial no confirmó exigencia de rescate ni robo de información. El logo ya debería existir en static/logos/logos.tsv por el caso de 2026."
+  },
+  {
+    "slug": "banco-falabella-2022-09-26",
+    "organizacion": "Banco Falabella",
+    "sector": "Banca",
+    "fecha": "2022-09-26",
+    "fecha_incidente": "2022-09-26",
+    "tipo": "otro",
+    "estado": "desmentido",
+    "titulo": "Banco Falabella descarta hackeo tras falla que ocultó los productos de sus clientes",
+    "resumen": "El 26 de septiembre de 2022, clientes de Banco Falabella reportaron que sus cuentas y saldos desaparecieron de la web y la app. El banco descartó un ciberataque y lo atribuyó a una falla de visualización, en medio de la preocupación por los ataques a instituciones chilenas de esos días.",
+    "detalle": "Según El Desconcierto, la mañana del lunes 26 de septiembre de 2022 numerosos clientes de Banco Falabella denunciaron en redes sociales que no podían ver sus cuentas, saldos y productos en el sitio web y en la aplicación móvil, lo que generó inquietud sobre la seguridad de sus fondos.\n\nEl banco explicó que se trató de intermitencias en la página y la app y de «un problema de visualización y transferencia» de las cuentas corriente y de ahorro, y precisó que los saldos no se vieron alterados y que las tarjetas de crédito y débito siguieron operando con normalidad. La entidad descartó expresamente un hackeo o ciberataque y señaló que sus equipos técnicos estaban normalizando el servicio.\n\nEl episodio se produjo en la misma semana en que se conocieron el ransomware en el Poder Judicial y la filtración de correos del Estado Mayor Conjunto, lo que amplificó las sospechas de los usuarios.",
+    "datos_expuestos": "El banco sostuvo que no hubo ciberataque ni alteración de los saldos: solo una falla de visualización de productos en sus canales digitales.",
+    "afectados": null,
+    "respuesta": "Banco Falabella descartó públicamente un hackeo, atribuyó el episodio a intermitencias y a un problema de visualización de cuentas, y afirmó que los saldos y las tarjetas no se vieron afectados.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Banco Falabella descarta hackeo y explica lo sucedido con los productos de sus clientes",
+        "medio": "El Desconcierto",
+        "url": "https://eldesconcierto.cl/2022/09/26/banco-falabella-descarta-hackeo-y-explica-lo-sucedido-con-los-productos-de-sus-clientes",
+        "fecha": "2022-09-26"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Clientes reportan problemas en plataformas de Banco Falabella",
+        "medio": "Chócale",
+        "url": "https://chocale.cl/2022/09/clientes-reportan-problemas-en-plataformas-de-banco-falabella/",
+        "fecha": "2022-09-26"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "",
+    "notas": "Caso límite: ninguna fuente creíble afirmó que hubiera una brecha; la sospecha vino de reportes de clientes en redes sociales y el banco la desmintió. Se incluye como desmentido por la regla de registrar las negativas de la organización, pero puede descartarse en revisión si se prefiere no publicar fallas técnicas. No se encontró comunicado oficial del banco ni pronunciamiento de la CMF. Revisar logo de Banco Falabella en static/logos/logos.tsv."
+  },
+  {
+    "slug": "estado-mayor-conjunto-2022-09-19",
+    "organizacion": "Estado Mayor Conjunto (EMCO)",
+    "sector": "Defensa",
+    "fecha": "2022-09-19",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Guacamaya filtra más de 400 mil correos del Estado Mayor Conjunto de las FF.AA.",
+    "resumen": "El colectivo Guacamaya difundió el 19 de septiembre de 2022 más de 400 mil correos electrónicos extraídos de 162 casillas del Estado Mayor Conjunto, con documentos clasificados de inteligencia, ciberseguridad y fronteras. Defensa ordenó un sumario y presentó una denuncia ante la justicia militar.",
+    "detalle": "Según CIPER, el 19 de septiembre de 2022 el colectivo Guacamaya difundió, a través de las plataformas DDoSecrets y Enlace Hacktivista, más de 400 mil mensajes de correo electrónico —unos 340 gigabytes— extraídos de 162 casillas del Estado Mayor Conjunto, con mensajes enviados y recibidos entre 2012 y mayo de 2022, concentrados sobre todo desde 2018. El colectivo presentó la filtración como el primer paso de una operación llamada «Fuerzas represivas», dirigida contra fuerzas armadas y policiales de varios países de la región.\n\nDe acuerdo con el mismo medio y con Emol, entre los documentos hay material clasificado como secreto y ultrasecreto: la estrategia de ciberseguridad de las Fuerzas Armadas con sus proveedores y equipos, el sistema de monitoreo satelital de fronteras, mecanismos de interceptación de comunicaciones por radio, antecedentes del Sistema Integrado de Inteligencia Conjunta, información de los agregados de defensa en el exterior y reportes diarios de seguridad pública. La revisión de los correos también permitía reconstruir la estructura interna del EMCO y los datos personales y funciones de sus oficiales.\n\nBioBioChile informó el 22 de septiembre que el Ministerio de Defensa anunció un sumario y presentó una denuncia ante la justicia militar, y que se pidió al Consejo de Defensa del Estado representar al ministerio. Ese mismo día el Consejo para la Transparencia anunció que oficiaría al EMCO para aclarar qué datos personales se filtraron y el 28 de septiembre le fijó un plazo de diez días para entregar antecedentes. Autoridades de Defensa fueron citadas a la comisión del Senado y, en declaraciones recogidas por BioBioChile el 28 de septiembre, los propios hackers afirmaron que la falla aprovechada había sido advertida antes y no se reparó.",
+    "datos_expuestos": "Más de 400 mil correos de 162 casillas institucionales con documentos clasificados de inteligencia, ciberseguridad, vigilancia de fronteras y seguridad pública, además de datos personales y funciones de oficiales, según CIPER y Emol.",
+    "afectados": null,
+    "respuesta": "El Ministerio de Defensa ordenó un sumario en el EMCO, presentó una denuncia ante la justicia militar y pidió al Consejo de Defensa del Estado representarlo. El jefe del Estado Mayor Conjunto, general Guillermo Paiva, renunció.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo masivo al Estado Mayor Conjunto expuso miles de documentos de áreas sensibles de la defensa",
+        "medio": "CIPER Chile",
+        "url": "https://www.ciperchile.cl/2022/09/22/hackeo-masivo-al-estado-mayor-conjunto-expuso-miles-de-documentos-de-areas-sensibles-de-la-defensa/",
+        "fecha": "2022-09-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Autoridades del Ministerio de Defensa serán citadas a comisión del Senado, tras filtración de 400 mil correos del Estado Mayor Conjunto de las FF.AA.",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/destacado/2022/09/20/autoridades-del-ministerio-de-defensa-seran-citadas-a-comision-del-senado-tras-filtracion-de-400-mil-correos-del-estado-mayor-conjunto-de-las-ff-aa/",
+        "fecha": "2022-09-20"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo al Estado Mayor Conjunto: Defensa anuncia sumario y presenta denuncia ante Justicia militar",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2022/09/22/hackeo-al-estado-mayor-conjunto-defensa-anuncia-sumario-y-presenta-denuncia-ante-justicia-militar.shtml",
+        "fecha": "2022-09-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Masivo hackeo de correos: CPLT oficiará al Estado Mayor Conjunto para aclarar qué datos se filtraron",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2022/09/22/masivo-hackeo-de-correos-cplt-oficiara-al-estado-mayor-conjunto-para-aclarar-que-datos-se-filtraron.shtml",
+        "fecha": "2022-09-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Desde seguridad nacional a fronteras: El contenido que habría sido revelado tras el hackeo al Estado Mayor Conjunto",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2022/09/23/1073611/contenido-revelado-estado-mayor-conjunto.html",
+        "fecha": "2022-09-23"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hablan hackers: revelan que Estado Mayor Conjunto \"eligió\" no reparar falla que posibilitó ataque",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/reportajes/2022/09/28/hablan-hackers-revelan-que-estado-mayor-conjunto-eligio-no-reparar-falla-que-posibilito-ataque.shtml",
+        "fecha": "2022-09-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Consejo para la Transparencia dio plazo de 10 días al EMCO para entregar antecedentes sobre hackeo",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/pais/ff-aa-y-de-orden/consejo-para-la-transparencia-dio-plazo-de-10-dias-al-emco-para-entregar/2022-09-28/181159.html",
+        "fecha": "2022-09-28"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio de Defensa Nacional",
+        "rol": "Ordenó un sumario administrativo y presentó una denuncia ante la justicia militar",
+        "confirmado": true
+      },
+      {
+        "nombre": "Justicia militar",
+        "rol": "Recibió la denuncia del Ministerio de Defensa",
+        "confirmado": true
+      },
+      {
+        "nombre": "Consejo de Defensa del Estado (CDE)",
+        "rol": "El Ministerio de Defensa le pidió asumir su representación, según BioBioChile",
+        "confirmado": false
+      },
+      {
+        "nombre": "Consejo para la Transparencia (CPLT)",
+        "rol": "Ofició al EMCO y le fijó un plazo de diez días para informar qué datos personales se filtraron",
+        "confirmado": true
+      },
+      {
+        "nombre": "Senado, Comisión de Defensa",
+        "rol": "Citó a autoridades del Ministerio de Defensa para explicar la filtración",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Correos electrónicos institucionales (más de 400 mil mensajes de 162 casillas)",
+        "confirmado": false,
+        "nota": "Según CIPER, que revisó el material difundido"
+      },
+      {
+        "dato": "Documentos clasificados de inteligencia y ciberseguridad de las FF.AA.",
+        "confirmado": false,
+        "nota": "Según CIPER y Emol"
+      },
+      {
+        "dato": "Datos personales y funciones de oficiales del EMCO",
+        "confirmado": false,
+        "nota": "Según CIPER; el CPLT ofició al EMCO justamente para precisar este punto"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "EMCO",
+    "notas": "El hackeo habría ocurrido entre el 7 y el 16 de mayo de 2022 según CIPER, sin un día único confirmado, por lo que fecha_incidente queda en null; el subsecretario del Interior de la época confirmó públicamente que el ataque ocurrió en mayo. La difusión pública fue el 19 de septiembre de 2022 y la cobertura amplia desde el 20 al 22. El volumen varía según la fuente (340 GB en CIPER, «más de 350 GB» en otros medios). No se consultaron ni se enlazaron los repositorios con el material filtrado. Revisar logo del EMCO en static/logos/logos.tsv."
+  },
+  {
+    "slug": "sernac-2022-08-25",
+    "organizacion": "Servicio Nacional del Consumidor (SERNAC)",
+    "sector": "Sector público",
+    "fecha": "2022-08-25",
+    "fecha_incidente": "2022-08-25",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware deja 12 días fuera de servicio los sistemas del SERNAC",
+    "resumen": "Un ataque de ransomware cifró servidores Microsoft y VMware ESXi de las redes corporativas del SERNAC el 25 de agosto de 2022 y dejó sin operación normal su sitio web y su plataforma de reclamos durante casi dos semanas. El servicio afirmó que no detectó filtración de datos de consumidores.",
+    "detalle": "El 25 de agosto de 2022 el SERNAC interrumpió parte de los servicios de su sitio web tras un ataque de ransomware. El CSIRT de Gobierno describió el incidente como un cifrado de servidores Microsoft y VMware ESXi en las redes corporativas de la institución, con capacidad de detener las máquinas virtuales en ejecución y cifrar sus archivos; los archivos afectados quedaban con extensión «.crypt» y se dejaba una nota de rescate con un canal de contacto. El malware fue identificado inicialmente en Chile y bautizado «Chile Locker», y luego se le conoció internacionalmente como ARCrypter.\n\nEl 29 de agosto, Emol y BioBioChile informaban que el sitio y las bases de datos del servicio llevaban cinco días sin operar con normalidad. El 30 de agosto el CSIRT emitió una alerta de seguridad para toda la administración del Estado y entidades con convenio, pidiendo atención especial a esta amenaza, y el SERNAC afirmó que el ataque no había afectado a otros organismos públicos.\n\nEl 6 de septiembre de 2022 el servicio informó que había recuperado sus plataformas de atención y reclamos tras 12 días de interrupción. Según el SERNAC, existían respaldos de información que permitieron recuperar los sistemas en menos tiempo del esperado y no se detectó filtración de datos de consumidores que pudiera ser usada indebidamente, aunque seguiría monitoreando la situación.",
+    "datos_expuestos": "El SERNAC declaró que no detectó filtración de datos de consumidores. El impacto público conocido fue el cifrado de servidores y la indisponibilidad de sus plataformas.",
+    "afectados": null,
+    "respuesta": "El SERNAC interrumpió los servicios afectados, restauró desde respaldos, informó que no detectó filtración de datos y dijo que mantendría el monitoreo. El CSIRT de Gobierno emitió una alerta para todo el Estado.",
+    "fuentes": [
+      {
+        "tipo": "regulador",
+        "titulo": "Chilean government's CSIRT reports ransomware attack on SERNAC",
+        "medio": "INCIBE-CERT (recoge la alerta del CSIRT de Chile)",
+        "url": "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/chilean-governments-csirt-reports-ransomware-attack-sernac",
+        "fecha": "2022-08-30"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sernac sufre ataque informático: Sistemas del servicio encadenan cinco días sin operar con normalidad",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2022/08/29/1071293/sernac-sufre-ataque-informatico.html",
+        "fecha": "2022-08-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Bases de datos de Sernac cumplieron 5 días secuestradas por hackers: sólo la web dio ciertos guiños",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2022/08/29/el-sitio-web-y-las-bases-de-datos-del-sernac-ya-llevan-5-dias-secuestradas-por-hackers.shtml",
+        "fecha": "2022-08-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CSIRT emite alerta de seguridad cibernética para todo el Estado tras hackeo al Sernac",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2022/08/30/csirt-emite-alerta-de-seguridad-cibernetica-para-todo-el-estado-tras-hackeo-al-sernac.shtml",
+        "fecha": "2022-08-30"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Todo lo que se sabe (y lo que no) sobre el hackeo al Sernac: ransomware, encriptado de datos y más",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2022/08/30/todo-lo-que-se-sabe-y-lo-que-no-sobre-el-hackeo-al-sernac-ransomware-encriptado-de-datos-y-mas/",
+        "fecha": "2022-08-30"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sernac normaliza sistema tras 12 días bajo ataque informático: \"No se ha detectado ninguna filtración de datos\"",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2022/09/06/1072133/sernac-hackeo-normaliza-filtracion-datos.html",
+        "fecha": "2022-09-06"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sernac afirma que en hackeo no se filtraron datos de consumidores pero sigue monitoreando situación",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2022/09/06/sernac-afirma-que-en-hackeo-no-se-filtraron-datos-de-consumidores-pero-sigue-monitoreando-situacion.shtml",
+        "fecha": "2022-09-06"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "CSIRT de Gobierno (Ministerio del Interior)",
+        "rol": "Analizó el incidente y emitió una alerta de seguridad para toda la administración del Estado",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "SERNAC",
+    "notas": "El SERNAC ya figura en el registro como organismo (oficia a empresas), pero no como organización afectada; este es su propio incidente. No se encontró un comunicado institucional en línea con fecha verificable, por lo que se usa la alerta del CSIRT recogida por INCIBE más la prensa. El malware se conoció como «Chile Locker» y luego como ARCrypter; algunos recuentos posteriores lo atribuyen a BlackCat/ALPHV, atribución que no está confirmada. Revisar logo del SERNAC en static/logos/logos.tsv."
+  },
+  {
+    "slug": "enap-2022-08-14",
+    "organizacion": "Empresa Nacional del Petróleo (ENAP)",
+    "sector": "Energía",
+    "fecha": "2022-08-14",
+    "fecha_incidente": "2021-02-03",
+    "tipo": "credenciales",
+    "estado": "por_confirmar",
+    "titulo": "Reportaje revela que hackers accedieron a correos de ENAP en un intento de fraude internacional",
+    "resumen": "Un reportaje de BioBioChile publicado el 14 de agosto de 2022 reveló que ciberdelincuentes accedieron a comunicaciones internas de ENAP y suplantaron a un proveedor para desviar el pago de una factura. El fraude no se concretó porque el banco receptor detectó inconsistencias.",
+    "detalle": "Según el reportaje de BioBioChile, el 3 de febrero de 2021 integrantes de una organización de ciberdelincuentes identificada como «SilverTerrier» escribieron al gerente de Crudos y Productos de ENAP citando conversaciones reales previas entre un funcionario y un representante de un proveedor, y pidieron cambiar la cuenta bancaria de destino del pago de una factura efectiva. El intercambio se extendió cerca de una semana y el 10 de febrero de 2021 la empresa advirtió lo ocurrido, luego de que el banco receptor alertara inconsistencias.\n\nEl medio informó que se identificaron 32 correos relacionados con la maniobra, enviados desde dominios similares a los legítimos, y que los atacantes también accedieron de forma ilegítima a la casilla de un director de Compras para enviar correos con enlaces sospechosos a cientos de contactos corporativos. Fuentes internas citadas por BioBioChile sostienen que el fraude no se consumó y que el patrimonio de la empresa no se vio afectado, pero que el episodio dejó en evidencia que los sistemas estaban expuestos y que se accedió a información reservada.\n\nSegún esas mismas fuentes, ENAP realizó una auditoría forense y presentó una denuncia ante el Cuarto Juzgado de Garantía, pidiendo que la brigada especializada en cibercrimen de la PDI investigara los hechos.",
+    "datos_expuestos": "Según BioBioChile, los atacantes accedieron a comunicaciones internas y con proveedores, y a datos de facturación y cuentas bancarias usados para armar la suplantación. No hay reportes de datos de clientes o trabajadores expuestos.",
+    "afectados": null,
+    "respuesta": "Según fuentes internas citadas por BioBioChile, ENAP hizo una auditoría forense, presentó una denuncia ante el Cuarto Juzgado de Garantía y pidió la intervención de la brigada de cibercrimen de la PDI. La empresa sostiene que el fraude no se consumó.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers violan sistemas de ENAP y acceden a información secreta en intento de fraude internacional",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/reportajes/2022/08/14/hackers-violan-sistemas-de-enap-y-acceden-a-informacion-secreta-en-intento-de-fraude-internacional.shtml",
+        "fecha": "2022-08-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "ENAP en peligro: Hackers internacionales violaron sus sistemas y accedieron a información secreta",
+        "medio": "Publimetro",
+        "url": "https://www.publimetro.cl/noticias/2022/08/14/enap-en-peligro-hackers-internacionales-violaron-sus-sistemas-y-accederion-a-informacion-secreta/",
+        "fecha": "2022-08-14"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Cuarto Juzgado de Garantía de Santiago",
+        "rol": "Recibió la denuncia de la empresa, según fuentes citadas por BioBioChile",
+        "confirmado": false
+      },
+      {
+        "nombre": "PDI, Brigada del Cibercrimen",
+        "rol": "La empresa pidió su intervención para investigar, según BioBioChile",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Correos corporativos y comunicaciones con proveedores",
+        "confirmado": false,
+        "nota": "Según BioBioChile, los atacantes citaron conversaciones reales previas"
+      },
+      {
+        "dato": "Datos de facturación y cuentas bancarias de proveedores",
+        "confirmado": false,
+        "nota": "Según BioBioChile; se usaron para pedir el cambio de cuenta de destino"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "ENAP",
+    "notas": "El incidente ocurrió en febrero de 2021 pero se hizo público el 14 de agosto de 2022 con el reportaje de BioBioChile. Se marca como por_confirmar porque ENAP no emitió un comunicado público: el relato proviene del reportaje y de fuentes internas citadas por el medio. No hay confirmación oficial de la denuncia judicial ni cifra de datos comprometidos. Revisar logo de ENAP en static/logos/logos.tsv."
+  },
+  {
+    "slug": "full-logistic-services-2022-08-01",
+    "organizacion": "Full Logistic Services SpA",
+    "sector": "Transporte",
+    "fecha": "2022-08-01",
+    "fecha_incidente": "2022-06-22",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Empresa logística de Pudahuel acusa toma de sus oficinas y robo de datos de trabajadores",
+    "resumen": "Full Logistic Services denunció que el 22 de junio de 2022 un grupo de cerca de 20 personas ocupó sus oficinas en Pudahuel, exigió credenciales a su personal administrativo y extrajo información confidencial, incluidos datos personales de cientos de trabajadores. La empresa presentó querellas por sabotaje informático y acceso ilícito.",
+    "detalle": "Según BioBioChile, el 22 de junio de 2022 alrededor de 20 personas ingresaron a las instalaciones de Full Logistic Services en Pudahuel saltándose los protocolos de acceso, se tomaron los estacionamientos interiores y presionaron al personal administrativo para obtener claves de acceso a los equipos. El abogado de la empresa, Remberto Valdés, describió los hechos como «matonaje» y afirmó que entre los involucrados había ciudadanos japoneses.\n\nDe acuerdo con la empresa, desde los sistemas se extrajo información personal de cientos de trabajadores y antecedentes de procesos de reclutamiento, junto con información contable, tributaria y bancaria. Se presentaron querellas ante el Primer Juzgado de Garantía de Santiago por sabotaje informático y por acceso ilícito conforme a la ley de delitos informáticos; g5noticias informó el 28 de julio de 2022 que el tribunal acogió a trámite una de ellas, dirigida contra Inversiones SL Group SpA, y que se pidió acumularla con las demás presentaciones. Según Diario Estrategia, peritajes constataron accesos no autorizados a los equipos y la extracción de información comercial, financiera y de clientes.\n\nEl caso corresponde a un conflicto entre partes vinculadas por el arriendo de oficinas y bodegas en Pudahuel, en el que cada lado presentó acciones judiciales.",
+    "datos_expuestos": "Según la empresa y sus abogados, se extrajeron datos personales de cientos de trabajadores y de postulantes, además de información contable, tributaria, bancaria y comercial de la compañía.",
+    "afectados": null,
+    "respuesta": "La empresa denunció públicamente los hechos a través de su abogado y presentó querellas por sabotaje informático y acceso ilícito ante el Primer Juzgado de Garantía de Santiago.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Empresa de Pudahuel acusa haber sido \"invadida\" por grupo que robó información confidencial",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2022/08/01/empresa-de-pudahuel-acusa-haber-sido-invadida-por-grupo-que-robo-informacion-confidencial.shtml",
+        "fecha": "2022-08-01"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Primer Juzgado de Garantía de Santiago acogió a trámite la querella interpuesta por sabotaje informático contra Inversiones SL Group SpA",
+        "medio": "G5 Noticias",
+        "url": "https://g5noticias.cl/2022/07/28/primer-juzgado-de-garantia-de-santiago-acogio-a-tramite-la-querella-interpuesta-por-sabotaje-informatico-contra-inversiones-sl-group-spa/",
+        "fecha": "2022-07-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Grave conflicto en empresa logística de Pudahuel origina querellas",
+        "medio": "Diario Estrategia",
+        "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/4087763/grave-conflicto-empresa-logistica-pudahuel-origina-querellas",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Primer Juzgado de Garantía de Santiago",
+        "rol": "Recibió y acogió a trámite las querellas por sabotaje informático y acceso ilícito",
+        "confirmado": true
+      },
+      {
+        "nombre": "Inversiones SL Group SpA",
+        "rol": "Empresa contra la que se dirige una de las querellas, según G5 Noticias",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos personales de trabajadores",
+        "confirmado": true,
+        "nota": "Según la propia empresa y su abogado, citados por BioBioChile"
+      },
+      {
+        "dato": "Antecedentes de procesos de reclutamiento",
+        "confirmado": true,
+        "nota": "Según la empresa, citada por BioBioChile"
+      },
+      {
+        "dato": "Información contable y tributaria",
+        "confirmado": true,
+        "nota": "Según la empresa y los peritajes citados por Diario Estrategia"
+      },
+      {
+        "dato": "Datos bancarios de la empresa",
+        "confirmado": true,
+        "nota": "Según la empresa, citada por BioBioChile"
+      },
+      {
+        "dato": "Información comercial y de clientes",
+        "confirmado": false,
+        "nota": "Según los peritajes referidos por Diario Estrategia"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "",
+    "notas": "Es un conflicto entre privados con querellas cruzadas: la versión disponible es principalmente la de Full Logistic Services y sus abogados, y no se encontró la respuesta de la contraparte. No hay cifra de trabajadores afectados («cientos», según la empresa). La fecha de la nota de Diario Estrategia no pudo determinarse. Revisar logo en static/logos/logos.tsv; empresa pequeña, probablemente sin logo disponible."
+  },
+  {
+    "slug": "servel-2022-04-28",
+    "organizacion": "Servicio Electoral de Chile",
+    "sector": "Sector público",
+    "fecha": "2022-04-28",
+    "fecha_incidente": "2022-04-27",
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Servel publica por error datos de 14,9 millones de electores, incluida militancia política",
+    "resumen": "El Servel dejó disponible para descarga en su propio sitio web una base de datos con información personal de 14.900.189 electores habilitados para las municipales de 2021, que incluía RUT, edad, comuna, género, nacionalidad, pertenencia a pueblo originario, militancia política y si la persona había votado. El organismo reconoció el error y ordenó una investigación.",
+    "detalle": "Según CIPER, que reveló el caso el 28 de abril de 2022, el Servicio Electoral publicó en su sitio web una planilla con el detalle de los electores habilitados para las elecciones municipales de 2021. La base de datos incluía RUT, edad, comuna, género, nacionalidad, la condición de pertenecer o no a un pueblo originario, la militancia política y si la persona sufragó o no. Cooperativa informó que el archivo quedó disponible para descarga desde el miércoles 27 de abril hasta el día siguiente, cuando fue retirado, aunque para entonces ya había circulado.\n\nDe acuerdo con El Mostrador, los datos correspondían a 14.900.189 electores: 6.446.845 que votaron y 8.453.344 que no lo hicieron. El Consejo Directivo del Servel sesionó de forma extraordinaria, estableció que hubo una «grave vulneración de la reserva de datos de los electores» e instruyó una investigación para determinar responsabilidades.\n\nEl 2 de mayo de 2022 el Consejo para la Transparencia ofició al Servel y le dio 15 días hábiles para informar el origen de la falla, el total de personas afectadas, los posibles efectos sobre los electores y las medidas para evitar que los datos siguieran circulando. Su entonces presidente, Francisco Leturia, dijo a CNN Chile que era «sumamente grave» que se hiciera pública información sensible como la militancia, porque puede derivar en discriminación, hostigamiento y persecución.",
+    "datos_expuestos": "RUT, nombre, edad, comuna, género, nacionalidad, pertenencia a pueblo originario, militancia política y participación electoral de casi 15 millones de personas, según CIPER y Cooperativa.",
+    "afectados": 14900189,
+    "respuesta": "El Servel retiró el archivo de su sitio, reconoció públicamente el error, calificó el hecho como una grave vulneración de la reserva de datos de los electores e instruyó una investigación interna para fijar responsabilidades.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Servel difunde datos sensibles de electores habilitados para las municipales 2021, como militancia, domicilio, género y si votó o no",
+        "medio": "CIPER Chile",
+        "url": "https://www.ciperchile.cl/2022/04/28/servel-difunde-datos-sensibles-de-electores-habilitados-para-las-municipales-2021-como-militancia-domicilio-genero-y-si-voto-o-no/",
+        "fecha": "2022-04-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Falla de seguridad: Servel tuvo disponibles, para descargar, los datos personales de 15 millones de chilenos",
+        "medio": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/falla-de-seguridad-servel-tuvo-disponibles-para-descargar-los-datos/2022-04-28/184245.html",
+        "fecha": "2022-04-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "La explicación del Servel por filtración de datos privados de cerca de 15 millones de personas",
+        "medio": "El Dínamo",
+        "url": "https://www.eldinamo.cl/pais/2022/04/28/la-explicacion-del-servel-por-filtracion-de-datos-privados-de-cerca-de-15-millones-de-personas/",
+        "fecha": "2022-04-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Cerca de 15 millones de electores: Servel asume su error y dictamina investigación para fijar responsabilidades ante filtración de datos",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/dia/2022/04/29/cerca-de-15-millones-de-electores-servel-asume-su-error-y-dictamina-investigacion-para-fijar-responsabilidades-ante-filtracion-de-datos/",
+        "fecha": "2022-04-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "«Es sumamente grave»: Consejo para la Transparencia ofició al Servel por filtración de datos personales",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/consejo-transparencia-oficio-servel-filtracion-datos-personales_20220503/",
+        "fecha": "2022-05-03"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Consejo para la Transparencia oficia al Servel por filtración de datos personales",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/pais/politica/elecciones/consejo-para-la-transparencia-oficia-al-servel-por-filtracion-de-datos/2022-05-03/140042.html",
+        "fecha": "2022-05-03"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Consejo para la Transparencia (CPLT)",
+        "rol": "Ofició al Servel y le fijó un plazo de 15 días hábiles para informar el origen de la falla, los afectados y las medidas adoptadas",
+        "confirmado": true
+      },
+      {
+        "nombre": "Consejo Directivo del Servel",
+        "rol": "Sesionó de forma extraordinaria, calificó el hecho como una grave vulneración de la reserva de datos e instruyó una investigación interna",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "RUT",
+        "confirmado": false,
+        "nota": "Según CIPER y Cooperativa; el Servel reconoció públicamente la publicación de la base de datos"
+      },
+      {
+        "dato": "Nombre",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Edad",
+        "confirmado": false,
+        "nota": "Según CIPER y El Dínamo"
+      },
+      {
+        "dato": "Comuna y domicilio electoral",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Género",
+        "confirmado": false,
+        "nota": "Según CIPER"
+      },
+      {
+        "dato": "Nacionalidad",
+        "confirmado": false,
+        "nota": "Según CIPER y El Dínamo"
+      },
+      {
+        "dato": "Pertenencia a pueblo originario",
+        "confirmado": false,
+        "nota": "Según CIPER y El Dínamo"
+      },
+      {
+        "dato": "Militancia política",
+        "confirmado": false,
+        "nota": "Según CIPER; el CPLT la destacó como el dato más sensible del archivo"
+      },
+      {
+        "dato": "Participación electoral (si la persona votó o no)",
+        "confirmado": false,
+        "nota": "Según CIPER y El Mostrador"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "Servel",
+    "notas": "No fue un ataque informático: la propia institución publicó el archivo en su sitio. El Servel reconoció el error, pero no se encontró un comunicado oficial con el detalle de los campos, por lo que los datos se atribuyen a CIPER y Cooperativa. CIPER menciona domicilio entre los campos; otros medios solo comuna. En mayo de 2023 BioBioChile informó que el sumario terminó con un funcionario destituido, hecho posterior al período revisado y que podría agregarse después. Revisar logo del Servel en static/logos/logos.tsv."
+  },
+  {
+    "slug": "atacama-minerals-2022-04-27",
+    "organizacion": "Atacama Minerals",
+    "sector": "Minería",
+    "fecha": "2022-04-27",
+    "fecha_incidente": "2022-01-15",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware cifra archivos financieros de Atacama Minerals, que se querella y no paga",
+    "resumen": "La minera de capitales canadienses Atacama Minerals sufrió en enero de 2022 un ataque que cifró archivos de su departamento de finanzas, con una exigencia de rescate en bitcoins. Según Diario Financiero y BioBioChile, la empresa no pagó ni contactó a los atacantes y presentó una querella en abril de 2022.",
+    "detalle": "Según Diario Financiero y BioBioChile, el ataque se detectó el sábado 15 de enero de 2022, cuando el departamento de finanzas de Atacama Minerals encontró sus archivos cifrados y un mensaje que exigía un pago en bitcoins para entregar la clave de descifrado. Los documentos afectados llegaban hasta diciembre de 2021.\n\nDe acuerdo con esos medios, la compañía no contactó a los atacantes ni realizó pago alguno, y al momento de las publicaciones la información seguía sin recuperarse, lo que afectó su operación administrativa y sus obligaciones ante organismos como el Servicio de Impuestos Internos. En abril de 2022 la empresa presentó una querella criminal ante el 1º Juzgado de Garantía de Santiago y el Ministerio Público recibió los antecedentes.",
+    "datos_expuestos": "Según la prensa, el cifrado afectó archivos financieros, contables y tributarios de la empresa. No hay información pública sobre datos personales comprometidos ni sobre publicación de la información.",
+    "afectados": null,
+    "respuesta": "La empresa dijo no haber contactado a los atacantes ni pagado el rescate, y presentó una querella criminal ante el 1º Juzgado de Garantía de Santiago.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers secuestran información financiera de minera y piden rescate en bitcoins",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/df-mas/por-dentro/hackers-secuestran-informacion-financiera-de-minera-y-piden-rescate-en",
+        "fecha": "2022-04-27"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers atacaron a una minera del norte y piden pago en bitcoins a cambio de devolver la información",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2022/04/27/hackers-atacaron-a-una-minera-del-norte-y-piden-rescate-en-bitcoins-por-la-informacion.shtml",
+        "fecha": "2022-04-27"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "1º Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella criminal presentada por la empresa en abril de 2022",
+        "confirmado": false
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió los antecedentes del caso, según la prensa",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Archivos financieros y contables de la empresa",
+        "confirmado": false,
+        "nota": "Según Diario Financiero y BioBioChile; quedaron cifrados, sin evidencia pública de publicación"
+      },
+      {
+        "dato": "Documentación tributaria",
+        "confirmado": false,
+        "nota": "Según la prensa, el cifrado afectó obligaciones ante el SII"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "sigla": "",
+    "notas": "Las fuentes son de prensa; no se encontró comunicado de la empresa ni confirmación del grupo responsable. La querella fue presentada en abril de 2022, pero no hay fecha exacta publicada. No se identificó el grupo de ransomware. Revisar si Atacama Minerals tiene logo en static/logos/logos.tsv; si no, queda pendiente de revisión (no se descargó ningún logo)."
+  }
+]

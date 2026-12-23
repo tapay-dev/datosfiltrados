@@ -1,0 +1,524 @@
+[
+  {
+    "slug": "minsal-epivigila-2021-11-05",
+    "organizacion": "Ministerio de Salud (sistema Epivigila)",
+    "sector": "Salud",
+    "fecha": "2021-11-05",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "por_confirmar",
+    "titulo": "Minsal investiga filtración de datos clínicos desde el sistema Epivigila",
+    "resumen": "El Ministerio de Salud instruyó una investigación tras la publicación por el medio Interferencia de información sanitaria del entonces candidato presidencial Gabriel Boric, atribuida a su registro en el Sistema de Vigilancia Epidemiológica (Epivigila). El ministerio anunció que evaluaría acciones legales.",
+    "detalle": "El 5 de noviembre de 2021, el medio Interferencia publicó antecedentes sobre el caso de COVID-19 del entonces diputado y candidato presidencial Gabriel Boric, señalando haber accedido a su ficha. La información estaría registrada en Epivigila, la plataforma de vigilancia epidemiológica administrada por el Ministerio de Salud.\n\nEse mismo día el Minsal informó que instruyó una investigación para aclarar la veracidad de la filtración y que, una vez esclarecidos los hechos, determinaría el inicio de las acciones legales correspondientes. Recordó que la protección de los datos de salud y de la identidad del paciente es un derecho resguardado por la ley de derechos y deberes de los pacientes, y que la información clínica solo puede ser conocida por el propio paciente, su equipo tratante y quienes él autorice.\n\nSegún el ministerio, Epivigila registra los accesos y los movimientos de sus usuarios, lo que permitiría identificar quién consultó la ficha y si contaba con autorización para hacerlo. El médico del candidato entregó públicamente una versión distinta sobre el inicio de los síntomas, lo que puso en discusión la interpretación de los registros publicados.",
+    "datos_expuestos": "Datos de salud de una persona contenidos en su registro de caso COVID-19 en Epivigila, según la publicación que originó el caso.",
+    "afectados": 1,
+    "respuesta": "El Ministerio de Salud instruyó una investigación interna para verificar la filtración e identificar a quien accedió al registro, y anunció que evaluaría acciones legales.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Minsal instruye investigación por presunta filtración de datos de Boric desde Epivigila",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/elecciones2021/minsal-boric-filtracion-epivigila-covid-19/",
+        "fecha": "2021-11-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Minsal estudia acciones legales por irregular filtración de ficha de Boric en medio de comunicación",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2021/11/05/minsal-instruye-investigacion-por-supuesta-filtracion-de-datos-de-boric-desde-sistema-epivigila.shtml",
+        "fecha": "2021-11-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Minsal instruye investigación por filtración de datos médicos de Boric desde Epivigila",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/dia/2021/11/05/minsal-instruye-investigacion-por-filtracion-de-datos-medicos-de-boric-desde-epivigila/",
+        "fecha": "2021-11-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Minsal investigará presunta filtración de datos de Boric desde Epivigila",
+        "medio": "T13",
+        "url": "https://www.t13.cl/amp/noticia/nacional/minsal-presunta-filtracion-datos-boric-epivigila-05-11-2021",
+        "fecha": "2021-11-05"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio de Salud",
+        "rol": "Instruyó la investigación sobre el acceso al registro y anunció la evaluación de acciones legales",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos de salud de un caso COVID-19 registrados en Epivigila",
+        "confirmado": false,
+        "nota": "Según la publicación de Interferencia; el Ministerio de Salud abrió una investigación para verificar su veracidad"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "El caso se refiere a la filtración del registro de una sola persona, una figura pública, y no a una brecha masiva; omití los detalles clínicos publicados. No encontré información posterior sobre el resultado del sumario ni sobre eventuales acciones legales, y el ministerio nunca confirmó que la filtración se haya producido desde Epivigila. No incluí como fuente el artículo que contiene los datos de salud. No pude revisar static/logos/logos.tsv: verificar logo del Ministerio de Salud."
+  },
+  {
+    "slug": "colegio-medico-2021-10-14",
+    "organizacion": "Colegio Médico de Chile",
+    "sector": "Salud",
+    "fecha": "2021-10-14",
+    "fecha_incidente": "2021-09-11",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Hackers cifran la base de datos del Colegio Médico y piden rescate en bitcoins",
+    "resumen": "Atacantes desconocidos cifraron servidores del Colegio Médico de Chile el 11 de septiembre de 2021, entre ellos la base de médicos colegiados y el sistema de contabilidad, y exigieron un rescate en bitcoins. El gremio se querelló por sabotaje informático y afirmó que los archivos no contenían información personal sensible de sus afiliados.",
+    "detalle": "Según el reportaje de BioBioChile del 14 de octubre de 2021, el ataque ocurrió el 11 de septiembre de 2021 en las oficinas del Colegio Médico en Santiago y fue detectado entre el 12 y el 13 de ese mes, cuando el personal informático encontró un mensaje en inglés que avisaba del cifrado y dejaba dos correos de contacto. Los servidores afectados contenían la base de datos de médicos colegiados, el sistema de contabilidad de la institución y equipos de trabajadores y usuarios activos ese día.\n\nEl mensaje exigía «500k Bitcoin» a cambio de la clave de descifrado, una cifra ambigua que la prensa interpretó como US$500 mil en criptomonedas o, en su lectura literal, 500 mil bitcoins; los atacantes advirtieron que el precio subiría por cada día de demora. Un informático del gremio les escribió explicando que se trataba de una organización sin fines de lucro y pidiendo recuperar los datos.\n\nEl Colegio Médico presentó una querella por sabotaje informático ante el 7° Juzgado de Garantía de Santiago y solicitó diligencias a la Policía de Investigaciones. Su abogado, Adelio Misseroni, señaló que los archivos secuestrados no contenían información personal sensible de los afiliados y que la institución logró recuperar y restablecer parte de los datos.",
+    "datos_expuestos": "Base de datos de médicos colegiados, sistema de contabilidad institucional y archivos de equipos de trabajadores, cifrados por los atacantes. El gremio sostiene que no había información personal sensible de afiliados.",
+    "afectados": null,
+    "respuesta": "Intentó contactar a los atacantes sin pagar, recuperó parte de la información, se querelló por sabotaje informático ante el 7° Juzgado de Garantía de Santiago y pidió la intervención de la PDI.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers secuestran base de datos del Colegio Médico: piden recompensa aún indeterminada",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/reportajes/2021/10/14/hackers-secuestran-base-de-datos-del-colegio-medico-piden-recompensa-aun-indeterminada.shtml",
+        "fecha": "2021-10-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Colegio Médico es atacado por hackers: Piden recompensa tras secuestrar su base de datos",
+        "medio": "El Desconcierto",
+        "url": "https://www.eldesconcierto.cl/nacional/2021/10/14/colegio-medico-es-atacado-por-hackers-piden-recompensa-tras-secuestrar-su-base-de-datos.html",
+        "fecha": "2021-10-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "\"Deberían agradecer al Señor por haber sido hackeados\": Colegio Médico sufre ataque cibernético en su base de datos",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2021/10/14/deberian-agradecer-al-senor-por-haber-sido-hackeados-colegio-medico-sufre-ataque-cibernetico-en-su-base-de-datos/",
+        "fecha": "2021-10-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ransomware en Chile: esta es la exorbitante cifra que piden los hackers al Colegio de Médicos",
+        "medio": "FayerWayer",
+        "url": "https://www.fayerwayer.com/internet/2021/10/14/ransomware-en-chile-esta-es-la-exorbitante-cifra-que-piden-los-hackers-al-colegio-de-medicos/",
+        "fecha": "2021-10-14"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "7° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella del Colegio Médico por sabotaje informático",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Investiga el ataque tras la querella",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI",
+        "rol": "El gremio pidió su intervención en las diligencias",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Registro de médicos colegiados",
+        "confirmado": true,
+        "nota": "Según el Colegio Médico, que sostiene que no incluía información personal sensible de los afiliados"
+      },
+      {
+        "dato": "Sistema de contabilidad institucional",
+        "confirmado": true,
+        "nota": "Según el Colegio Médico, en el reportaje de BioBioChile"
+      }
+    ],
+    "sigla": "Colmed",
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No se identificó al grupo atacante ni se sabe si hubo exfiltración (el gremio solo describe cifrado). La cifra del rescate quedó ambigua en el propio mensaje de los atacantes. No pude revisar static/logos/logos.tsv: verificar logo del Colegio Médico."
+  },
+  {
+    "slug": "cencosud-paris-2021-08-10",
+    "organizacion": "Cencosud Retail (app de paris.cl)",
+    "sector": "Retail",
+    "fecha": "2021-08-10",
+    "fecha_incidente": "2021-07-20",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Cencosud se querella por compras fraudulentas en la nueva app de paris.cl",
+    "resumen": "Cencosud Retail presentó una querella por sabotaje informático y estafa calificada después de que terceros hicieran compras con cuentas y tarjetas de clientes en la recién estrenada aplicación de paris.cl. La empresa dijo no haber podido determinar si hubo un «hackeo» de las cuentas.",
+    "detalle": "Según la querella reseñada por Diario Financiero, entre el 20 y el 21 de julio de 2021 clientes reclamaron por compras hechas por terceros a través de la aplicación de paris.cl, usando sus cuentas y sus tarjetas de crédito. Se registraron ocho operaciones fraudulentas: seis fueron revertidas sin que se retiraran los productos y en dos casos se concretó la compra y el retiro de teléfonos iPhone de última generación, con valores sobre $1,2 millones cada uno.\n\nLa acción, por sabotaje informático y estafa calificada, fue presentada el 10 de agosto de 2021 y admitida a trámite. En ella la empresa señaló que hasta esa fecha no había logrado determinar si existió derechamente un «hackeo» de las cuentas, y reconoció que los datos de las tarjetas de crédito quedaban almacenados en la aplicación, lo que facilitó el fraude.",
+    "datos_expuestos": "Cuentas de clientes de la aplicación de paris.cl y datos de tarjetas de crédito que quedaban almacenados en ella, usados para hacer compras.",
+    "afectados": null,
+    "respuesta": "Cencosud Retail revirtió seis de las ocho operaciones y presentó el 10 de agosto de 2021 una querella por sabotaje informático y estafa calificada.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Cencosud se querella por sabotaje informático por compras en su recién estrenada aplicación de paris.cl",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/empresas/retail/cencosud-se-querella-por-sabotaje-informatico-por-compras-en-su-recien",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Cencosud se querella por estafa en compras en su nueva app",
+        "medio": "Las3Claves",
+        "url": "https://www.las3claves.com/las3claves/cencosud-se-querella-por-estafa-en-compras-en-su-nueva-app",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió la querella, que fue admitida a trámite",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Cuentas de clientes de la aplicación paris.cl",
+        "confirmado": true,
+        "nota": "Según la querella de Cencosud reseñada por Diario Financiero"
+      },
+      {
+        "dato": "Datos de tarjetas de crédito almacenados en la aplicación",
+        "confirmado": true,
+        "nota": "La empresa reconoce en la querella que las tarjetas quedaban almacenadas en la app"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No pude verificar la fecha de publicación del artículo de Diario Financiero; la fecha del caso corresponde a la presentación de la querella (10 de agosto de 2021), mencionada en el propio artículo. Tampoco se conoce cuántos clientes fueron afectados: solo que hubo ocho operaciones fraudulentas. La empresa no determinó si hubo acceso no autorizado a las cuentas o uso de credenciales obtenidas por otra vía. No confundir con el fraude de $276 millones en paris.cl denunciado en diciembre de 2024, que es otro caso. No pude revisar static/logos/logos.tsv: verificar logo de Cencosud/Paris."
+  },
+  {
+    "slug": "afc-2021-08-04",
+    "organizacion": "Administradora de Fondos de Cesantía (AFC Chile)",
+    "sector": "Previsión",
+    "fecha": "2021-08-04",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "desmentido",
+    "titulo": "AFC descarta filtración de datos sensibles tras alerta por una base expuesta en internet",
+    "resumen": "Una alerta difundida en redes sociales por un investigador de ciberseguridad advirtió de una base de datos de la AFC accesible en internet, con registros asociados a ClaveÚnica. La administradora descartó riesgo de filtración de datos sensibles y dijo que se trataba de registros de conectividad sin información de afiliados.",
+    "detalle": "El 3 de agosto de 2021 circuló en redes sociales la alerta de un investigador de ciberseguridad sobre una base de datos de la Administradora de Fondos de Cesantía expuesta en internet. Según la prensa que recogió el aviso, contenía más de 3 GB y del orden de 9 millones de registros con tokens relacionados con ClaveÚnica.\n\nEl 4 de agosto de 2021 la AFC informó que, tras el análisis de sus equipos técnicos y de seguridad, descartaba el riesgo de filtración de datos sensibles, de cuentas de afiliados o de cualquier información que pudiera perjudicar a sus usuarios. Su gerente de informática sostuvo que la situación no comprometió datos sensibles y que lo expuesto era una muestra acotada de registros de trazabilidad de la conectividad con ClaveÚnica del año anterior, usados para análisis estadístico, sin validez para acceder a los sistemas al momento de su almacenamiento.\n\nLa administradora añadió que la situación no tuvo impacto en los beneficios de los afiliados al seguro de cesantía y mencionó un convenio de colaboración en ciberseguridad con el Ministerio del Interior para reforzar su gestión de seguridad digital.",
+    "datos_expuestos": "Según la prensa, registros de trazabilidad de conexión con ClaveÚnica (tokens). La AFC afirma que no incluían datos sensibles ni información de cuentas de afiliados.",
+    "afectados": null,
+    "respuesta": "Emitió un comunicado descartando riesgo de filtración de datos sensibles, explicó que se trataba de registros de conectividad para análisis estadístico y destacó su convenio de ciberseguridad con el Ministerio del Interior.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "AFC Chile descarta riesgo de filtración de datos de afiliados tras una alerta informática",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/tu-bolsillo/2021/08/04/afc-chile-descarta-riesgo-de-filtracion-de-datos-de-afiliados-tras-una-alerta-informatica.shtml",
+        "fecha": "2021-08-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Administradora de Fondos de Cesantía descarta perjuicio a afiliados tras \"alerta informática\" expuesta en RR.SS",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2021/08/04/1028680/afc-alerta-informatica.html",
+        "fecha": "2021-08-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Administradora de Fondos de Cesantía desestima «riesgo de filtración de datos» tras alerta en RR.SS.",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/dia/2021/08/04/administradora-de-fondos-de-cesantia-desestima-riesgo-de-filtracion-de-datos-tras-alerta-en-rr-ss/",
+        "fecha": "2021-08-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Administradora de Fondos de Cesantía descarta perjuicio a afiliados tras alerta informática",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso/noticia/administradora-de-fondos-de-cesantia-descarta-perjuicio-a-afiliados-tras-alerta-informatica/TAQZAH4HORAV7ETPIOLZT4GOJ4/",
+        "fecha": "2021-08-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "AFC Chile descartó riesgo de filtración de datos sensibles relacionados a Clave Única",
+        "medio": "Chócale",
+        "url": "https://chocale.cl/2021/08/afc-chile-descarto-riesgo-de-filtracion-de-datos-sensibles-relacionados-a-clave-unica/",
+        "fecha": "2021-08-05"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio del Interior y Seguridad Pública",
+        "rol": "Contraparte de un convenio de colaboración en ciberseguridad que la AFC dice estar implementando",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Registros de trazabilidad de conexión con ClaveÚnica (tokens)",
+        "confirmado": false,
+        "nota": "Descrito por la prensa a partir de la alerta del investigador; la AFC dice que no contenían datos sensibles ni de cuentas"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No hay comunicado oficial publicado en el sitio de la AFC al que enlazar: las declaraciones constan en la prensa. Tampoco hubo pronunciamiento conocido de la División de Gobierno Digital (ClaveÚnica) ni del CSIRT. Omití el nombre del investigador que dio la alerta. No pude revisar static/logos/logos.tsv: la AFC probablemente no tiene logo cargado."
+  },
+  {
+    "slug": "copec-2021-06-28",
+    "organizacion": "Copec",
+    "sector": "Energía",
+    "fecha": "2021-06-28",
+    "fecha_incidente": "2021-04-22",
+    "tipo": "proveedor",
+    "estado": "confirmado",
+    "titulo": "Copec denuncia extorsión con datos filtrados desde un proveedor de telecomunicaciones",
+    "resumen": "Un delincuente informático que usaba el alias «Devil Dexter» ofreció vender 47 GB de supuesta información confidencial de Copec por un bitcoin. La empresa se querelló y sostuvo que sus sistemas no fueron vulnerados, sino que los documentos salieron de la brecha de su proveedor Telefónica-Movistar Empresas.",
+    "detalle": "Según el reportaje de BioBioChile del 28 de junio de 2021, un atacante conocido como «Devil Dexter» puso a la venta por 1 bitcoin —unos 26 mil euros entonces— 47 GB de documentos que presentaba como información confidencial de Copec. El medio consignó que el material provenía de la brecha de seguridad sufrida por Telefónica-Movistar Empresas el 22 y 23 de abril de 2021, de la que Copec era cliente.\n\nDe acuerdo con el mismo reportaje, el CSIRT de Gobierno alertó a Copec a comienzos de mayo sobre la oferta y el 3 de mayo el atacante tomó contacto con la empresa para pedir más antecedentes. A fines de junio de 2021 Copec presentó una querella ante el 4° Juzgado de Garantía de Santiago y el caso quedó en manos del Ministerio Público.\n\nCopec subrayó que no hubo vulneración de sus propios sistemas, sino que su información quedó comprometida a través de un proveedor externo de servicios, y describió el episodio como una extorsión basada en datos «supuestamente capturados». Telefónica reconoció la vulneración y dijo haber activado sus protocolos de seguridad.",
+    "datos_expuestos": "Documentos corporativos internos ofrecidos por el atacante (47 GB). No se reportó exposición de datos de clientes ni de trabajadores.",
+    "afectados": null,
+    "respuesta": "Copec se querelló a fines de junio de 2021, afirmó que sus sistemas no fueron vulnerados y atribuyó la filtración a un proveedor externo de servicios.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "\"Devil Dexter\": el cibercriminal que vendía supuesta información secreta de Copec por un bitcoin",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2021/06/28/devil-dexter-el-cibercriminal-que-vendia-supuesta-informacion-secreta-de-copec-por-un-bitcoin.shtml",
+        "fecha": "2021-06-28"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Telefónica-Movistar Empresas",
+        "rol": "Proveedor en cuya brecha de abril de 2021 se originaron los documentos, según Copec; la multinacional reconoció la vulneración",
+        "confirmado": true
+      },
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella de Copec a fines de junio de 2021",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Investiga el caso tras la querella",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT de Gobierno",
+        "rol": "Alertó a Copec a comienzos de mayo de 2021 sobre la oferta de venta",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Documentos corporativos internos (47 GB ofrecidos a la venta)",
+        "confirmado": false,
+        "nota": "Según el aviso del atacante reportado por BioBioChile; Copec habla de datos «supuestamente capturados»"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Caso distinto del ya registrado copec-2026-01-09 y derivado de la brecha de Telefónica de abril de 2021 (ficha telefonica-chile-2021-04-23): revisar si el registro prefiere una sola ficha para ambas. No se conoce si el material ofrecido era auténtico ni el resultado de la investigación penal. Copec ya tiene ficha previa, así que su logo debería estar cargado; igualmente no pude revisar static/logos/logos.tsv."
+  },
+  {
+    "slug": "telefonica-chile-2021-04-23",
+    "organizacion": "Telefónica Chile (Movistar Empresas) y ElevenPaths",
+    "sector": "Telecomunicaciones",
+    "fecha": "2021-04-23",
+    "fecha_incidente": "2021-04-22",
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Filtración atribuida al SOC de Telefónica Chile pone a la venta datos de empresas clientes",
+    "resumen": "Un atacante ofreció en un foro de venta de bases de datos archivos que atribuyó al centro de operaciones de seguridad (SOC) de Telefónica Chile y a ElevenPaths, con información de empresas clientes. Telefónica dijo estar investigando el posible robo de datos en su filial sudamericana y después reconoció la vulneración.",
+    "detalle": "El 22 y 23 de abril de 2021 se difundió que un delincuente informático con escasa reputación en un foro de tráfico de bases de datos ofrecía a la venta cuatro bases atribuidas a Telefónica Chile y a su filial de ciberseguridad ElevenPaths, por un total cercano a 3,6 TB. Pedía inicialmente 0,5 BTC y luego 10 BTC por el conjunto, y afirmaba tener un comprador, según reportaron Segu-Info y Crónica Global.\n\nSegún esas publicaciones, el acceso se habría producido a través del sistema de tickets Remedy del SOC y los archivos incluirían correos y tickets de respuesta a incidentes de empresas clientes, credenciales de bases de datos, números de tarjetas de crédito y datos de acceso a VPN y SAP de clientes. Se mencionó que la información correspondería a cerca de 18 compañías clientes. Ninguno de esos volúmenes ni el detalle del contenido fue verificado de forma independiente.\n\nConsultada por Crónica Global el 23 de abril de 2021, Telefónica indicó que investigaba el potencial robo de datos en su filial sudamericana y en otros países de la zona. En su reportaje del 28 de junio de 2021 sobre la extorsión a Copec con documentos provenientes de esta misma brecha, BioBioChile señaló que la multinacional reconoció la vulneración y afirmó haber activado sus protocolos de seguridad al conocerla.",
+    "datos_expuestos": "Según el aviso del atacante, correos y tickets de respuesta a incidentes de empresas clientes, credenciales de bases de datos, números de tarjetas de crédito y accesos a VPN y SAP. La empresa no detalló qué información quedó comprometida.",
+    "afectados": null,
+    "respuesta": "Telefónica declaró que investigaba el posible robo de datos en su filial de Chile y en otros países de la región, y luego reconoció la vulneración y dijo haber activado sus protocolos de seguridad.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Telefónica investiga una brecha de seguridad en su filial chilena",
+        "medio": "Crónica Global (El Español)",
+        "url": "https://cronicaglobal.elespanol.com/creacion/vida-tecky/20210423/telefonica-investiga-una-brecha-seguridad-filial-chilena/575942445_0.html",
+        "fecha": "2021-04-23"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "¿Filtración de datos del SOC de Telefónica Chile y otras organizaciones?",
+        "medio": "Segu-Info",
+        "url": "https://blog.segu-info.com.ar/2021/04/filtracion-de-datos-del-soc-de.html",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "\"Devil Dexter\": el cibercriminal que vendía supuesta información secreta de Copec por un bitcoin",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2021/06/28/devil-dexter-el-cibercriminal-que-vendia-supuesta-informacion-secreta-de-copec-por-un-bitcoin.shtml",
+        "fecha": "2021-06-28"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Copec",
+        "rol": "Cliente afectado: dijo que sus documentos salieron de un proveedor de servicios y no de sus propios sistemas",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT de Gobierno",
+        "rol": "Alertó a Copec a comienzos de mayo de 2021 sobre la oferta de venta de sus documentos, según BioBioChile",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Tickets y correos de respuesta a incidentes de empresas clientes",
+        "confirmado": false,
+        "nota": "Según el aviso de venta del atacante, reportado por Segu-Info y Crónica Global"
+      },
+      {
+        "dato": "Credenciales de bases de datos y accesos a VPN y SAP de clientes",
+        "confirmado": false,
+        "nota": "Según el aviso de venta del atacante, reportado por Segu-Info y Crónica Global"
+      },
+      {
+        "dato": "Números de tarjetas de crédito",
+        "confirmado": false,
+        "nota": "Afirmado por el atacante en el foro; no verificado por Telefónica"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "El contenido y el volumen de las bases provienen del aviso del propio atacante: no hay verificación independiente ni detalle oficial de Telefónica sobre qué información salió. El caso se cruza con la ficha copec-2021-06-28, que cubre la extorsión posterior a ese cliente con documentos de esta misma brecha; revisar si conviene fusionarlas. No pude revisar static/logos/logos.tsv: verificar logos de Telefónica/Movistar."
+  },
+  {
+    "slug": "cmf-2021-03-14",
+    "organizacion": "Comisión para el Mercado Financiero",
+    "sector": "Sector público",
+    "fecha": "2021-03-14",
+    "fecha_incidente": "2021-03-12",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "CMF informa incidente de ciberseguridad por vulnerabilidades en Microsoft Exchange",
+    "resumen": "La CMF informó que el viernes 12 de marzo de 2021 fue afectada por un incidente de ciberseguridad originado en las vulnerabilidades de Microsoft Exchange. Dijo haberlo contenido, descartó la presencia de ransomware y publicó los indicadores de compromiso detectados.",
+    "detalle": "En un comunicado del 14 de marzo de 2021, la Comisión para el Mercado Financiero informó que el viernes 12 de marzo, en la tarde, detectó un incidente de ciberseguridad provocado por vulnerabilidades en su plataforma de correo electrónico Microsoft Exchange. Señaló que activó sus protocolos y medidas de contención, y que movilizó a sus equipos internos de seguridad y tecnología con apoyo externo especializado para determinar el alcance.\n\nEn una actualización del 15 de marzo, la CMF indicó que los análisis desestimaban la presencia de ransomware y que el incidente estaría circunscrito a la plataforma Exchange. En ese mismo comunicado publicó tres artefactos comprometidos identificados: dos webshells .aspx (error_page.aspx y supp0rt.aspx) y un script .bat (test.bat). El 16 de marzo afirmó que se trató de un incidente aislado y circunscrito al correo, sin afectación de otras plataformas o servicios, entre ellos la Extranet, el Sistema SEIL y los servicios «CMF sin papel».\n\nLa Comisión dijo haberse mantenido en contacto con el grupo de continuidad operacional del Consejo de Estabilidad Financiera y con el CSIRT del Ministerio del Interior desde la detección de la vulnerabilidad. BleepingComputer destacó que el regulador chileno compartió públicamente los indicadores de compromiso y describió el caso como una explotación de las vulnerabilidades ProxyLogon, con instalación de webshells e intentos de robo de credenciales. La CMF no informó datos comprometidos.",
+    "datos_expuestos": "La CMF no informó datos comprometidos y sostuvo que el incidente quedó circunscrito a la plataforma de correo. Según BleepingComputer, los atacantes instalaron webshells e intentaron robar credenciales.",
+    "afectados": null,
+    "respuesta": "Activó protocolos de contención con apoyo externo, emitió tres comunicados públicos en cuatro días, publicó los indicadores de compromiso y se coordinó con el CSIRT de Gobierno y con el grupo de continuidad operacional del Consejo de Estabilidad Financiera.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "CMF informa sobre incidente de ciberseguridad",
+        "medio": "Comisión para el Mercado Financiero",
+        "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-47213.html",
+        "fecha": "2021-03-14"
+      },
+      {
+        "tipo": "oficial",
+        "titulo": "CMF actualiza información sobre incidente de ciberseguridad",
+        "medio": "Comisión para el Mercado Financiero",
+        "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-47219.html",
+        "fecha": "2021-03-15"
+      },
+      {
+        "tipo": "oficial",
+        "titulo": "CMF actualiza información sobre incidente de ciberseguridad",
+        "medio": "Comisión para el Mercado Financiero",
+        "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-47237.html",
+        "fecha": "2021-03-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Comisión para el Mercado Financiero sufrió vulneración de ciberseguridad: no se conoce su alcance",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2021/03/14/comision-para-el-mercado-financiero-sufrio-vulneracion-de-ciberseguridad-no-se-conoce-su-alcance.shtml",
+        "fecha": "2021-03-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Comisión para el Mercado Financiero denuncia incidente de ciberseguridad",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/comision-mercado-financiero-denuncia-incidente-ciberseguridad-14-03-2021",
+        "fecha": "2021-03-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CMF informa que sufrió \"incidente de ciberseguridad\"",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/mercados/banca-fintech/cmf-informa-que-sufrio-incidente-de-ciberseguridad",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Chile's bank regulator shares IOCs after Microsoft Exchange hack",
+        "medio": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/chiles-bank-regulator-shares-iocs-after-microsoft-exchange-hack/",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "CSIRT de Gobierno (Ministerio del Interior)",
+        "rol": "En contacto con la CMF desde la detección de la vulnerabilidad; había difundido las actualizaciones de seguridad de Microsoft Exchange",
+        "confirmado": true
+      },
+      {
+        "nombre": "Consejo de Estabilidad Financiera",
+        "rol": "Su grupo de continuidad operacional se mantuvo en contacto con la CMF",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Casillas de correo institucional alojadas en la plataforma Microsoft Exchange",
+        "confirmado": false,
+        "nota": "La CMF no informó datos comprometidos; BleepingComputer reportó instalación de webshells e intentos de robo de credenciales"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "La CMF nunca informó si hubo exfiltración de correos ni cuántos buzones quedaron expuestos; el caso se cerró públicamente con el comunicado del 16 de marzo de 2021. No consta denuncia penal. No pude revisar static/logos/logos.tsv: verificar si la CMF ya tiene logo (la ficha de Principal AGF usa a la CMF solo como organismo)."
+  },
+  {
+    "slug": "wom-2021-01-15",
+    "organizacion": "WOM",
+    "sector": "Telecomunicaciones",
+    "fecha": "2021-01-15",
+    "fecha_incidente": "2020-11-17",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "WOM se querella por acceso a su plataforma de diseño con un correo corporativo de Entel",
+    "resumen": "WOM presentó una querella por espionaje informático tras detectar que una cuenta con dominio de correo de Entel entró a su plataforma de diseño colaborativo Figma y descargó material de un proyecto reservado. El ejecutivo señalado niega haber participado y dice que suplantaron su identidad.",
+    "detalle": "Según la querella reseñada por El Desconcierto el 15 de enero de 2021, una especialista de experiencia de usuario de WOM detectó el 17 de noviembre de 2020, durante una revisión de rutina, que entre los usuarios de la plataforma Figma de la compañía figuraba un correo con dominio corporativo de Entel. De acuerdo con la acción, ese usuario accedió durante cerca de un mes al proyecto «OTT-TV», descrito por la empresa como una de sus iniciativas más reservadas, y descargó material.\n\nWOM sostuvo en la querella que el acceso le provocó un perjuicio comercial relevante y difícil de cuantificar, porque Entel comercializa un producto equivalente. La acción fue presentada ante el 4° Juzgado de Garantía de Santiago.\n\nConsultados por el medio, Entel afirmó no tener conocimiento de la querella y el ejecutivo individualizado negó haber ingresado a la plataforma y planteó que alguien suplantó su identidad.",
+    "datos_expuestos": "Archivos y diseños de un proyecto interno de televisión por internet («OTT-TV»). No se reportó exposición de datos de clientes.",
+    "afectados": null,
+    "respuesta": "WOM presentó una querella por espionaje informático ante el 4° Juzgado de Garantía de Santiago y pidió investigar el acceso a su plataforma de diseño.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "WOM se querella contra trabajador de Entel por espionaje informático de proyecto secreto",
+        "medio": "El Desconcierto",
+        "url": "https://eldesconcierto.cl/2021/01/15/wom-se-querella-contra-trabajador-de-entel-por-espionaje-informatico-de-proyecto-secreto",
+        "fecha": "2021-01-15"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella de WOM por espionaje informático",
+        "confirmado": true
+      },
+      {
+        "nombre": "Entel",
+        "rol": "Empresa cuyo dominio de correo aparece en el acceso; dijo no conocer la querella y el ejecutivo señalado negó los hechos",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Archivos de diseño del proyecto interno «OTT-TV»",
+        "confirmado": true,
+        "nota": "Según la querella de WOM reseñada por El Desconcierto"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Fuente única (El Desconcierto). No hay información pública posterior sobre el resultado de la investigación ni sobre la identidad real de quien accedió: WOM atribuye el acceso a un ejecutivo de Entel y este lo niega, de modo que la autoría no está establecida. No pude revisar static/logos/logos.tsv en esta sesión: verificar si WOM tiene logo cargado."
+  }
+]

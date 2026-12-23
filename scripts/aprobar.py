@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pasa a migrations/ el borrador revisado de un mes y lo archiva.
 
-Uso: python3 scripts/aprobar.py 2026-11
+Uso: python3 scripts/aprobar.py 2026-11   (o un año buscado entero: 2021)
 
 Antes de aprobar, revisa y corrige datos/pendientes/AAAA-MM.json: abre cada fuente y borra
 los casos que no se sostengan. El borrador .sql se vuelve a generar desde ese JSON.
@@ -19,7 +19,7 @@ MIGRACIONES = RAIZ / "migrations"
 
 
 def main():
-    if len(sys.argv) != 2 or not re.fullmatch(r"\d{4}-\d{2}", sys.argv[1]):
+    if len(sys.argv) != 2 or not re.fullmatch(r"\d{4}(-\d{2})?", sys.argv[1]):
         raise SystemExit(__doc__)
     mes = sys.argv[1]
     archivo = PENDIENTES / f"{mes}.json"

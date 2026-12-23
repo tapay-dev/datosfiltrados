@@ -1,0 +1,792 @@
+[
+  {
+    "slug": "falp-2024-12-12",
+    "organizacion": "Instituto Oncológico Fundación Arturo López Pérez",
+    "sector": "Salud",
+    "fecha": "2024-12-12",
+    "fecha_incidente": "2024-12-10",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ciberataque deja fuera de servicio los sistemas del instituto oncológico FALP",
+    "resumen": "La Fundación Arturo López Pérez detectó la madrugada del 10 de diciembre de 2024 la presencia de un malware que dejó inoperativos su sitio web, el portal Mi FALP, la reserva de horas en línea y el call center, con intermitencias en áreas administrativas y equipos médicos. Fuentes del caso lo describen como un ransomware.",
+    "detalle": "Según La Tercera, la institución informó que «detectamos la presencia de un malware en una de las unidades» y que su equipo de TI trabajaba para resolver el incidente «con la mayor celeridad y seguridad posible». Quedaron fuera de servicio el portal Mi FALP, la plataforma de reserva de horas y el call center, y hubo intermitencias en distintas áreas administrativas y en equipos médicos.\n\nEl medio consigna, citando fuentes del caso, que se trató de un ransomware que dejó archivos con instrucciones de contacto («inc-readme.txt») y que al mediodía del jueves siguiente los atacantes aún no se habían comunicado con la institución. Reportes posteriores de empresas de ciberseguridad atribuyen el ataque al grupo INC Ransom y afirman que a fines de diciembre de 2024 publicó a la fundación en su sitio de filtraciones tras no obtener pago, algo que la institución no confirmó públicamente.",
+    "datos_expuestos": "La institución no informó datos comprometidos. Reportes especializados sostienen que hubo exfiltración de documentos y publicación posterior en el sitio del grupo atacante, lo que FALP no ha confirmado.",
+    "afectados": null,
+    "respuesta": "FALP informó que detectó la presencia de malware en una de sus unidades y que su equipo de TI trabajaba para resolver el incidente; mantuvo la atención mientras sus plataformas digitales y su call center seguían caídos.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Fundación Arturo López Pérez sufrió ciberataque el martes y no ha logrado volver a la normalidad",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso/noticia/fundacion-arturo-lopez-perez-sufrio-ciberataque-el-martes-y-no-ha-logrado-volver-a-la-normalidad/IPGUAP4JNBA7HEZKIAGHTANLQY/",
+        "fecha": "2024-12-12"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "El Instituto Oncológico FALP sufre ataque de INC Ransomware",
+        "medio": "CronUp Ciberseguridad",
+        "url": "https://www.cronup.com/chile-el-instituto-oncologico-falp-sufre-ataque-de-inc-ransomware/",
+        "fecha": "2024-12-12"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No se encontró comunicado público de FALP ni información sobre denuncias ante el CSIRT de Gobierno, la PDI o el Ministerio Público; tampoco sobre datos de pacientes comprometidos. La atribución a INC Ransom y la publicación de archivos a fines de diciembre de 2024 provienen de firmas de ciberseguridad (CronUp, security-chu) que se basan en el sitio de filtraciones del grupo: por eso el detalle lo atribuye y la ficha no lo da por confirmado. Sigla sugerida: FALP. Logo pendiente de revisión en static/logos/logos.tsv.\n\nMarzo de 2024 quedó sin casos nuevos: la búsqueda del mes solo arrojó el caso Zapping ya registrado y las demandas de clientes contra GTD por el ciberataque de octubre de 2023 (The Clinic, 19-03-2024; La Tercera), que corresponden a un caso que se hizo público en 2023 y quedó fuera del período pedido."
+  },
+  {
+    "slug": "usm-2024-11-14",
+    "organizacion": "Universidad Técnica Federico Santa María",
+    "sector": "Educación",
+    "fecha": "2024-11-14",
+    "fecha_incidente": "2024-10-24",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "RansomHub filtra datos de estudiantes y académicos de la U. Técnica Federico Santa María",
+    "resumen": "El grupo RansomHub publicó en la dark web archivos extraídos de la Universidad Técnica Federico Santa María con datos de estudiantes, académicos y centros de alumnos. La universidad reconoció un incidente de seguridad informática ocurrido el 24 de octubre de 2024 y dijo que fue detenido a tiempo, con impacto controlado.",
+    "detalle": "Según Fast Check y CNN Chile, el grupo RansomHub anunció a comienzos de noviembre de 2024 el robo de información de la universidad y días después publicó los archivos en su sitio de filtraciones. Entre el material revisado por la prensa hay planillas con nombres, RUT, sede, carrera y año de ingreso de estudiantes de pregrado y postgrado, listados de integrantes de centros de alumnos y de profesores, nóminas de estudiantes deudores del Fondo Solidario con nombre, RUT, correo y fecha de cobro, mapas de las sedes y correos de la mesa de servicios.\n\nLa institución señaló que «el 24 de octubre se registró un incidente de seguridad informática, el cual fue detenido a tiempo gracias a protocolos establecidos para estos casos, generando un impacto controlado en nuestros servicios». Las cifras del volumen filtrado difieren entre los reportes: CNN Chile habla de 14 GB publicados y otros medios especializados, de 46 GB.",
+    "datos_expuestos": "Según la prensa que revisó los archivos: nombre, RUT, sede, carrera y año de ingreso de estudiantes, datos de profesores y de centros de alumnos, nóminas de deudores del Fondo Solidario con correo y fecha de cobro, y correos institucionales.",
+    "afectados": null,
+    "respuesta": "La universidad reconoció un incidente de seguridad informática el 24 de octubre de 2024, afirmó que fue detenido a tiempo gracias a sus protocolos y que el impacto en sus servicios fue controlado.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackean a la U. Santa María y exponen miles de datos de alumnos en la dark web",
+        "medio": "Fast Check CL",
+        "url": "https://www.fastcheck.cl/2024/11/14/hackean-a-la-u-santa-maria-y-exponen-miles-de-datos-de-alumnos-en-la-dark-web/",
+        "fecha": "2024-11-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo a la Universidad Santa María: Datos de estudiantes y académicos fueron vulnerados y publicados en la dark web",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/hackeo-universidad-santa-maria-datos-estudiantes-academicos-vulnerados-publicados-dark-web_20241116/",
+        "fecha": "2024-11-16"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "46 gigabytes de datos habrían sido filtrados tras ciberataque a la USM",
+        "medio": "NIVEL4 Labs",
+        "url": "https://blog.nivel4.com/brecha-de-datos/46-gigabytes-de-datos-habrian-sido-filtrados-tras-ciberataque-a-la-usm",
+        "fecha": "2024-11-18"
+      }
+    ],
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "RUT",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por Fast Check y CNN Chile"
+      },
+      {
+        "dato": "Nombre",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por Fast Check y CNN Chile"
+      },
+      {
+        "dato": "Correo electrónico",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por Fast Check y CNN Chile"
+      },
+      {
+        "dato": "Teléfono de contacto",
+        "confirmado": false,
+        "nota": "Según los reportes de prensa sobre los listados de estudiantes y profesores"
+      },
+      {
+        "dato": "Sede, carrera y año de ingreso",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por CNN Chile"
+      },
+      {
+        "dato": "Condición de deudor del Fondo Solidario y fecha de cobro",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por CNN Chile"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Hay discrepancia en el volumen filtrado: 14 GB según CNN Chile y 46 GB según NIVEL4 y otros reportes especializados. La universidad reconoce el incidente pero no se pronunció públicamente sobre el alcance de los datos expuestos ni sobre denuncias ante la PDI o el Ministerio Público. La atribución a RansomHub proviene del sitio de filtraciones del grupo, citado por la prensa. Sigla sugerida: USM. Logo pendiente de revisión en static/logos/logos.tsv."
+  },
+  {
+    "slug": "renta4-2024-10-30",
+    "organizacion": "Renta 4 Corredores de Bolsa",
+    "sector": "Finanzas",
+    "fecha": "2024-10-30",
+    "fecha_incidente": null,
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Renta 4 se querella por acceso ilícito y fraude informático de un exoperador",
+    "resumen": "Renta 4 Corredores de Bolsa presentó el 4 de octubre de 2024 una querella por acceso ilícito y fraude informático contra un exoperador de mesa y su madre, por operaciones irregulares hechas desde los sistemas internos de la corredora que le habrían significado un perjuicio de unos US$383 mil.",
+    "detalle": "Según La Tercera, que revisó la querella presentada ante el 4° Juzgado de Garantía de Santiago, un exoperador de mesa usó su conocimiento y sus accesos a los sistemas internos de la corredora (I-Manager y Shell) para crear una cuenta de cliente a nombre de un familiar y realizar operaciones de alto riesgo, quedándose con las ganancias y traspasando las pérdidas a la cuenta de otro cliente. La acción invoca además una suplantación de identidad digital para concretar una transferencia, figura sancionada por la Ley 21.459.\n\nLa corredora señaló que, «en el contexto de auditorías internas y controles de riesgo», detectó un uso indebido de sus sistemas internos que derivó en operaciones irregulares de un exempleado, y que por eso puso los antecedentes en conocimiento del Ministerio Público. El perjuicio consignado en la querella asciende a US$383 mil, unos $359 millones.",
+    "datos_expuestos": "Según la querella, se usaron accesos a los sistemas internos de la corredora y una suplantación de identidad digital para abrir y operar una cuenta a nombre de un tercero; no se reportan bases de datos de clientes filtradas.",
+    "afectados": null,
+    "respuesta": "Renta 4 dijo haber detectado el uso indebido de sus sistemas en auditorías internas y controles de riesgo, haber puesto los antecedentes en conocimiento del Ministerio Público y haber presentado una querella por acceso ilícito y fraude informático.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Contra exempleado y su madre: la querella de la corredora de Bolsa Renta4 por fraude informático",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso-pm/noticia/contra-exempleado-y-su-madre-la-querella-de-la-corredora-de-bolsa-renta4-por-fraude-informatico/B5T3MY22B5H3NM6ZA4JVFC4C6U/",
+        "fecha": "2024-10-30"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella de la corredora, presentada el 4 de octubre de 2024",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió los antecedentes puestos por la corredora",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Identidad de una persona usada para abrir una cuenta de cliente (suplantación digital)",
+        "confirmado": true,
+        "nota": "Según la querella de Renta 4, citada por La Tercera"
+      },
+      {
+        "dato": "Credenciales y accesos a los sistemas internos de la corredora (I-Manager y Shell)",
+        "confirmado": true,
+        "nota": "Según la querella de Renta 4, citada por La Tercera"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "La querella es del 4 de octubre de 2024 y la nota de La Tercera del 30 de octubre: se usó como fecha pública la de la publicación. Se omiten los nombres de los involucrados y del cliente perjudicado que sí aparecen en la nota. Una sola fuente; no se verificó si el caso fue informado a la CMF. Logo pendiente de revisión en static/logos/logos.tsv."
+  },
+  {
+    "slug": "santander-2024-10-30",
+    "organizacion": "Banco Santander Chile",
+    "sector": "Banca",
+    "fecha": "2024-10-30",
+    "fecha_incidente": "2024-10-18",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "Santander se querella por ataques de denegación de servicio a su banca digital",
+    "resumen": "Banco Santander Chile presentó una acción penal por una serie de ataques de denegación de servicio ocurridos entre el 18 y el 22 de octubre de 2024, que dejaron a más de 321 mil usuarios con dificultades para conectarse a la banca por internet y móvil.",
+    "detalle": "Según BioBioChile, el banco informó que entre el 18 y el 22 de octubre de 2024 sufrió ataques de denegación de servicio distribuida (DDoS), es decir, saturación de sus enlaces con tráfico para dejarlos fuera de operación. El día de mayor impacto fue el sábado 19, con cerca de cuatro horas de problemas, y en total más de 321 mil usuarios no pudieron completar operaciones.\n\nEl banco señaló que el ataque apuntó a sus enlaces y no directamente a sus portales, y planteó entre los posibles objetivos el daño económico por eventuales multas, la extorsión o el activismo. Indicó que, detectada la existencia del ilícito, recopiló evidencia y presentó una acción penal para identificar a los responsables, y que informó a la CMF, al Sernac y a los clientes afectados.",
+    "datos_expuestos": "El banco no reportó acceso ni robo de información: el ataque buscó saturar sus enlaces e impedir la conexión a la banca por internet y móvil.",
+    "afectados": 321000,
+    "respuesta": "Santander dijo haber recopilado evidencia y presentado una acción penal para identificar a los responsables, y haber informado del ataque a la CMF, al Sernac y a los clientes afectados.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Santander se querella por ciberataque: afectó a más de 320 mil clientes y duró varios días",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2024/10/30/santander-se-querella-por-ciberataque-afecto-a-mas-de-320-mil-clientes-y-duro-varios-dias.shtml",
+        "fecha": "2024-10-30"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Comisión para el Mercado Financiero (CMF)",
+        "rol": "Fue informada del ataque por el banco",
+        "confirmado": true
+      },
+      {
+        "nombre": "SERNAC",
+        "rol": "Fue informado del ataque por el banco",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "bajo",
+    "riesgo_nota": "Fue una denegación de servicio: afectó la disponibilidad de la banca digital, sin datos personales comprometidos según el banco.",
+    "notas": "Es un incidente distinto del ya registrado santander-2024-05-14 (acceso no autorizado a una base de datos en un proveedor): aquí se trata de ataques DDoS en octubre de 2024. Una sola fuente; la nota no precisa ante qué tribunal se presentó la acción penal. La cifra de 321 mil corresponde a usuarios con dificultades de conexión, no a personas con datos expuestos."
+  },
+  {
+    "slug": "bienes-nacionales-2024-10-09",
+    "organizacion": "Ministerio de Bienes Nacionales",
+    "sector": "Sector público",
+    "fecha": "2024-10-09",
+    "fecha_incidente": "2024-10-07",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Bienes Nacionales denuncia ante la PDI una vulneración de sus plataformas digitales",
+    "resumen": "El Ministerio de Bienes Nacionales informó que la noche del 7 de octubre de 2024 detectó un problema que dejó inoperativas sus plataformas tecnológicas, entre ellas su sitio web, y que el 8 de octubre denunció el hecho ante la Brigada del Cibercrimen de la PDI.",
+    "detalle": "Según Cooperativa, BioBioChile y La Tercera, la cartera señaló que «se detectó un problema que afectó las plataformas tecnológicas de la institución», lo que dejó los servicios fuera de operación por cerca de dos días, con funcionarios sin poder acceder a los sistemas y el sitio web caído.\n\nEl ministerio indicó que tras detectar el hecho contactó a la Coordinación Nacional de Ciberseguridad y al CSIRT de Gobierno, y que al día siguiente presentó una denuncia ante la PDI. Mientras duró la indisponibilidad reforzó la atención presencial y priorizó los trámites más demandados por instituciones y público general. No informó si hubo datos comprometidos.",
+    "datos_expuestos": "El ministerio no informó datos comprometidos: describió la caída de sus plataformas tecnológicas y la interrupción de sus servicios.",
+    "afectados": null,
+    "respuesta": "El ministerio dijo haber contactado a la Coordinación Nacional de Ciberseguridad y al CSIRT de Gobierno, haber denunciado el hecho ante la PDI el 8 de octubre y haber reforzado la atención presencial para mantener la continuidad de los trámites.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Bienes Nacionales denunció vulneración de sus plataformas digitales",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/pais/gobierno/gabinete/bienes-nacionales-denuncio-vulneracion-de-sus-plataformas-digitales/2024-10-09/234604.html",
+        "fecha": "2024-10-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Bienes Nacionales denuncia vulneración de sus plataformas digitales a la PDI: sitio web dejó de operar",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2024/10/09/bienes-nacionales-denuncia-vulneracion-de-sus-plataformas-digitales-a-la-pdi-sitio-web-dejo-de-operar.shtml",
+        "fecha": "2024-10-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ministerio de Bienes Nacionales denuncia ante la PDI una vulneración de sus plataformas digitales",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/nacional/noticia/ministerio-de-bienes-nacionales-denuncia-ante-la-pdi-una-vulneracion-de-sus-plataformas-digitales/Y6FXKD3CZBF4RNNZPFUVGXZYPE/",
+        "fecha": "2024-10-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ministerio de Bienes Nacionales presenta denuncia ante la PDI por problema en sus plataformas tecnológicas",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/ministerio-bienes-nacionales-denuncia-ante-pdi-problema-plataformas-tecnologicas/",
+        "fecha": "2024-10-09"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "PDI, Brigada del Cibercrimen",
+        "rol": "Recibió la denuncia del ministerio el 8 de octubre de 2024",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT de Gobierno",
+        "rol": "Trabajó con el ministerio en la resolución del incidente",
+        "confirmado": true
+      },
+      {
+        "nombre": "Coordinación Nacional de Ciberseguridad",
+        "rol": "Fue contactada por el ministerio tras detectar el problema",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "El ministerio no precisó el tipo de ataque ni si hubo extracción de información, y no se encontró información posterior sobre el resultado de la denuncia. En octubre de 2024 aún no existía la ANCI: el caso lo tomó el CSIRT de Gobierno. Logo pendiente de revisión en static/logos/logos.tsv."
+  },
+  {
+    "slug": "tribunal-tributario-aduanero-2024-10-03",
+    "organizacion": "Tribunal Tributario y Aduanero",
+    "sector": "Sector público",
+    "fecha": "2024-10-03",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Filtran en la dark web claves y documentos del Tribunal Tributario y Aduanero",
+    "resumen": "Fast Check reportó que el grupo RansomHub publicó en la dark web documentos del Tribunal Tributario y Aduanero, entre ellos claves de acceso, correos, expedientes y fallos de su unidad de administración. El tribunal dijo que el ataque afectó un computador de soporte y que el sistema de causas no fue comprometido.",
+    "detalle": "Según Fast Check, que revisó el material publicado, entre los archivos filtrados hay contraseñas, correos electrónicos y documentación administrativa, además de expedientes y fallos vinculados a la unidad de administración de la institución.\n\nConsultada por el medio, la administración del tribunal respondió que el ataque afectó a un computador de soporte de la institución y descartó que el sistema de tramitación de causas se viera comprometido. No se encontró un comunicado público del tribunal ni información sobre denuncias a la PDI o al Ministerio Público.",
+    "datos_expuestos": "Según Fast Check, entre lo publicado hay claves de acceso, correos electrónicos, expedientes y fallos de la unidad de administración del tribunal.",
+    "afectados": null,
+    "respuesta": "La administración del tribunal afirmó que el ataque afectó a un computador de soporte de la institución y que el sistema de causas no fue comprometido.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackean al Tribunal Tributario y Aduanero y filtran claves, correos y documentos de la unidad de administración en la dark web",
+        "medio": "Fast Check CL",
+        "url": "https://www.fastcheck.cl/2024/10/03/hackean-al-tribunal-tributario-aduanero-y-filtran-claves-correos-y-documentos-de-la-unidad-de-administracion-en-la-dark-web/",
+        "fecha": "2024-10-03"
+      }
+    ],
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "Claves de acceso de la institución",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por Fast Check"
+      },
+      {
+        "dato": "Correos electrónicos institucionales",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por Fast Check"
+      },
+      {
+        "dato": "Expedientes y fallos de la unidad de administración",
+        "confirmado": false,
+        "nota": "Según la revisión de los archivos filtrados hecha por Fast Check"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Caso con una sola fuente (Fast Check). Hay discrepancia entre la versión del tribunal —un computador de soporte, sin afectar el sistema de causas— y el contenido que el medio dice haber revisado. La atribución a RansomHub proviene del sitio de filtraciones del grupo citado por el medio, no de la institución. Falta precisar de qué tribunal tributario y aduanero se trata (hay uno por región) y si hubo denuncia ante la PDI o el Ministerio Público. Sigla sugerida: TTA."
+  },
+  {
+    "slug": "walmart-chile-2024-09-12",
+    "organizacion": "Walmart Chile",
+    "sector": "Retail",
+    "fecha": "2024-09-12",
+    "fecha_incidente": "2024-04-24",
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Walmart Chile se querella contra exejecutivo por enviarse información estratégica interna",
+    "resumen": "Walmart Chile llevó a tribunales a un exejecutivo al que acusa de enviar a su correo personal cinco mensajes con documentos confidenciales de la compañía el 24 de abril de 2024, pocos días después de que le comunicaran su desvinculación.",
+    "detalle": "Según BioBioChile, la acción judicial de la cadena apunta a un ejecutivo con el cargo de «group product manager» que, tras ser informado de su salida en el marco de una reestructuración, habría enviado cinco correos desde su casilla corporativa a una personal con archivos sobre definiciones de organización del negocio, operaciones, procedimientos y estrategias comerciales, entre ellos material referido a la estrategia de omnicanalidad, la infraestructura de TI y cifras de crecimiento.\n\nLa empresa sostuvo que la divulgación de esa información a terceros puede afectar su plan estratégico. El exejecutivo no respondió las consultas del medio. El reporte no detalla qué tribunal recibió la acción ni los delitos invocados.",
+    "datos_expuestos": "Según la acción judicial, se trata de documentos internos sobre organización del negocio, operaciones, procedimientos, estrategia comercial, infraestructura TI y cifras de crecimiento; no se mencionan datos de clientes.",
+    "afectados": null,
+    "respuesta": "Walmart Chile recurrió a tribunales contra el exejecutivo y advirtió que la divulgación de la información a terceros puede impactar su plan estratégico.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Walmart Chile llega a tribunales por ex ejecutivo: Habría tomado datos confidenciales antes de despido",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2024/09/12/walmart-chile-llega-a-tribunales-por-ex-ejecutivo-habria-tomado-datos-confidenciales-antes-de-despido.shtml",
+        "fecha": "2024-09-12"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "bajo",
+    "riesgo_nota": "La información comprometida es estratégica y comercial de la empresa; no hay datos personales de clientes ni trabajadores involucrados.",
+    "notas": "Caso con una sola fuente (BioBioChile) y sin detalle del tribunal ni de los delitos. Es distinto del ya registrado walmart-chile-2025-01-07 (fraude con ClaveÚnica y facturas en el SII): si el sitio agrupa por organización, conviene dejar claro que son dos incidentes separados."
+  },
+  {
+    "slug": "caja-los-andes-2024-08-16",
+    "organizacion": "Caja de Compensación Los Andes",
+    "sector": "Previsión",
+    "fecha": "2024-08-16",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "desmentido",
+    "titulo": "Caja Los Andes desmiente reporte sobre una base de datos expuesta con 10 millones de personas",
+    "resumen": "El medio especializado Cybernews afirmó haber encontrado en julio de 2024 una base de datos de Caja Los Andes accesible desde internet sin autenticación, con información de más de 10 millones de personas. La caja de compensación desmintió categóricamente el reporte y dijo no registrar ninguna contingencia de seguridad.",
+    "detalle": "Según el equipo de investigación de Cybernews, el 4 de julio de 2024 detectó una instancia de base de datos Apache Cassandra de Caja Los Andes expuesta en internet sin autenticación, con registros que incluirían nombres, direcciones, fechas de nacimiento, teléfonos, correos y detalles de crédito de más de 10 millones de personas. El sitio atribuyó la exposición a una configuración incorrecta y no a una intrusión, y afirmó que tras su aviso la instancia quedó cerrada.\n\nCaja Los Andes respondió con un comunicado, difundido por Publimetro el 16 de agosto de 2024, en que afirmó desconocer «categóricamente» la información entregada por Cybernews, sostuvo que no registraba ninguna contingencia de seguridad y calificó la publicación como un conjunto de afirmaciones infundadas que no son veraces. La institución señala tener alrededor de cuatro millones de afiliados, cifra muy inferior a la del reporte.",
+    "datos_expuestos": "Según Cybernews, la base habría contenido nombres, direcciones, fechas de nacimiento, teléfonos, correos y detalles de uso de crédito; Caja Los Andes niega que haya existido tal exposición.",
+    "afectados": null,
+    "respuesta": "Caja Los Andes desmintió categóricamente el reporte, afirmó que no registraba contingencias de seguridad y calificó la publicación de Cybernews como infundada y no veraz.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Caja Los Andes desmiente categóricamente reportes sobre una supuesta filtración de datos de afiliados",
+        "medio": "Publimetro",
+        "url": "https://www.publimetro.cl/noticias/2024/08/16/caja-los-andes-desmiente-categoricamente-reportes-sobre-una-supuesta-filtracion-de-datos-de-afiliados/",
+        "fecha": "2024-08-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Data of more than half of Chile's population exposed in massive leak",
+        "medio": "Cybernews",
+        "url": "https://cybernews.com/security/caja-los-andes-chile-data-leak/",
+        "fecha": "2024-08-14"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Equipo de investigación de Cybernews",
+        "rol": "Dice haber encontrado la base de datos expuesta y haber avisado a la institución",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombre",
+        "confirmado": false,
+        "nota": "Solo lo afirma Cybernews; Caja Los Andes lo desmiente"
+      },
+      {
+        "dato": "Dirección",
+        "confirmado": false,
+        "nota": "Solo lo afirma Cybernews; Caja Los Andes lo desmiente"
+      },
+      {
+        "dato": "Fecha de nacimiento",
+        "confirmado": false,
+        "nota": "Solo lo afirma Cybernews; Caja Los Andes lo desmiente"
+      },
+      {
+        "dato": "Teléfono y correo electrónico",
+        "confirmado": false,
+        "nota": "Solo lo afirma Cybernews; Caja Los Andes lo desmiente"
+      },
+      {
+        "dato": "Detalles del uso de crédito",
+        "confirmado": false,
+        "nota": "Solo lo afirma Cybernews; Caja Los Andes lo desmiente"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "La fecha pública usada es la del comunicado de desmentido recogido por Publimetro (16 de agosto de 2024); el reporte de Cybernews circuló unos días antes y su fecha exacta no quedó verificada al leer la ficha indexada. Cybernews fija el hallazgo el 4 de julio de 2024, pero como es un hecho solo afirmado por ese medio no se usó como fecha_incidente. afectados queda en null porque la cifra de 10 millones solo la sostiene Cybernews y la institución la niega. No se encontró cobertura del caso en medios chilenos grandes ni pronunciamiento de la Superintendencia de Seguridad Social. Logo pendiente en static/logos/logos.tsv."
+  },
+  {
+    "slug": "nic-chile-2024-07-04",
+    "organizacion": "NIC Chile",
+    "sector": "Tecnología",
+    "fecha": "2024-07-04",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "NIC Chile confirma accesos no autorizados a cuentas y cambios de DNS en dominios .cl",
+    "resumen": "NIC Chile, administrador de los dominios .cl, informó el 4 de julio de 2024 que un atacante accedió sin autorización a cuentas de usuarios aprovechando contraseñas débiles o robadas con infostealers, y en algunos casos cambió los servidores DNS asociados, con lo que sitios web quedaron redirigidos de forma fraudulenta.",
+    "detalle": "En su comunicación a los usuarios, recogida por CNN Chile y La Cuarta, NIC Chile señaló que no hubo vulneración de sus sistemas, sino acceso no autorizado a cuentas de usuario mediante contraseñas obtenidas por terceros, al parecer con programas maliciosos del tipo infostealer. En parte de esas cuentas se modificó la información de los servidores DNS de los dominios, lo que derivó en que algunos sitios quedaran apuntando a hostings controlados por el atacante.\n\nLa organización dijo haber revertido los cambios no autorizados, bloqueado cuentas y dominios comprometidos y levantado un catastro de las cuentas afectadas, además de reportar el incidente al CSIRT de Gobierno. En un anuncio posterior, del 25 de julio de 2024, detalló las medidas adoptadas: captcha para frenar intentos automáticos de ingreso, reglas más estrictas para las contraseñas, segundo factor de autenticación por código al correo, mejoras de monitoreo y, a futuro, códigos TOTP.",
+    "datos_expuestos": "Según NIC Chile, se usaron contraseñas de cuentas de usuario obtenidas fuera de sus sistemas y en algunos casos se alteró la configuración de servidores DNS de los dominios administrados.",
+    "afectados": null,
+    "respuesta": "NIC Chile revirtió los cambios no autorizados, bloqueó cuentas y dominios comprometidos, levantó un catastro de cuentas afectadas, reportó el caso al CSIRT de Gobierno y anunció captcha, reglas de contraseñas más estrictas, segundo factor de autenticación y mejoras de monitoreo.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Actualización respecto de medidas de seguridad",
+        "medio": "NIC Chile",
+        "url": "https://www.nic.cl/anuncios/20240725-medidas.html",
+        "fecha": "2024-07-25"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Centro de información de redes reporta ataque de ciberseguridad que afectó a múltiples usuarios con dominio \".CL\"",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/reportan-ataque-ciberseguridad-usuarios-dominio-cl/",
+        "fecha": "2024-07-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "NIC Chile avisa de incidente de ciberseguridad: \"Atacante aprovechó debilidad de algunas contraseñas\"",
+        "medio": "La Cuarta",
+        "url": "https://www.lacuarta.com/chile/noticia/nic-chile-avisa-de-incidente-de-ciberseguridad-atacante-aprovecho-debilidad-de-algunas-contrasenas/BY7ZISGOH5HKPK227MYZAEJIOI/",
+        "fecha": "2024-07-04"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "NIC Chile reporta incidente de intrusión que afectó a cuentas de clientes",
+        "medio": "NIVEL4 Labs",
+        "url": "https://blog.nivel4.com/noticias/nic-chile-reporta-incidente-de-intrusion-que-afecto-a-cuentas-de-clientes",
+        "fecha": "2024-07-05"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "CSIRT de Gobierno",
+        "rol": "Recibió el reporte del incidente de NIC Chile",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales de cuentas de usuarios de dominios .cl",
+        "confirmado": true,
+        "nota": "NIC Chile dice que se obtuvieron fuera de sus sistemas, al parecer con infostealers"
+      },
+      {
+        "dato": "Configuración de servidores DNS de dominios .cl",
+        "confirmado": true,
+        "nota": "Según NIC Chile, en algunas cuentas se modificaron los DNS y los sitios quedaron redirigidos"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "NIC Chile no informó cuántas cuentas ni cuántos dominios se vieron afectados. El anuncio oficial enlazado es el del 25 de julio de 2024, con las medidas; el aviso inicial es del 4 de julio y se conoce por CNN Chile y La Cuarta. NIC Chile depende del Departamento de Ciencias de la Computación de la Universidad de Chile: conviene decidir si la ficha va a su nombre o al de la universidad. Logo pendiente de revisión en static/logos/logos.tsv."
+  },
+  {
+    "slug": "pc-factory-2024-06-24",
+    "organizacion": "PC Factory",
+    "sector": "Retail",
+    "fecha": "2024-06-24",
+    "fecha_incidente": null,
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "PC Factory se querella por ataque y fraude informático tras 96 ventas no cobradas",
+    "resumen": "PC Factory presentó una querella por ataque y fraude informático después de detectar 96 operaciones de venta, por unos $150 millones, que no fueron cobradas a los compradores pese a que los productos sí se despacharon o retiraron.",
+    "detalle": "Según Fast Check, la cadena de tiendas de tecnología detectó una falla en su sistema de pagos, aprovechada entre diciembre de 2023 y marzo de 2024, que permitió completar compras sin que el cobro llegara a concretarse. La empresa contabilizó 96 operaciones en esa condición, por una suma cercana a los $150 millones, y recalcó que todos los productos fueron despachados o retirados por los compradores.\n\nCon esos antecedentes, PC Factory presentó una querella por ataque y fraude informático. Los reportes revisados no mencionan que se haya visto comprometida información de clientes.",
+    "datos_expuestos": "No hay reportes de datos personales expuestos: el caso trata de ventas que no se cobraron por una falla aprovechada en el sistema de pagos.",
+    "afectados": null,
+    "respuesta": "La empresa revisó sus operaciones, cuantificó 96 ventas no cobradas por unos $150 millones y presentó una querella criminal por ataque y fraude informático, según Fast Check.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "PC Factory detectó 96 operaciones de ventas que no fueron cobradas a los clientes: la suma alcanzaría los $150 millones",
+        "medio": "Fast Check CL",
+        "url": "https://www.fastcheck.cl/2024/06/24/pc-factory-detecto-96-operaciones-de-ventas-que-no-fueron-cobradas-a-los-clientes-la-suma-alcanzaria-los-150-millones/",
+        "fecha": "2024-06-24"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "bajo",
+    "riesgo_nota": "No hay datos personales comprometidos: el incidente afectó el cobro de ventas, no bases de datos de clientes.",
+    "notas": "Caso respaldado por una sola fuente (Fast Check), y parte de la nota está tras registro, por lo que no se pudo leer completa: conviene confirmar el monto, el tribunal y la calificación de los delitos antes de publicar. Queda en duda si corresponde al alcance del registro, porque es un fraude por una falla en el flujo de pago y no una brecha de datos; se incluye por la querella por «ataque y fraude informático»."
+  },
+  {
+    "slug": "antofagasta-minerals-2024-06-10",
+    "organizacion": "Antofagasta Minerals",
+    "sector": "Minería",
+    "fecha": "2024-06-10",
+    "fecha_incidente": "2024-05-14",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Facturas falsas por $373 millones tras vulnerar claves del SII de Antofagasta Minerals",
+    "resumen": "Según Interferencia, terceros cambiaron las claves del SII de altos ejecutivos de Antofagasta Minerals en mayo de 2024 y emitieron seis facturas falsas por $373 millones, que luego factorizaron. La minera presentó una querella ante el 4° Juzgado de Garantía de Santiago.",
+    "detalle": "De acuerdo con la querella del grupo minero reseñada por Interferencia y por el medio regional Regionalista, la intrusión habría comenzado al menos el 14 de mayo de 2024 sin ser detectada. El 16 de mayo, la gerencia de riesgo corporativo recibió una notificación del SII por un cambio de contraseña y al día siguiente se registraron nuevos intentos sobre esas credenciales, lo que derivó en la denuncia al servicio. Entre el 20 y el 25 de mayo el equipo contable detectó diferencias entre facturas legítimas y falsas.\n\nSegún la acción judicial, los atacantes comprometieron las claves tributarias de tres ejecutivos —gerencias general, de finanzas y tributaria— y crearon correos falsos con el dominio corporativo de la compañía para que supuestos trabajadores confirmaran a las factoring que las facturas eran legítimas. Así lograron emitir y factorizar seis documentos por unos $373 millones a través de distintos intermediarios financieros. La querella se presentó ante el 4° Juzgado de Garantía de Santiago y la investigación quedó radicada en la Fiscalía Oriente.",
+    "datos_expuestos": "Según la querella, se vulneraron las claves del SII de tres ejecutivos y se crearon correos falsos con el dominio corporativo; no se reportan datos personales de terceros comprometidos.",
+    "afectados": null,
+    "respuesta": "La minera denunció los hechos al SII, inició una investigación interna con su equipo de TI y expertos en ciberseguridad y presentó una querella criminal ante el 4° Juzgado de Garantía de Santiago, según Interferencia.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers vulneran sistema de Antofagasta Minerals y logran emitir facturas falsas por $373 millones",
+        "medio": "Interferencia",
+        "url": "https://interferencia.cl/articulos/hackers-vulneran-sistema-de-antofagasta-minerals-y-logran-emitir-facturas-falsas-por-373",
+        "fecha": "2024-06-10"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Antofagasta Minerals bajo ataque cibernético: $373 millones en facturas falsas",
+        "medio": "Regionalista",
+        "url": "https://regionalista.cl/2024/06/antofagasta-minerals-bajo-ataque-cibernetico-373-millones-en-facturas-falsas/",
+        "fecha": "2024-06-11"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Facturas falsas por $373 millones emitieron cibercriminales que vulneraron sistemas de Antofagasta Minerals",
+        "medio": "NIVEL4 Labs",
+        "url": "https://blog.nivel4.com/cibercrimen/facturas-falsas-por-373-millones-emitieron-cibercriminales-que-vulneraron-sistemas-de-antofagasta-minerals",
+        "fecha": "2024-06-12"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella de la minera",
+        "confirmado": true
+      },
+      {
+        "nombre": "Fiscalía Oriente",
+        "rol": "Quedó a cargo de la investigación, según Interferencia",
+        "confirmado": false
+      },
+      {
+        "nombre": "Servicio de Impuestos Internos (SII)",
+        "rol": "Notificó los cambios de clave y recibió la denuncia de la empresa, según la querella",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Claves tributarias del SII de tres ejecutivos",
+        "confirmado": true,
+        "nota": "Según la querella de Antofagasta Minerals, citada por Interferencia"
+      },
+      {
+        "dato": "Correos corporativos suplantados con el dominio de la empresa",
+        "confirmado": true,
+        "nota": "Según la querella de Antofagasta Minerals, citada por Interferencia"
+      }
+    ],
+    "riesgo": "bajo",
+    "riesgo_nota": "Lo vulnerado son credenciales tributarias y correos corporativos de ejecutivos, usados para un fraude con facturas; no hay bases de datos personales expuestas.",
+    "notas": "Interferencia nombra a los ejecutivos afectados; aquí se omiten sus nombres por tratarse de personas afectadas. No se encontró comunicado público de la compañía: lo que se sabe proviene de la querella reseñada por la prensa. Sigla sugerida AMSA. Revisar logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "microsoft-chile-2024-05-09",
+    "organizacion": "Microsoft Chile",
+    "sector": "Tecnología",
+    "fecha": "2024-05-09",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Microsoft Chile se querella por facturas falsas tras acceso ilícito a su portal del SII",
+    "resumen": "Microsoft Chile presentó una querella por un fraude de más de $212 millones en el que terceros suplantaron a un trabajador de la empresa, emitieron órdenes de compra y facturas falsas y accedieron ilícitamente al portal del SII de la compañía para aceptarlas en minutos.",
+    "detalle": "Según The Clinic, Fast Check y BioBioChile, desde fines de enero de 2024 la filial chilena de Microsoft empezó a recibir órdenes de compra fraudulentas a su nombre, por camiones y otros bienes de alto costo, que indicaban enviar las facturas a un correo ajeno al dominio de la empresa (del tipo «facturacion@portalmicrosoftchile.com»).\n\nDe acuerdo con la querella citada por esos medios, los responsables accedieron además al portal del Servicio de Impuestos Internos de la compañía, lo que les permitió aceptar las facturas en cuestión de minutos y acceder a su carpeta tributaria. El monto de las facturas fraudulentas llegaba a $212,3 millones con IVA, cifra que la empresa advirtió que podía aumentar. La acción se presentó ante un Juzgado de Garantía de Santiago por estafa, falsificación de instrumento privado y mercantil, delitos informáticos y asociación ilícita.",
+    "datos_expuestos": "Según la querella, los atacantes accedieron al portal del SII de la empresa y a su carpeta tributaria, y suplantaron la identidad de un trabajador para validar las facturas.",
+    "afectados": null,
+    "respuesta": "Microsoft Chile presentó una querella criminal por estafa, falsificación de instrumento privado y mercantil, delitos informáticos y asociación ilícita, y advirtió que el perjuicio podría aumentar a medida que avance la investigación.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Microsoft Chile presenta querella por fraude millonario: delincuentes tenían acceso a su portal del SII",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2024/05/09/microsoft-chile-presenta-querella-por-fraude-millonario-212-millones-estafa/",
+        "fecha": "2024-05-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Acusan estafa informática: Microsoft Chile presenta demanda por fraude millonario de $212 millones",
+        "medio": "Fast Check CL",
+        "url": "https://www.fastcheck.cl/2024/05/10/acusan-estafa-informatica-microsoft-chile-presenta-demanda-por-fraude-millonario-de-212-millones/",
+        "fecha": "2024-05-10"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Microsoft Chile denuncia fraude por más de $210M, suplantación y acceso ilícito al portal del SII",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2024/05/12/microsoft-chile-denuncia-fraude-por-mas-de-210m-suplantacion-y-acceso-ilicito-al-portal-del-sii.shtml",
+        "fecha": "2024-05-12"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Microsoft Chile denuncia suplantación y acceso ilícito a portal del SII en millonaria estafa",
+        "medio": "NIVEL4 Labs",
+        "url": "https://blog.nivel4.com/brecha-de-datos/microsoft-chile-denuncia-suplantacion-y-acceso-ilicito-a-portal-del-sii-en-millonaria-estafa",
+        "fecha": "2024-05-17"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella de la empresa",
+        "confirmado": true
+      },
+      {
+        "nombre": "Servicio de Impuestos Internos (SII)",
+        "rol": "Plataforma a la que, según la querella, los atacantes accedieron para aceptar las facturas falsas",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales y acceso al portal del SII de la empresa",
+        "confirmado": true,
+        "nota": "Según la querella de Microsoft Chile, citada por The Clinic y BioBioChile"
+      },
+      {
+        "dato": "Carpeta tributaria de la empresa",
+        "confirmado": true,
+        "nota": "Según la querella de Microsoft Chile, citada por BioBioChile"
+      },
+      {
+        "dato": "Identidad de un trabajador de la empresa, suplantada en las órdenes de compra",
+        "confirmado": true,
+        "nota": "Según la querella de Microsoft Chile, citada por The Clinic"
+      }
+    ],
+    "riesgo": "bajo",
+    "riesgo_nota": "Lo comprometido es información tributaria y comercial de la empresa, no bases de datos con información personal de clientes.",
+    "notas": "The Clinic bloquea la lectura directa (403); los detalles se verificaron con la nota de NIVEL4, que cita la querella, y con los extractos de Fast Check y BioBioChile. No se precisa cuál de los juzgados de garantía de Santiago recibió la acción. Caso de la misma familia que los ya registrados de Walmart (ClaveÚnica, enero de 2025), Integramédica/Bupa y Antofagasta Minerals."
+  },
+  {
+    "slug": "ixmetro-powerhost-2024-04-02",
+    "organizacion": "IxMetro PowerHost",
+    "sector": "Tecnología",
+    "fecha": "2024-04-02",
+    "fecha_incidente": null,
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware SEXi cifra servidores VMware y respaldos del hosting chileno IxMetro PowerHost",
+    "resumen": "El proveedor chileno de hosting y datacenter IxMetro PowerHost sufrió un ataque del nuevo ransomware SEXi que cifró sus servidores VMware ESXi y también los respaldos, dejando fuera de servicio sitios y servicios de sus clientes. Su CEO dijo que no pagaría el rescate, cifrado en unos 2 bitcoin por víctima.",
+    "detalle": "Según SC Media, Heimdal Security y el blog Segu-Info, la madrugada de un sábado de fines de marzo de 2024 la división chilena de PowerHost, IxMetro, avisó a sus clientes que varios de sus servidores VMware ESXi —los que alojan servidores privados virtuales— habían sido cifrados por un ransomware entonces desconocido, bautizado SEXi por la extensión que agrega a los archivos y por su nota de rescate «SEXi.txt».\n\nLos reportes indican que el cifrado alcanzó también a las copias de seguridad, por lo que una parte importante de los sitios y servicios alojados quedó indisponible y la restauración se volvió incierta. El CEO de PowerHost, citado por esos medios, señaló que los atacantes pidieron dos bitcoin por víctima, lo que sumaba del orden de US$140 millones, y descartó negociar siguiendo la recomendación de las policías. La empresa pidió disculpas a sus clientes y ofreció sistemas nuevos a quienes conservaban el contenido de sus sitios.",
+    "datos_expuestos": "Los reportes no mencionan robo ni publicación de datos: el impacto descrito es el cifrado de servidores y respaldos, con caída de sitios y servicios de clientes.",
+    "afectados": null,
+    "respuesta": "IxMetro PowerHost avisó a sus clientes del ataque, descartó pagar el rescate siguiendo la recomendación de las policías y ofreció levantar sistemas nuevos a los clientes de VPS que conservaran el contenido de sus sitios, según declaraciones de su CEO a la prensa especializada.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Powerhost's ESXi Servers Encrypted with New SEXi Ransomware",
+        "medio": "Heimdal Security",
+        "url": "https://heimdalsecurity.com/blog/powerhosts-esxi-servers-encrypted-with-new-sexi-ransomware/",
+        "fecha": "2024-04-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Novel SEXi ransomware compromises IxMetro PowerHost's VMware servers",
+        "medio": "SC Media",
+        "url": "https://www.scworld.com/brief/novel-sexi-ransomware-compromises-ixmetro-powerhosts-vmware-servers",
+        "fecha": "2024-04-03"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Nuevo ransomware SEXi, activo en Latinoamérica",
+        "medio": "Segu-Info",
+        "url": "https://blog.segu-info.com.ar/2024/04/nuevo-ransomware-sexi-activo-en.html",
+        "fecha": "2024-04-02"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "bajo",
+    "riesgo_nota": "No hay reportes de datos personales expuestos: el efecto descrito es el cifrado de servidores y respaldos, es decir, pérdida de disponibilidad para los clientes del hosting.",
+    "notas": "Las fuentes hablan de un ataque «la madrugada del sábado» (sería el 30 de marzo de 2024), sin fecha exacta, por eso fecha_incidente queda en null; la fecha pública corresponde a los primeros reportes del 1 al 3 de abril de 2024. Solo se encontró cobertura de prensa especializada internacional (SC Media, Heimdal, Segu-Info, elhacker.net); no se halló cobertura de medios chilenos generales ni comunicado publicado por la empresa. Segu-Info y SC Media bloquean la lectura directa (403): los detalles se verificaron en Heimdal y en los extractos indexados. Organización sin logo conocido en static/logos/logos.tsv: dejar anotado para revisión."
+  },
+  {
+    "slug": "afp-modelo-2024-02-05",
+    "organizacion": "AFP Modelo",
+    "sector": "Previsión",
+    "fecha": "2024-02-05",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "AFP Modelo se querella por accesos ilícitos y giros fraudulentos en cuentas de afiliados",
+    "resumen": "AFP Modelo informó un «evento informático» de fines de 2023 en que terceros vulneraron las claves web de afiliados, suplantaron su identidad y cambiaron sus datos de contacto y bancarios para girar desde sus Cuentas de Ahorro Voluntario. La administradora presentó querellas por acceso ilícito, fraude informático y usurpación de nombre.",
+    "detalle": "Según Emol, Diario Financiero y The Clinic, personas no identificadas ingresaron al sitio web de AFP Modelo vulnerando las claves de acceso de una serie de afiliados y suplantando su identidad. Una vez dentro de las cuentas, modificaron indebidamente el correo electrónico, el número telefónico y los datos bancarios registrados, lo que les permitió intentar retiros desde la Cuenta de Ahorro Voluntario.\n\nLa administradora señaló que el evento afectó a «un número reducido de afiliados» y que logró frenar parte de las transacciones, aunque en al menos dos casos se concretaron operaciones fraudulentas. El 5 de febrero de 2024 informó que presentó querellas por los delitos de usurpación de nombre, acceso ilícito, ataque a la integridad de los datos informáticos y fraude informático, y afirmó haber colaborado con las autoridades correspondientes.",
+    "datos_expuestos": "Según la administradora, los atacantes accedieron a cuentas web de afiliados y alteraron el correo electrónico, el teléfono y los datos bancarios registrados en ellas.",
+    "afectados": null,
+    "respuesta": "AFP Modelo calificó el hecho como un «evento informático que afectó a un número reducido de afiliados», dijo haber bloqueado parte de las transacciones, presentó querellas por acceso ilícito, fraude informático, usurpación de nombre y ataque a la integridad de los datos, y afirmó haber colaborado con las autoridades.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ataque informático a AFP Modelo: Administradora presenta querellas por \"transacciones fraudulentas\"",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2024/02/05/1120772/afp-modelo-ataque-informatico.html",
+        "fecha": "2024-02-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "AFP Modelo denuncia ataque y fraude informático con cuentas de ahorro voluntario",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/empresas/industria/afp-modelo-denuncia-ataque-y-fraude-informatico-con-cuentas-de-ahorro",
+        "fecha": "2024-02-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "AFP Modelo sufre ataque informático que provocó robo a la Cuenta de Ahorro Voluntario de sus afiliados",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2024/02/05/afp-modelo-robo-cuenta-afiliados-ciberataque/",
+        "fecha": "2024-02-05"
+      }
+    ],
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "Claves de acceso web de afiliados",
+        "confirmado": true,
+        "nota": "Según las querellas de AFP Modelo, citadas por Emol"
+      },
+      {
+        "dato": "Correo electrónico y teléfono registrados en la cuenta",
+        "confirmado": true,
+        "nota": "Según las querellas de AFP Modelo, citadas por Emol"
+      },
+      {
+        "dato": "Datos bancarios de los afiliados",
+        "confirmado": true,
+        "nota": "Según las querellas de AFP Modelo, citadas por Emol"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No hay cifra de afectados: la AFP habla de «un número reducido» y la prensa menciona dos operaciones fraudulentas concretadas, por eso se dejó afectados en null. Las fuentes sitúan el incidente en diciembre de 2023 sin día exacto. No se identificó el tribunal de las querellas ni se confirmó intervención de la Superintendencia de Pensiones. The Clinic bloquea la lectura directa (HTTP 403); se usó Emol como fuente principal. Falta logo de AFP Modelo en static/logos/logos.tsv (revisar)."
+  },
+  {
+    "slug": "lipigas-2024-01-29",
+    "organizacion": "Lipigas",
+    "sector": "Energía",
+    "fecha": "2024-01-29",
+    "fecha_incidente": "2023-09-11",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Lipigas denuncia sabotaje informático que bloqueó equipos de repartidores en tres países",
+    "resumen": "Lipigas denunció un sabotaje informático ocurrido el 11 de septiembre de 2023 que reseteó y desconectó unos 2.200 equipos móviles de sus repartidores en Chile, Perú y Colombia. Según la empresa, el acceso se hizo usando la clave del jefe de Servicios TI y el perjuicio llegó a unos $288 millones.",
+    "detalle": "Según La Segunda y The Clinic, la compañía de gas licuado reveló a comienzos de 2024 que había sufrido un ataque informático que dejó inoperativos cerca de 2.200 teléfonos entregados a los repartidores de sus camiones en Chile, Perú y Colombia. La empresa estuvo cerca de 30 horas sin poder atender pedidos y emergencias con normalidad en los tres países, lo que se tradujo en una merma de venta de unas 220 toneladas de gas y un perjuicio económico estimado en $288 millones.\n\nDe acuerdo con la investigación interna que cita la prensa, un tercero accedió a los sistemas usando indebidamente la clave del jefe de Servicios TI de la compañía. Lipigas apunta a un extrabajador de esa área, desvinculado unos dos meses antes del incidente. La empresa sostiene que activó su plan maestro de ciberseguridad, que los protocolos permitieron retomar la operación y que en ningún momento se expuso información sensible ni datos de clientes.",
+    "datos_expuestos": "Según la empresa, no se expuso información sensible ni datos de clientes: el impacto descrito fue el bloqueo de los dispositivos móviles usados para el reparto.",
+    "afectados": null,
+    "respuesta": "Lipigas dice haber activado de inmediato los protocolos de su Plan Maestro de Ciberseguridad, haber realizado una investigación interna y haber presentado una denuncia penal apuntando a un extrabajador del área de TI, según La Segunda y The Clinic.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Con pérdidas de casi $300 millones: Lipigas denuncia ataque informático que afectó a su empresa en Chile, Perú y Colombia",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2024/01/29/lipigas-ciberataque-hackero-perdida-300-millones-pesos/",
+        "fecha": "2024-01-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Lipigas denuncia sabotaje informático en Chile, Perú y Colombia",
+        "medio": "La Segunda",
+        "url": "https://segreader.emol.cl/2024/01/29/A/T84CUNQN/light?gt=173001",
+        "fecha": "2024-01-29"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "bajo",
+    "riesgo_nota": "La empresa afirma que no hubo exposición de datos de clientes: el daño fue operacional, sobre los equipos móviles de reparto.",
+    "notas": "The Clinic y La Segunda devuelven HTTP 403 a la lectura directa, así que los detalles provienen de los extractos indexados de ambas notas; conviene releerlas antes de publicar. No queda claro si la acción fue querella o denuncia, ni ante qué fiscalía o tribunal, por lo que no se listan organismos. Es un caso distinto del ya registrado lipigas-2025-12-14. Revisar si Lipigas ya tiene logo en static/logos/logos.tsv por esa ficha previa."
+  }
+]

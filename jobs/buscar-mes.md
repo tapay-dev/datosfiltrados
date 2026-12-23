@@ -1,6 +1,6 @@
 Hoy es {{HOY}}. Mantengo datosfiltrados.cl, un registro de noticias de brechas de datos y ciberataques a organizaciones en Chile.
 
-Busca los casos que se hicieron públicos entre el {{DESDE}} y el {{HASTA}} (mes {{MES}}) y que no estén ya en el registro.
+Busca los casos que se hicieron públicos entre el {{DESDE}} y el {{HASTA}} ({{PERIODO}}) y que no estén ya en el registro.
 
 ## Ya registrados (no los repitas)
 
@@ -63,4 +63,4 @@ Un elemento con `"actualiza": true` agrega información a la ficha sin borrar la
 - Cualquier otro campo (estado, afectados, respuesta, titulo, resumen, datos_expuestos, tipo, fecha) solo si cambia, con su valor nuevo. El resumen nuevo debe seguir describiendo el caso completo. No incluyas `detalle`.
 - notas: igual que en un caso nuevo.
 
-Un mismo caso va una sola vez en la respuesta: junta todas sus novedades del mes en un solo elemento.
+Un mismo caso va una sola vez en la respuesta: junta todas sus novedades del período en un solo elemento.

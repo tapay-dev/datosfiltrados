@@ -4,17 +4,18 @@
 Uso:
   python3 scripts/buscar_mes.py              # mes actual (y el anterior durante los primeros 7 días)
   python3 scripts/buscar_mes.py 2026-11      # un mes concreto
+  python3 scripts/buscar_mes.py 2021         # un año entero (para llenar años pasados)
   python3 scripts/buscar_mes.py --solo-prompt 2026-11   # muestra el prompt sin ejecutar nada
 
 El agente es un comando que lee el prompt por la entrada estándar, puede buscar y leer
 en la web, y responde por la salida estándar. Se configura en la variable BUSCADOR o en
 jobs/buscador.local (una línea, fuera de git), por ejemplo:  mi-agente --solo-web
 
-Resultado:
+Resultado (AAAA-MM, o AAAA si se buscó un año):
   datos/pendientes/AAAA-MM.json  casos encontrados (se combinan con los de ejecuciones anteriores)
   datos/pendientes/AAAA-MM.sql   borrador de migración validado, listo para revisar
 
-Nada se publica solo: tras revisar, `python3 scripts/aprobar.py AAAA-MM` lo pasa a migrations/.
+Nada se publica solo: tras revisar, `python3 scripts/aprobar.py AAAA-MM` (o AAAA) lo pasa a migrations/.
 """
 
 import calendar
@@ -79,13 +80,20 @@ def existentes(mes):
 
 
 def prompt(mes):
-    anio, m = map(int, mes.split("-"))
-    desde = date(anio, m, 1)
-    hasta = min(date(anio, m, calendar.monthrange(anio, m)[1]), date.today())
+    if len(mes) == 4:
+        anio = int(mes)
+        desde, hasta = date(anio, 1, 1), min(date(anio, 12, 31), date.today())
+        periodo = (f"año {mes}. Es un año entero: recórrelo mes a mes, con una búsqueda por mes, "
+                   "para no quedarte solo con los casos más sonados")
+    else:
+        anio, m = map(int, mes.split("-"))
+        desde = date(anio, m, 1)
+        hasta = min(date(anio, m, calendar.monthrange(anio, m)[1]), date.today())
+        periodo = f"mes {mes}"
     texto = PROMPT.read_text(encoding="utf-8")
     for clave, valor in {
         "HOY": date.today().isoformat(),
-        "MES": mes,
+        "PERIODO": periodo,
         "DESDE": desde.isoformat(),
         "HASTA": hasta.isoformat(),
         "EXISTENTES": existentes(mes),
@@ -129,7 +137,7 @@ def buscar(mes):
         cwd=RAIZ,
         capture_output=True,
         text=True,
-        timeout=60 * 60,
+        timeout=60 * 60 * (3 if len(mes) == 4 else 1),
     )
     PENDIENTES.mkdir(parents=True, exist_ok=True)
     (PENDIENTES / f"{mes}.respuesta.txt").write_text(resultado.stdout + resultado.stderr, encoding="utf-8")

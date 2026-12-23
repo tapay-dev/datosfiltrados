@@ -1,0 +1,751 @@
+[
+  {
+    "slug": "municipalidad-chiguayante-2023-12-27",
+    "organizacion": "Municipalidad de Chiguayante",
+    "sector": "Sector público",
+    "fecha": "2023-12-27",
+    "fecha_incidente": null,
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware paraliza los servicios digitales de la Municipalidad de Chiguayante",
+    "resumen": "La Municipalidad de Chiguayante informó el 27 de diciembre de 2023 un ataque de ransomware al servidor donde se alojan sus sistemas, que dejó totalmente suspendidos los servicios en línea, incluidos pagos web, permisos de circulación y patentes.",
+    "detalle": "Según BioBioChile y Cooperativa, el 27 de diciembre de 2023 la Municipalidad de Chiguayante, en la Región del Biobío, informó haber sido víctima de un ataque de tipo ransomware que afectó el servidor donde se alojan todos sus sistemas de atención a público, dejando los servicios en línea totalmente suspendidos.\n\nEntre los trámites interrumpidos estaban la plataforma de pagos en línea, los permisos de circulación y las patentes, además de otros servicios digitales municipales. El municipio adoptó medidas de contingencia, pidió comprensión a los vecinos y señaló que la restauración se haría bajo estrictas medidas de ciberseguridad, con una reanudación gradual a partir del jueves 28 de diciembre.\n\nEn su comunicación pública, la municipalidad explicó que el ransomware es un tipo de malware que cifra los archivos de un sistema informático y exige un pago para liberarlos, y lo describió como una amenaza cada vez más frecuente y peligrosa.",
+    "datos_expuestos": "No se informó públicamente si hubo datos comprometidos: el municipio describió el cifrado del servidor donde se alojan sus sistemas de atención a público, sin detallar exposición de información.",
+    "afectados": null,
+    "respuesta": "La municipalidad informó públicamente el ataque, aplicó medidas de contingencia, mantuvo suspendida la atención digital y anunció una reanudación gradual desde el 28 de diciembre de 2023 bajo estrictas medidas de ciberseguridad.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque paraliza servicios digitales de la Municipalidad de Chiguayante",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2023/12/27/ciberataque-paraliza-servicios-digitales-de-la-municipalidad-de-chiguayante.shtml",
+        "fecha": "2023-12-27"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Municipio de Chiguayante sufrió ciberataque que afecta sistemas de pago en línea",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/pais/policial/secuestros/municipio-de-chiguayante-sufrio-ciberataque-que-afecta-sistemas-de-pago-en-linea/2023-12-27/112857.html",
+        "fecha": "2023-12-27"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No hay información sobre denuncias ante la PDI o el Ministerio Público, ni sobre exigencia de rescate, familia de ransomware, fecha exacta del ataque o si se expusieron datos de vecinos. Convendría buscar el comunicado original del municipio y cobertura de seguimiento de enero de 2024. Falta revisar si la Municipalidad de Chiguayante tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "ciper-2023-11-23",
+    "organizacion": "Centro de Investigación Periodística (CIPER)",
+    "sigla": "CIPER",
+    "sector": "Medios",
+    "fecha": "2023-11-23",
+    "fecha_incidente": "2023-11-23",
+    "tipo": "acceso_no_autorizado",
+    "estado": "por_confirmar",
+    "titulo": "CIPER reporta un ciberataque a su sitio días después de revelar el caso Hermosilla",
+    "resumen": "El sitio de CIPER quedó con fallas el 23 de noviembre de 2023, pocos días después de que el medio publicara el audio que destapó el caso Hermosilla. Las visitas eran redirigidas a una página ajena y el equipo del medio investigaba si se trataba de algo más que una interrupción técnica.",
+    "detalle": "Según El Mostrador, el 23 de noviembre de 2023 el sitio de CIPER presentó problemas y mostró a sus lectores el mensaje \"Estimados lectores. En este momento experimentamos problemas técnicos. Estamos trabajando para solucionarlo\". El medio reportó que las visitas eran redirigidas a un sitio ajeno, de una crema antiarrugas japonesa.\n\nEl equipo informático de CIPER estaba revisando si se trataba de una interrupción técnica simple o de algo más complejo, como un ransomware o un secuestro de datos, sin que eso quedara establecido. En el medio calificaron de \"muy extraño\" el momento del incidente: ocurrió pocos días después de que CIPER publicara el audio que expuso las gestiones del abogado Luis Hermosilla y que dio origen al llamado caso Hermosilla.\n\nAl momento de la publicación no se informaron denuncias formales ni la participación de organismos públicos.",
+    "datos_expuestos": "No hay información pública sobre datos comprometidos: al momento del reporte el medio aún evaluaba el alcance del incidente.",
+    "afectados": null,
+    "respuesta": "CIPER informó a sus lectores que enfrentaba problemas técnicos y que trabajaba en solucionarlos, mientras su equipo informático revisaba el alcance del incidente.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ciper sufre ciberataque a solo días del destape del Caso Hermosilla",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/pais/2023/11/23/ciper-sufre-ciberataque-a-solo-dias-del-destape-del-caso-hermosilla/",
+        "fecha": "2023-11-23"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Caso muy abierto: una sola fuente, sin confirmación de CIPER sobre la naturaleza del incidente ni sobre si hubo acceso a datos; tampoco hay elementos que acrediten relación con la publicación del caso Hermosilla, más allá de la coincidencia temporal que menciona El Mostrador. Convendría buscar si CIPER publicó después alguna explicación o denuncia. El tipo quedó como acceso_no_autorizado a falta de mejor información (podría ser solo una caída o un deface). Falta revisar si CIPER tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "codelco-gabriela-mistral-2023-11-22",
+    "organizacion": "Codelco (División Gabriela Mistral)",
+    "sector": "Minería",
+    "fecha": "2023-11-22",
+    "fecha_incidente": "2023-11-15",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Ciberataque detiene 72 horas los camiones autónomos de Codelco en Gabriela Mistral",
+    "resumen": "La madrugada del 15 de noviembre de 2023, una intervención maliciosa afectó los sistemas de los camiones autónomos de la División Gabriela Mistral de Codelco, con unas 72 horas de operaciones suspendidas o inestables. La estatal lo reconoció como una disrupción de ciberseguridad atribuida preliminarmente a terceros no identificados.",
+    "detalle": "Según La Tercera, la madrugada del miércoles 15 de noviembre de 2023 la División Gabriela Mistral (DGM) de Codelco, en Sierra Gorda, Región de Antofagasta, sufrió una disrupción de ciberseguridad que afectó la operación de su flota de camiones autónomos. La estatal reconoció el hecho y lo atribuyó preliminarmente a \"la intervención maliciosa de terceros no identificados\".\n\nEl incidente implicó cerca de 72 horas con operaciones suspendidas o inestables. Komatsu, proveedor de los vehículos autónomos, trabajó con Codelco desde el viernes siguiente para reconfigurar los protocolos de reinicio de los sistemas, incluido el encendido manual de una flota acotada. La operación se normalizó durante el fin de semana. La Tercera estimó el impacto productivo tomando como referencia la producción diaria de la división, del orden de 300 toneladas de cobre fino.\n\nCodelco ha señalado posteriormente que sus controles de ciberseguridad funcionaron y que el ataque no se extendió al resto de sus operaciones. El caso se conoció públicamente una semana después del incidente, a través de la prensa minera y de La Tercera.",
+    "datos_expuestos": "No se informó exposición de datos: el incidente afectó sistemas de control operacional de los camiones autónomos, no se reportó robo ni publicación de información.",
+    "afectados": null,
+    "respuesta": "Codelco reconoció una disrupción de ciberseguridad atribuida preliminarmente a terceros no identificados, trabajó con el proveedor Komatsu en la reconfiguración y el reinicio de los sistemas, operó con una flota acotada en modo manual y afirmó que sus controles evitaron que el ataque se extendiera a otras operaciones.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Más problemas en Codelco: el ciberataque que golpeó la producción de su faena Gaby",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso-pm/noticia/mas-problemas-en-codelco-el-ciberataque-que-golpeo-la-produccion-de-su-faena-gaby/DTTXYSMTCFAIXPXZYHECDZYYPU/",
+        "fecha": "2023-11-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo paralizó operaciones de camiones autónomos en la División Gabriela Mistral de Codelco",
+        "medio": "soychile",
+        "url": "https://www.soychile.cl/Calama/Sociedad/2023/11/22/836645/ciberataque.html",
+        "fecha": "2023-11-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque suspendió operaciones de camiones autónomos en División Gabriela Mistral",
+        "medio": "Reporte Minero",
+        "url": "https://www.reporteminero.cl/noticia/noticias/2023/11/ciberataque-camiones-autonomos-division-gabriela-mistral",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataques: el dolor de cabeza que tienen las mineras en Chile",
+        "medio": "Revista Seguridad",
+        "url": "https://revistaseguridad.cl/2024/09/09/ciberataques-mineras-en-chile/",
+        "fecha": "2024-09-09"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Komatsu",
+        "rol": "Proveedor de los camiones autónomos; trabajó con Codelco en la reconfiguración de los protocolos de reinicio de los sistemas",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No encontré un comunicado oficial de Codelco sobre este incidente ni información sobre denuncias ante la PDI o el Ministerio Público; tampoco se identificó al autor, la vía de acceso ni el tipo de malware. El impacto productivo (unas 300 toneladas diarias) es una estimación de La Tercera, no una cifra entregada por la empresa. Codelco ya tiene ficha en el registro (codelco-2026-06-10): este es un caso distinto, en la División Gabriela Mistral. Para la sigla: \"Codelco\" excede los 6 caracteres permitidos, así que la dejé fuera. Verificar logo de Codelco en static/logos/logos.tsv."
+  },
+  {
+    "slug": "gtd-2023-10-24",
+    "organizacion": "Grupo GTD",
+    "sigla": "GTD",
+    "sector": "Telecomunicaciones",
+    "fecha": "2023-10-24",
+    "fecha_incidente": "2023-10-23",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware a GTD deja sin servicios a miles de clientes y a servicios públicos",
+    "resumen": "El 23 de octubre de 2023 un ransomware afectó la plataforma de infraestructura como servicio (IaaS) del Grupo GTD, interrumpiendo data center, telefonía, VPN e internet de miles de clientes en Chile y Perú, además de plataformas de servicios públicos y de decenas de municipios.",
+    "detalle": "Según El Mostrador y La Tercera, la madrugada del lunes 23 de octubre de 2023 el Grupo GTD sufrió un ataque de ransomware que impactó parte de su plataforma de infraestructura como servicio (IaaS), con efectos en data center, telefonía IP, VPN y conexión a internet de clientes corporativos en Chile y, en menor medida, en Perú. GTD habló de una \"afectación parcial\" y el CSIRT del Ministerio del Interior reportó el incidente el 24 de octubre, pidiendo a las instituciones públicas con servicios IaaS contratados con GTD que se comunicaran con el organismo. La Tercera informó que la agencia de ciberseguridad del gobierno calificó el caso como un \"incidente grave y masivo\" y que la Subtel preparó una reunión con ejecutivos de la empresa.\n\nEl Mostrador detalló el 26 de octubre los servicios públicos afectados: la línea de ayuda del SII, el sistema de licencias médicas de Fonasa, el call center de Correos de Chile, la plataforma de créditos de la Comisión Ingresa y la Firma Electrónica Avanzada (FEA), esta última con impacto en unos 80.000 funcionarios públicos. Reportes del sector y de la prensa estiman más de 3.000 clientes afectados, con cerca de 1.300 que siguieron con plataformas caídas varios días.\n\nEl efecto alcanzó al mundo municipal: BioBioChile informó el 9 de noviembre de 2023 que 72 municipios seguían con sus sitios y trámites virtuales comprometidos, luego de que la Subdere desconectara por seguridad el sistema de información financiera municipal; el alcalde de Lago Ranco, Miguel Meza, mencionó la imposibilidad de pagar remuneraciones y de realizar trámites como la entrega de licencias de conducir. También se reportaron afectadas las municipalidades de Temuco, Futrono y Mariquina. Grandes clientes recurrieron a tribunales denunciando \"incalculables daños\", y GTD cerró 2023 con pérdidas, que la empresa asoció en parte al ciberataque.",
+    "datos_expuestos": "No se informó públicamente exposición ni publicación de datos personales: los reportes se refieren al cifrado e indisponibilidad de plataformas y servicios de clientes.",
+    "afectados": null,
+    "respuesta": "GTD reportó el incidente al CSIRT del Ministerio del Interior, habló de una afectación parcial de su plataforma IaaS, trabajó en el restablecimiento progresivo de los servicios, se reunió con la Subtel y reportó costos e inversiones asociados al ataque.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "GTD: reportan ciberataque a empresa de telecomunicaciones que ofrece servicios al Gobierno",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/pais/2023/10/24/ciberataque-a-empresa-de-telecomunicaciones-gtd-gobierno-reporta-servicios-publicos-afectados/",
+        "fecha": "2023-10-24"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "SII, Fonasa, Correos de Chile y firma digital: servicios públicos afectados tras ciberataque a GTD",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/pais/2023/10/26/sii-fonasa-correos-de-chile-y-firma-digital-servicios-publicos-afectados-tras-ciberataque-a-gtd/",
+        "fecha": "2023-10-26"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Agencia de ciberseguridad del gobierno califica ataque a GTD como un \"incidente grave y masivo\" y Subtel alista reunión con gerentes",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso-pm/noticia/agencia-de-ciberseguridad-del-gobierno-califica-ataque-a-gtd-como-un-incidente-grave-y-masivo-y-subtel-alista-reunion-con-gerentes/GUQERJ7OJBH6NOSUDG76M7DEQE/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque mantiene a 72 municipios con sus sitios web comprometidos: trámites virtuales están caídos",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/11/09/ciberataque-mantiene-a-72-municipios-con-sus-sitios-web-comprometidos-tramites-virtuales-estan-caidos.shtml",
+        "fecha": "2023-11-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Continúan suspendidos servicios digitales en municipios de Futrono y Mariquina tras ciberataque",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-rios/2023/10/31/continuan-suspendidos-servicios-digitales-en-municipios-de-futrono-y-mariquina-tras-ciberataque.shtml",
+        "fecha": "2023-10-31"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sistemas informáticos de la Municipalidad de Temuco fueron afectados por ataque de hackers",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2023/10/25/sistemas-informaticos-de-la-municipalidad-de-temuco-fueron-afectados-por-ataque-de-hackers.shtml",
+        "fecha": "2023-10-25"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque a GTD: Algunas entidades públicas y privadas siguen afectadas y Subtel se reunirá con ejecutivos de la empresa",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2023/11/14/1112861/hackeo-gtd-empresas-publicas.html",
+        "fecha": "2023-11-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Grandes clientes de GTD acuden a tribunales y denuncian \"incalculables daños\" por ciberataque",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso-pm/noticia/grandes-clientes-de-gtd-acuden-a-tribunales-y-denuncian-incalculables-danos-por-ciberataque/N6XRPY6WBRH53IDA33ZKQT5R3Q/",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "CSIRT del Ministerio del Interior",
+        "rol": "Recibió el reporte de GTD, informó el incidente y pidió a las instituciones públicas con servicios IaaS contratados con la empresa que se comunicaran con el organismo",
+        "confirmado": false
+      },
+      {
+        "nombre": "Subsecretaría de Telecomunicaciones (Subtel)",
+        "rol": "Citó a una reunión a los ejecutivos de GTD por los efectos del ataque",
+        "confirmado": false
+      },
+      {
+        "nombre": "Subdere",
+        "rol": "Según BioBioChile, desconectó por seguridad el sistema de información financiera municipal, dejando a 72 municipios con trámites virtuales caídos",
+        "confirmado": false
+      },
+      {
+        "nombre": "Servicio de Impuestos Internos (SII)",
+        "rol": "Cliente afectado: su línea de ayuda quedó fuera de servicio, según El Mostrador",
+        "confirmado": false
+      },
+      {
+        "nombre": "Fonasa",
+        "rol": "Cliente afectado: intermitencias en el sistema de licencias médicas; luego informó el restablecimiento",
+        "confirmado": false
+      },
+      {
+        "nombre": "Correos de Chile",
+        "rol": "Cliente afectado: su call center quedó impactado, según El Mostrador",
+        "confirmado": false
+      },
+      {
+        "nombre": "Comisión Ingresa",
+        "rol": "Cliente afectado: servicios web de la plataforma de créditos universitarios caídos",
+        "confirmado": false
+      },
+      {
+        "nombre": "Firma Electrónica Avanzada (FEA)",
+        "rol": "Servicio afectado, con impacto en unos 80.000 funcionarios públicos según El Mostrador",
+        "confirmado": false
+      },
+      {
+        "nombre": "Municipalidades de Temuco, Futrono y Mariquina",
+        "rol": "Clientes afectados: sistemas y servicios digitales suspendidos por días",
+        "confirmado": false
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "La familia de ransomware (Rorschach, también llamado BabLock) aparece en informes de empresas de ciberseguridad y medios especializados, no en un comunicado de GTD, por lo que no la puse como hecho confirmado. Las cifras de clientes afectados (más de 3.000, unos 1.300 con caída prolongada, 3.500 corporaciones) varían según la fuente y no provienen de la empresa. No hay información pública sobre exposición de datos personales. Ojo con no confundir este caso con el ataque a IFX Networks de septiembre de 2023: son incidentes distintos con proveedores distintos. Nota aparte para la revisión: en octubre de 2023 también se reportó (El Mostrador, 18-10-2023) la exposición en foros de datos de unos 10 millones de chilenos —nombres, RUT, sexo y nacionalidad—, pero ninguna fuente nombró a la organización de origen y el CSIRT dijo que parecía provenir de filtraciones previas, así que no lo ingresé como caso. Falta revisar si GTD tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "aduanas-2023-10-17",
+    "organizacion": "Servicio Nacional de Aduanas",
+    "sigla": "",
+    "sector": "Sector público",
+    "fecha": "2023-10-17",
+    "fecha_incidente": null,
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Aduanas denuncia ciberataque con ransomware Black Basta en parte de su infraestructura",
+    "resumen": "El Servicio Nacional de Aduanas denunció el 17 de octubre de 2023 un ciberataque a sus equipos informáticos. El CSIRT del Ministerio del Interior identificó el ransomware Black Basta en una parte acotada de su infraestructura digital y Aduanas aseguró que mantendría la atención de público.",
+    "detalle": "Según BioBioChile, el 17 de octubre de 2023 el Servicio Nacional de Aduanas denunció un ciberataque contra sus equipos informáticos. El CSIRT del Ministerio del Interior y Seguridad Pública comunicó a los organismos de la administración del Estado el hallazgo del ransomware conocido como Black Basta en una parte limitada de la infraestructura digital del servicio.\n\nAduanas afirmó que, pese al incidente, \"el Servicio continuará con la atención a público\" y que mantenía su operación en los puntos de control del país. Siguiendo su protocolo, adoptó medidas preventivas para evitar una mayor exposición de sus sistemas.\n\nEn la misma alerta, el CSIRT recomendó a todos los organismos del Estado verificar la seguridad de sus respaldos, monitorear el Active Directory, auditar las cuentas de administrador y vigilar actividades sospechosas de escalamiento de privilegios. El ataque ocurrió poco más de un mes después del incidente que dejó caída la plataforma Mercado Público.",
+    "datos_expuestos": "No se informó públicamente qué información resultó comprometida: el reporte solo indica que el ransomware afectó una parte limitada de la infraestructura digital del servicio.",
+    "afectados": null,
+    "respuesta": "Aduanas denunció el ciberataque, adoptó medidas preventivas para evitar mayor exposición de sus sistemas y aseguró que la atención de público y los puntos de control seguirían operando.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Aduanas denuncia ciberataque a sus equipos informáticos: aseguran que servicio continuará atendiendo",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/10/17/aduanas-denuncia-ciberataque-a-sus-equipos-informaticos-aseguran-que-servicio-continuara-atendiendo.shtml",
+        "fecha": "2023-10-17"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "El Servicio Nacional de Aduanas de Chile sufre un ataque de ransomware",
+        "medio": "Escudo Digital",
+        "url": "https://www.escudodigital.com/ciberseguridad/servicio-nacional-aduanas-chile-sufre-ataque-ransomware_56910_102.html",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "CSIRT del Ministerio del Interior y Seguridad Pública",
+        "rol": "Identificó el ransomware Black Basta en la infraestructura del servicio y emitió recomendaciones a todos los organismos del Estado",
+        "confirmado": false
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No encontré un comunicado propio de Aduanas ni la denuncia formal (no está claro si fue ante la PDI o el Ministerio Público). Existe una alerta del CSIRT de Gobierno sobre este caso (al parecer 10CND23-00112-01) que no pude abrir para citarla (HTTP 403); conviene verificar el identificador y la fecha antes de publicar. Tampoco se informó qué datos se vieron comprometidos. Falta revisar si Aduanas tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "municipalidad-quilpue-2023-10-08",
+    "organizacion": "Municipalidad de Quilpué",
+    "sector": "Sector público",
+    "fecha": "2023-10-08",
+    "fecha_incidente": "2023-09-28",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Municipalidad de Quilpué se querella por ransomware que cifró 16 sistemas internos",
+    "resumen": "Un ciberataque del 28 de septiembre de 2023 cifró 16 sistemas de la Municipalidad de Quilpué, entre ellos tesorería, finanzas y gestión documental. El atacante pidió dinero para liberar la información y el municipio se querelló por fraude informático.",
+    "detalle": "Según Cooperativa y BioBioChile, el 28 de septiembre de 2023 la Municipalidad de Quilpué sufrió un ataque informático que afectó 16 de sus sistemas, incluidas las bases de datos de tesorería, finanzas y gestión documental. De acuerdo con el asesor jurídico municipal, Felipe Cornejo, los atacantes exigieron un pago a cambio de liberar la información sustraída.\n\nEl municipio denunció el incidente a la PDI, tomó contacto con el equipo de respuesta a incidentes del Ministerio del Interior y presentó una querella por fraude informático contra quienes resulten responsables. También contrató empresas externas para migrar sus servidores a un centro de datos más seguro y recuperar la información cifrada.\n\nLa alcaldesa Valeria Melipillán señaló que parte de la información seguía \"capturada por el hacker\" y que se trabajaba con una empresa externa para desencriptarla. Durante la recuperación, funcionarios municipales operaron \"de manera extraordinaria\" reconstruyendo datos a partir de registros manuales, y hubo interrupciones de servicios a público.",
+    "datos_expuestos": "Según el municipio, el ataque cifró bases de datos de tesorería, finanzas y gestión documental. No se precisó públicamente qué datos personales de vecinos o funcionarios contenían esos sistemas ni si fueron publicados.",
+    "afectados": null,
+    "respuesta": "La municipalidad denunció el caso ante la PDI, contactó al equipo de ciberseguridad del Ministerio del Interior, presentó una querella por fraude informático, contrató empresas externas para migrar servidores y recuperar información, y operó con registros manuales mientras restablecía los sistemas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Quilpué: Municipio se querelló tras ciberataque a su servidor interno",
+        "medio": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/region-de-valparaiso/quilpue-municipio-se-querello-tras-ciberataque-a-su-servidor-interno/2023-10-08/220238.html",
+        "fecha": "2023-10-08"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Municipalidad de Quilpué sufre ciberataque: hacker pidió dinero a cambio de la información robada",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2023/10/08/municipalidad-de-quilpue-sufre-ciberataque-hacker-pidio-dinero-a-cambio-de-la-informacion-robada.shtml",
+        "fecha": "2023-10-08"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Municipio de Quilpué realiza diversas acciones para restablecer su sistema tras ciberataque sufrido a servidor interno",
+        "medio": "Tú Opinas",
+        "url": "https://www.tuopinas.cl/2023/10/09/municipio-de-quilpue-realiza-diversas-acciones-para-restablecer-su-sistema-tras-ciberataque-sufrido-a-servidor-interno/",
+        "fecha": "2023-10-09"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "PDI",
+        "rol": "Recibió la denuncia del municipio por el ciberataque",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT del Ministerio del Interior",
+        "rol": "El municipio tomó contacto con el equipo de respuesta a incidentes del ministerio",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Bases de datos de tesorería y finanzas municipales",
+        "confirmado": true,
+        "nota": "Lo informó la propia municipalidad a Cooperativa y BioBioChile"
+      },
+      {
+        "dato": "Sistema de gestión documental municipal",
+        "confirmado": true,
+        "nota": "Lo informó la propia municipalidad"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No está informado qué datos personales de vecinos o funcionarios contenían los sistemas cifrados ni si el atacante los publicó; los datos listados son sistemas afectados, no necesariamente datos personales identificados, lo que puede distorsionar el cálculo de riesgo. Tampoco está claro el tribunal donde se presentó la querella. Existe una solicitud de transparencia de EvolutivaMedios (enero de 2024) con más detalles del caso que podría servir para completar la ficha. Falta revisar si la Municipalidad de Quilpué tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "chilecompra-ifx-2023-09-12",
+    "organizacion": "ChileCompra (plataforma Mercado Público)",
+    "sector": "Sector público",
+    "fecha": "2023-09-12",
+    "fecha_incidente": "2023-09-12",
+    "tipo": "proveedor",
+    "estado": "confirmado",
+    "titulo": "Mercado Público cae una semana tras ransomware a su proveedor IFX Networks",
+    "resumen": "La plataforma de compras públicas mercadopublico.cl quedó fuera de servicio el 12 de septiembre de 2023 por un ataque de ransomware contra IFX Networks, su proveedor de infraestructura tecnológica. ChileCompra operó con un sitio de contingencia, denunció el caso e inició acciones contra el proveedor.",
+    "detalle": "Según el comunicado de ChileCompra, la plataforma www.mercadopublico.cl cayó el 12 de septiembre de 2023 a raíz de un ataque de ransomware contra IFX Networks, la empresa a cargo de su infraestructura tecnológica (licitación ID 897096-2-LR21). El restablecimiento comenzó el 19 de septiembre a las 21:00 horas y, según BioBioChile, el portal recuperó su operación normal recién a comienzos de octubre, tras unos 20 días con problemas.\n\nIFX Networks informó que había identificado un evento de ransomware en algunas de sus máquinas virtuales en Colombia, con efecto en cascada sobre sus clientes en América Latina. BioBioChile y medios regionales reportaron que el ataque dejó fuera de servicio cientos de sitios de entidades públicas de Chile, Colombia y Panamá, en áreas de salud, justicia y compras estatales. IFX sostuvo que hasta ese momento no se había evidenciado un compromiso de la integridad de los datos o la información de sus clientes.\n\nChileCompra informó que mantuvo monitoreo continuo, comunicación permanente con usuarios y apoyo personalizado a proveedores y sectores críticos, y que entre el 19 y el 29 de septiembre se emitieron 68.165 órdenes de compra por USD 537,4 millones usando un sitio de contingencia. Según La Tercera, ChileCompra denunció el incidente ante la Fiscalía, y según CNN Chile anunció medidas legales contra el proveedor; la institución señaló además haber iniciado un procedimiento sancionatorio contra IFX Networks, que podía terminar en el término anticipado del contrato y el cobro de la garantía de fiel cumplimiento. El CSIRT del Ministerio del Interior emitió una alerta temprana a los organismos del Estado con cuentas asociadas a Mercado Público o a IFX Networks.",
+    "datos_expuestos": "IFX Networks afirmó que hasta ese momento no se había evidenciado compromiso de la integridad de los datos ni de la información de sus clientes. ChileCompra no informó exposición de datos personales de usuarios o proveedores de la plataforma.",
+    "afectados": null,
+    "respuesta": "ChileCompra habilitó un sitio de contingencia para seguir emitiendo órdenes de compra, informó a usuarios por comunicados, correos masivos y redes sociales, dio apoyo a sectores críticos, denunció el caso en la Fiscalía e inició un procedimiento sancionatorio contra IFX Networks.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "ChileCompra informa medidas y comunicaciones tras ciberataque a www.mercadopublico.cl",
+        "medio": "ChileCompra",
+        "url": "https://www.chilecompra.gob.cl/2023/10/chilecompra-informa-medidas-y-comunicaciones-tras-ciberataque-a/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Plataforma de Chile Compra permanece inaccesible debido a un ciberataque que sufrió su proveedor",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/chile-compra-ataque-ciberseguridad-plataforma-mercado-publico_20230913/",
+        "fecha": "2023-09-13"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Masivo ciberataque secuestra los datos de cientos de portales en Chile, Colombia y Panamá",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2023/09/15/masivo-ciberataque-secuestra-los-datos-de-cientos-de-portales-en-chile-colombia-y-panama.shtml",
+        "fecha": "2023-09-15"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Chile Compra anuncia medidas legales contra su proveedor tras caída en sitio: Usuarios siguen reportando problemas",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/chile-compra-problemas-usuarios-mercado-publico-medidas-legales_20230920/",
+        "fecha": "2023-09-20"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "ChileCompra denuncia en Fiscalía incidente informático que mantuvo sistema caído por siete días",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/la-tercera-pm/noticia/chilecompra-denuncia-en-fiscalia-incidente-informatico-que-mantuvo-sistema-caido-por-siete-dias/IORJI6BPPRFVXK3AHMFNH465GM/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Portal Mercado Público se recupera tras ciberataque que lo dejó con problemas por 20 días",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2023/10/03/portal-mercado-publico-se-recupera-tras-ciberataque-que-lo-dejo-con-problemas-por-20-dias.shtml",
+        "fecha": "2023-10-03"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Lo que se sabe y lo que no del ciberataque que afectó a Mercado Público en Chile",
+        "medio": "Interferencia",
+        "url": "https://interferencia.cl/articulos/lo-que-se-sabe-y-lo-que-no-del-ciberataque-que-afecto-mercado-publico-en-chile",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "IFX Networks",
+        "rol": "Proveedor de infraestructura tecnológica donde ocurrió el ransomware; ChileCompra inició en su contra un procedimiento sancionatorio",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Según La Tercera, recibió la denuncia de ChileCompra por el incidente informático",
+        "confirmado": false
+      },
+      {
+        "nombre": "CSIRT del Ministerio del Interior",
+        "rol": "Según la prensa, emitió una alerta temprana a los organismos del Estado con cuentas asociadas a Mercado Público o a IFX Networks",
+        "confirmado": false
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "La atribución del ataque varía: BioBioChile menciona al grupo RansomHouse y un cifrador llamado \"Mario Locker\", mientras otras coberturas no identifican al actor; ni ChileCompra ni IFX lo confirmaron, así que no lo puse como un hecho establecido. El comunicado oficial de ChileCompra no tiene fecha visible más allá de octubre de 2023 y no aborda si hubo exposición de datos personales. Existen alertas del CSIRT de Gobierno sobre este incidente que no pude abrir (HTTP 403) para citarlas. Falta revisar si ChileCompra/Mercado Público tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "cocha-2023-07-12",
+    "organizacion": "Cocha (Turismo Cocha)",
+    "sector": "Turismo",
+    "fecha": "2023-07-12",
+    "fecha_incidente": "2023-07-05",
+    "tipo": "ransomware",
+    "estado": "por_confirmar",
+    "titulo": "Prensa reporta ransomware en Cocha mientras la empresa habla de mantenimiento técnico",
+    "resumen": "El Mostrador informó que desde el 5 de julio de 2023 la mayor operadora de viajes de Chile tenía su sistema computacional fuera de servicio por un ransomware. La empresa comunicó públicamente que se trataba de mejoras técnicas y no reconoció el ataque.",
+    "detalle": "Según El Mostrador, el 5 de julio de 2023 Cocha —la mayor operadora de viajes del país— quedó con su sistema computacional inoperativo tras un ransomware que impidió el acceso a su información y que vino acompañado de la amenaza de destruirla o hacerla pública si no se pagaba un rescate dentro de cierto plazo.\n\nEl medio señaló que la compañía no pagó rescate y que públicamente atribuyó la caída a \"mantenimiento técnico\", con el mensaje de que estaba haciendo \"varias mejoras técnicas para optimizar la experiencia\". Fuentes cercanas a la empresa, citadas por El Mostrador, hablaron de una \"situación anormal\" en los sistemas que activó protocolos de emergencia.\n\nSiempre según el mismo reporte, Cocha siguió atendiendo clientes a través de operadores externos que le facilitaron sus plataformas: los pasajeros pagaban a Cocha y los comprobantes los emitían esos terceros. La empresa aseguró que ningún viaje fue cancelado, mientras en redes sociales los clientes reclamaban por la caída prolongada del sitio.",
+    "datos_expuestos": "El Mostrador reportó el cifrado de la información de la compañía y una amenaza de publicarla, pero no se informó qué datos de clientes estaban involucrados ni si llegaron a difundirse.",
+    "afectados": null,
+    "respuesta": "Cocha no reconoció públicamente el ataque: comunicó que estaba realizando mejoras técnicas. Según El Mostrador, activó protocolos de emergencia, no pagó rescate y operó con plataformas de operadores externos para seguir atendiendo.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "El hackeo que tiene en jaque al sistema computacional de Cocha",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/sin-editar/2023/07/12/el-hackeo-que-tiene-en-jaque-al-sistema-computacional-de-empresa-de-turismo-cocha/",
+        "fecha": "2023-07-12"
+      }
+    ],
+    "organismos": [],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Una sola fuente y sin confirmación de la empresa: por eso queda como \"por_confirmar\". No se identificó la familia de ransomware, ni si hubo denuncia ante la PDI o el Ministerio Público, ni si se expusieron datos de clientes (una agencia de viajes maneja pasaportes y medios de pago, pero nada de eso está reportado). Falta revisar si Cocha tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "ejercito-de-chile-2023-05-29",
+    "organizacion": "Ejército de Chile",
+    "sector": "Defensa",
+    "fecha": "2023-05-29",
+    "fecha_incidente": "2023-05-27",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ejército confirma ataque informático y luego se filtran miles de documentos internos",
+    "resumen": "El Ejército de Chile confirmó a fines de mayo de 2023 un ataque de ransomware a su red interna, atribuido al grupo Rhysida. Semanas después, los atacantes subastaron y publicaron en la dark web decenas de miles de documentos institucionales, incluidos datos personales de militares y sus familias.",
+    "detalle": "Según BioBioChile, el lunes 29 de mayo de 2023 el Ejército de Chile informó un ataque informático a su intranet, detectado el fin de semana del 27 de mayo. La institución ordenó a su personal no encender los computadores y desconectar físicamente los cables de red, y prohibió conectar dispositivos de almacenamiento, incluidos pendrives autorizados, para evitar la propagación del malware. El Ejército ordenó además un apagón de equipos mientras trabajaba en la contención junto al CSIRT de Gobierno.\n\nEl grupo Rhysida se atribuyó el ataque. El 13 de junio de 2023 BioBioChile informó que los atacantes subastaban en la dark web los archivos que decían haber extraído; posteriormente pusieron a disposición pública una parte del material. Medios como Infobae e Interferencia reportaron durante junio y julio de 2023 que entre los documentos publicados había información sobre despliegue de unidades, planificación financiera, boletines de inteligencia e hipótesis de conflicto, además de datos privados de miembros de la institución y de sus familias.\n\nEl 5 de junio de 2023 la Brigada Investigadora del Cibercrimen Metropolitana de la PDI detuvo a un cabo de la institución como presunto autor del ataque a las redes internas; tras ser formalizado por delitos informáticos quedó en prisión preventiva. La investigación quedó radicada en la justicia militar, con apoyo de la PDI. Interferencia consignó que, a un mes del hackeo y de la publicación de los documentos, el Ejército y el Ministerio de Defensa no habían entregado explicaciones públicas ni habían sido citados por la Comisión de Defensa.",
+    "datos_expuestos": "Según la prensa que revisó el material publicado por los atacantes, los archivos incluían documentos institucionales reservados y datos privados de miembros del Ejército y de sus familias, como domicilios y teléfonos, además de antecedentes administrativos.",
+    "afectados": null,
+    "respuesta": "El Ejército confirmó el ataque, ordenó desconectar y apagar equipos, prohibió el uso de dispositivos de almacenamiento y trabajó en la contención con el CSIRT de Gobierno. La PDI detuvo a un cabo de la institución, que quedó en prisión preventiva. El Ejército y el Ministerio de Defensa evitaron pronunciarse públicamente sobre el contenido filtrado.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ejército de Chile sufre ataque informático en su red interna",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/05/29/ejercito-de-chile-sufre-ataque-informatico-en-su-red-interna.shtml",
+        "fecha": "2023-05-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo al Ejército: decretan prisión preventiva para militar acusado de realizar ataque informático",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/06/05/hackeo-al-ejercito-decretan-prision-preventiva-para-militar-acusado-de-realizar-ataque-informatico.shtml",
+        "fecha": "2023-06-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo al Ejército: Detienen a cabo por ciberataque a las redes internas de la institución",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/hackeo-ejercito-detiene-cabo-ciberataque-redes-internas_20230605/",
+        "fecha": "2023-06-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Subastan en la dark web archivos secretos extraídos en hackeo al Ejército",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2023/06/13/hackers-subastan-en-la-dark-web-archivos-secretos-que-dicen-haber-extraido-en-ataque-al-ejercito.shtml",
+        "fecha": "2023-06-13"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "El hackeo al Ejército de Chile expuso documentos confidenciales e hipótesis de conflicto con Argentina y Perú",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/america/america-latina/2023/07/01/el-hackeo-al-ejercito-de-chile-expuso-documentos-confidenciales-e-hipotesis-de-conflicto-con-argentina-y-peru/",
+        "fecha": "2023-07-01"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "A un mes de hackeo y publicación de documentos secretos: Ejército y Mindef optan por el silencio y no han sido citados por la Comisión de Defensa",
+        "medio": "Interferencia",
+        "url": "https://interferencia.cl/articulos/un-mes-de-hackeo-y-publicacion-de-documentos-secretos-ejercito-y-mindef-optan-por-el",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "PDI, Brigada Investigadora del Cibercrimen Metropolitana",
+        "rol": "Detuvo el 5 de junio de 2023 a un cabo del Ejército como presunto autor del ataque",
+        "confirmado": true
+      },
+      {
+        "nombre": "Primera Fiscalía Militar",
+        "rol": "Según la prensa, lleva la investigación del caso junto a la PDI",
+        "confirmado": false
+      },
+      {
+        "nombre": "CSIRT de Gobierno",
+        "rol": "Según la prensa, apoyó la contención y la respuesta al incidente",
+        "confirmado": false
+      },
+      {
+        "nombre": "Ministerio de Defensa Nacional",
+        "rol": "Según Interferencia, no entregó explicaciones públicas en el primer mes tras la filtración",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Domicilios de miembros del Ejército y de sus familiares",
+        "confirmado": false,
+        "nota": "Lo reportó la prensa (Infobae, Interferencia) a partir del material publicado por los atacantes"
+      },
+      {
+        "dato": "Teléfonos de miembros del Ejército y de sus familiares",
+        "confirmado": false,
+        "nota": "Lo reportó la prensa a partir del material publicado por los atacantes"
+      },
+      {
+        "dato": "Antecedentes administrativos y de personal de la institución",
+        "confirmado": false,
+        "nota": "Lo reportó la prensa a partir del material publicado por los atacantes"
+      },
+      {
+        "dato": "Documentos institucionales reservados (planificación, logística e inteligencia)",
+        "confirmado": false,
+        "nota": "Lo reportó la prensa; el Ejército no confirmó el contenido ni el volumen de lo filtrado"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Las cifras que circulan sobre el volumen filtrado son dispares (se habla de unos 360.000 documentos, y de 196.000 archivos / 148,7 GB correspondientes al 30% del total) y provienen de los atacantes o de la prensa, no del Ejército, que nunca confirmó magnitud. La fecha del ataque también varía entre fuentes (26 o 27 de mayo de 2023); dejé el 27 porque es la que usan la mayoría de los reportes. No revisé ni descargué el material filtrado. Falta revisar si el Ejército de Chile tiene logo en static/logos/logos.tsv."
+  },
+  {
+    "slug": "tesoreria-tgr-2023-02-28",
+    "organizacion": "Tesorería General de la República",
+    "sigla": "TGR",
+    "sector": "Sector público",
+    "fecha": "2023-02-28",
+    "fecha_incidente": "2023-01-30",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Tesorería reconoce vulneración de servidores y descarta datos tributarios comprometidos",
+    "resumen": "La Tesorería General de la República detectó el 30 de enero de 2023 una vulnerabilidad en sus servidores y un presunto atacante publicó días después una base de datos que decía provenir del organismo. La TGR negó que se hubiera comprometido información de la situación tributaria de los contribuyentes.",
+    "detalle": "Según Cooperativa, el 30 de enero de 2023 la Tesorería General de la República detectó una vulnerabilidad en sus servidores que permitió el acceso a información interna. El medio informó que el 3 de febrero de 2023 el supuesto autor, que se presentaba como \"ciberactivista\", publicó una base de datos con presunta información sensible del organismo y afirmó haber borrado \"cientos de registros de deuda\".\n\nLa TGR respondió que el incidente \"no afectó la operación\" y que sus servicios operaron con normalidad, refutando la afirmación sobre deudas eliminadas y negando que se hubiera comprometido información de la situación tributaria de los contribuyentes.\n\nEl caso se conoció públicamente el 28 de febrero de 2023, junto con el incidente que semanas después afectó a Fonasa.",
+    "datos_expuestos": "El presunto atacante afirmó haber accedido a información interna y a registros de deuda. La TGR negó que se haya comprometido información de la situación tributaria de los contribuyentes; no se detalló públicamente qué contenía la base de datos publicada.",
+    "afectados": null,
+    "respuesta": "La TGR afirmó que el incidente no afectó su operación y que sus servicios funcionaron con normalidad, y descartó que se comprometiera información de la situación tributaria de los contribuyentes.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Tesorería General de la República y Fonasa sufrieron ciberataques en el último mes",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/tecnologia/internet/seguridad/tesoreria-general-de-la-republica-y-fonasa-sufrieron-ciberataques-en-el/2023-02-28/171624.html",
+        "fecha": "2023-02-28"
+      }
+    ],
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "Registros de deuda de contribuyentes",
+        "confirmado": false,
+        "nota": "Lo afirmó el presunto atacante según Cooperativa; la TGR lo negó expresamente"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "Solo encontré una fuente de prensa (Cooperativa) para este caso; conviene buscar un comunicado de la TGR o cobertura adicional antes de publicar. El estado quedó como \"confirmado\" porque la propia TGR reconoció haber detectado la vulneración de servidores, pero niega el compromiso de datos tributarios: si el criterio del registro es el dato filtrado y no el incidente, correspondería \"desmentido\". No se identificó al autor ni la vía de acceso. Verificar logo de la TGR en static/logos/logos.tsv (ya existe ficha tesoreria-tgr-2026-05-01)."
+  },
+  {
+    "slug": "fonasa-2023-02-27",
+    "organizacion": "Fondo Nacional de Salud (Fonasa)",
+    "sigla": "Fonasa",
+    "sector": "Sector público",
+    "fecha": "2023-02-27",
+    "fecha_incidente": "2023-02-17",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Fonasa se querella por ciberataque que cifró 250 computadores y extrajo 40 GB",
+    "resumen": "Fonasa presentó una querella por un incidente informático ocurrido el 17 de febrero de 2023 que cifró unos 250 computadores de funcionarios y comprometió 25 servidores. Según el escrito citado por la prensa, hubo una exfiltración de alrededor de 40 GB de información desde uno de esos servidores.",
+    "detalle": "Según T13 y TrendTIC, que citan la querella, el 17 de febrero de 2023 Fonasa detectó un incidente de seguridad que dejó cifrada la información de cerca de 250 computadores de funcionarios en las cinco zonas en que el servicio administra sus operaciones, incluidas sucursales y el edificio central, impidiendo el acceso y la operación de esos equipos.\n\nDe acuerdo con el mismo escrito, resultaron infectados 25 servidores con sistema operativo Windows. Entre ellos había servidores de Active Directory —con nombres y correos institucionales de funcionarios— y un servidor con información operacional de distintas divisiones del servicio. La querella señala que \"aparentemente hubo exfiltración (extracción) de información\" desde ese servidor por un volumen aproximado de 40 GB.\n\nCooperativa informó el 28 de febrero de 2023 que el caso se sumaba a otro incidente ocurrido semanas antes en la Tesorería General de la República, y que el CSIRT del Ministerio del Interior apoyó la respuesta. En las semanas previas, la firma de ciberseguridad CronUp había planteado públicamente que Fonasa habría sido comprometida por un ransomware, sin que el servicio precisara la familia de malware involucrada.",
+    "datos_expuestos": "Según la querella citada por la prensa, se comprometieron servidores de Active Directory con nombres y correos institucionales de funcionarios, y un servidor con información operacional interna de divisiones de Fonasa, desde el cual se habrían extraído unos 40 GB. No se informó públicamente si hubo datos de beneficiarios afectados.",
+    "afectados": null,
+    "respuesta": "Fonasa presentó una querella el 24 de febrero de 2023 ante el 7° Juzgado de Garantía de Santiago contra quienes resulten responsables de delitos informáticos, y pidió la investigación del Ministerio Público y de la Brigada del Cibercrimen de la PDI. Trabajó además con el CSIRT del Ministerio del Interior en la contención.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Fonasa se querella luego de sufrir incidente de seguridad que afectó a computadores de funcionarios",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/fonasa-querella-sufrir-incidente-seguridad-afecto-computadores-27-02-2023",
+        "fecha": "2023-02-27"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Tesorería General de la República y Fonasa sufrieron ciberataques en el último mes",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/tecnologia/internet/seguridad/tesoreria-general-de-la-republica-y-fonasa-sufrieron-ciberataques-en-el/2023-02-28/171624.html",
+        "fecha": "2023-02-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fonasa presentó querella por incidente informático que afectó a 25 servidores y 250 computadores",
+        "medio": "TrendTIC",
+        "url": "https://www.trendtic.cl/2023/02/fonasa-presento-querella-por-incidente-informatico-que-afecto-a-25-servidores-y-250-computadores/",
+        "fecha": "2023-02-27"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "7° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella presentada por Fonasa el 24 de febrero de 2023",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Fonasa pidió que investigara el incidente",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI, Brigada del Cibercrimen",
+        "rol": "Fonasa pidió su intervención en la investigación",
+        "confirmado": true
+      },
+      {
+        "nombre": "CSIRT del Ministerio del Interior",
+        "rol": "Según Cooperativa, apoyó al servicio en la respuesta al incidente",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombres de funcionarios",
+        "confirmado": true,
+        "nota": "Consta en la querella de Fonasa, citada por T13 y TrendTIC"
+      },
+      {
+        "dato": "Correos electrónicos institucionales de funcionarios",
+        "confirmado": true,
+        "nota": "Consta en la querella de Fonasa, citada por T13 y TrendTIC"
+      },
+      {
+        "dato": "Información operacional interna de divisiones de Fonasa",
+        "confirmado": true,
+        "nota": "Consta en la querella; corresponde al servidor desde el que se habrían extraído unos 40 GB"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No encontré un comunicado oficial de Fonasa sobre este incidente; todo el detalle proviene de prensa que cita la querella. No está claro si los 40 GB incluían datos de beneficiarios: el servicio no lo precisó. Tampoco se identificó públicamente la familia de ransomware (CronUp lo atribuyó a un ransomware, sin confirmación oficial). Fonasa ya tiene logo en el registro por la ficha fonasa-2026-05-02; verificar que esté en static/logos/logos.tsv."
+  },
+  {
+    "slug": "megamedia-2023-02-14",
+    "organizacion": "Megamedia (Mega)",
+    "sigla": "Mega",
+    "sector": "Medios",
+    "fecha": "2023-02-14",
+    "fecha_incidente": null,
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Megamedia se querella por hackeo de correos corporativos y fraude por US$500 mil",
+    "resumen": "Megamedia, matriz del canal Mega, se querelló en febrero de 2023 por un ataque informático de noviembre de 2022 en que terceros suplantaron correos de sus ejecutivos para intentar obtener una transferencia de US$500 mil. El intento fue detectado a tiempo y no se concretó.",
+    "detalle": "Según The Clinic y El Filtrador, Megamedia presentó en febrero de 2023 una querella ante el 8° Juzgado de Garantía de Santiago por los delitos de acceso ilícito, fraude informático y falsificación informática. De acuerdo con esas publicaciones, el ataque ocurrió en noviembre de 2022 y consistió en comprometer el sistema de correos corporativos para suplantar a ejecutivos de la compañía —entre ellos el gerente general y el director de finanzas— y solicitar la transferencia de unos US$500.000 a una cuenta bancaria en México, presentada como una inversión de capital.\n\nSiempre según El Filtrador, el director de finanzas rechazó la operación al revisar la documentación y advertir que él no había redactado esas comunicaciones, lo que alertó al área informática de Mega; el gerente general también descartó haber enviado esa correspondencia. The Clinic señaló que las conexiones del ataque provinieron de Europa; El Filtrador menciona específicamente Alemania y Países Bajos.\n\nEn paralelo, el 7 de febrero de 2023 Megamedia denunció que los canales de YouTube de Mega y Meganoticias fueron tomados por terceros, que interrumpieron las transmisiones en vivo y subieron contenido ajeno con enlaces maliciosos. La empresa pidió a la audiencia no abrir esas publicaciones y dijo que YouTube trabajaba en restablecer el servicio. No está establecido públicamente que ambos episodios estén relacionados.",
+    "datos_expuestos": "Según la prensa, los atacantes accedieron a sistemas de correo corporativo y falsificaron documentos y comunicaciones internas haciéndolas pasar por auténticas. No se reportó exposición de datos personales de trabajadores ni de audiencia.",
+    "afectados": null,
+    "respuesta": "Megamedia presentó una querella criminal ante el 8° Juzgado de Garantía de Santiago por acceso ilícito, fraude informático y falsificación informática, y rechazó internamente la transferencia solicitada. Por el hackeo de los canales de YouTube pidió públicamente no interactuar con las publicaciones y dijo que la plataforma trabajaba en restablecerlos.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Megamedia denuncia sabotaje informático desde Europa: antisociales querían sustraer más de $500 mil dólares",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2023/02/14/megamedia-querella-hackeo-sabotaje/",
+        "fecha": "2023-02-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "La increíble historia de cómo Mega zafó de una millonaria estafa",
+        "medio": "El Filtrador",
+        "url": "https://elfiltrador.com/la-increible-historia-de-como-mega-zafo-de-una-millonaria-estafa/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Megamedia denuncia el hackeo de canales Mega y Meganoticias en Youtube",
+        "medio": "La Hora",
+        "url": "https://lahora.cl/cronica/2023/02/07/megamedia-denuncia-el-hackeo-de-canales-mega-y-meganoticias-en-youtube/",
+        "fecha": "2023-02-07"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "8° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella de Megamedia, según El Filtrador",
+        "confirmado": false
+      },
+      {
+        "nombre": "YouTube",
+        "rol": "Plataforma donde se tomaron los canales de Mega y Meganoticias; según la empresa, trabajó en restablecer el servicio",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "No pude abrir el artículo de The Clinic (HTTP 403): el titular y el resumen provienen del buscador, y el detalle de la querella lo tomé de El Filtrador, que publicó el documento. Conviene verificar el tribunal (El Filtrador dice 8° Juzgado de Garantía; otras referencias no lo precisan) y el día exacto del hackeo de noviembre de 2022, que no está informado. El vínculo entre la estafa de noviembre y el hackeo de los canales de YouTube de febrero de 2023 no está establecido. Falta revisar si Mega/Megamedia tiene logo en static/logos/logos.tsv."
+  }
+]
