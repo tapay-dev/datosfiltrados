@@ -6,6 +6,13 @@
 
 {% macro identidad(n) %}{% let s = n.sello() %}{% if let Some(l) = n.logo() %}<span class="logo-org"><img src="{{ l }}" alt="" loading="lazy" decoding="async"></span>{% else %}<span class="sello-org{% if s.chars().count() > 3 %} largo{% endif %}" aria-hidden="true">{{ s }}</span>{% endif %}{% endmacro %}
 
+{% macro sin_resultados(f, volver) %}<div class="vacio">
+  {% if !f.q.is_empty() %}<p class="vacio-titulo">No tenemos ninguna filtración documentada con «{{ f.q }}»{% if f.cuantos() > 0 || !f.org.is_empty() %} con estos filtros{% endif %}</p>
+  <p>Eso no significa que no la haya habido: solo recogemos los casos que hemos podido documentar. Si recibiste un aviso o conoces una fuente, <a href="/reportar">cuéntanoslo</a>.</p>{% else %}<p class="vacio-titulo">Ningún caso coincide con estos filtros</p>
+  <p>Prueba con otros, o busca por el nombre de la organización o un tipo de dato.</p>{% endif %}
+  <p><a class="vacio-volver" href="{{ volver }}">Ver todo el registro <svg aria-hidden="true"><use href="/static/iconos.svg#flecha"></use></svg></a></p>
+</div>{% endmacro %}
+
 {% block contenido %}
 <header class="registro-cabecera">
   <h1 class="titular">Filtraciones de datos en Chile</h1>
@@ -26,7 +33,7 @@
   <div class="buscador">
     <label for="q" class="oculto">Buscar organización o dato</label>
     <svg class="lupa" aria-hidden="true"><use href="/static/iconos.svg#buscar"></use></svg>
-    <input id="q" name="q" type="search" value="{{ f.q }}" placeholder="Buscar organización o dato…" autocomplete="off">
+    <input id="q" name="q" type="search" value="{{ f.q }}" placeholder="Buscar organización o dato…" autocomplete="off" aria-controls="resultados">
     <button type="submit" class="oculto">Buscar</button>
   </div>
 
@@ -69,11 +76,13 @@
       <label class="casilla"><input type="checkbox" name="repetidas" value="1"{% if f.repetidas %} checked{% endif %}> Con más de un caso</label>
       <span class="acciones">
         <button type="submit" class="boton">Aplicar</button>
-        {% if f.activos() || f.orden != "recientes" %}<a href="{{ f.a_vista(f.vista.as_str()) }}" class="limpiar">Limpiar</a>{% endif %}
+        {% if f.activos() || f.orden != "recientes" %}<a href="{% if f.vista == "organizaciones" %}/?vista=organizaciones{% else %}/{% endif %}" class="limpiar">Limpiar</a>{% endif %}
       </span>
     </div>
 </form>
 
+<p id="aviso-busqueda" class="oculto" aria-live="polite"></p>
+<div id="resultados">
 {% if !f.org.is_empty() && f.vista == "casos" %}
 <div class="org-cabecera">
   {% if let Some(p) = filas.first() %}{% call identidad(p.n) %}{% endcall %}{% endif %}
@@ -82,14 +91,14 @@
     <p role="status"><b>{{ coincidencias }}</b> {% if coincidencias == 1 %}caso{% else %}casos{% endif %} en el registro · <a href="/?vista=organizaciones">Todas las organizaciones</a></p>
   </div>
 </div>
-{% else if f.activos() %}
-<p class="resultado" role="status">{% if f.vista == "organizaciones" %}<b>{{ coincidencias_orgs }}</b> {% if coincidencias_orgs == 1 %}organización{% else %}organizaciones{% endif %}{% else %}<b>{{ coincidencias }}</b> de {{ total }} casos{% endif %}{% if !f.q.is_empty() %} para «{{ f.q }}»{% endif %} · <a href="{{ f.a_vista(f.vista.as_str()) }}">Quitar filtros</a></p>
+{% else if f.activos() && !(f.vista == "organizaciones" && orgs.is_empty()) && !(f.vista == "casos" && filas.is_empty()) %}
+<p class="resultado" role="status">{% if f.vista == "organizaciones" %}<b>{{ coincidencias_orgs }}</b> {% if coincidencias_orgs == 1 %}organización{% else %}organizaciones{% endif %}{% else %}<b>{{ coincidencias }}</b> de {{ total }} casos{% endif %}{% if !f.q.is_empty() %} para «{{ f.q }}»{% endif %} · <a href="{% if f.vista == "organizaciones" %}/?vista=organizaciones{% else %}/{% endif %}">Quitar filtros</a></p>
 {% endif %}
 
 {% if f.vista == "organizaciones" %}
 
 {% if orgs.is_empty() %}
-<p class="vacio">Ninguna organización coincide con esos filtros. <a href="/?vista=organizaciones">Ver todas</a>.</p>
+{% call sin_resultados(f, "/?vista=organizaciones") %}{% endcall %}
 {% else %}
 <table class="registro registro-orgs">
   <caption class="oculto">Organizaciones del registro</caption>
@@ -123,7 +132,7 @@
 {% else %}
 
 {% if filas.is_empty() %}
-<p class="vacio">Ningún caso coincide con esos filtros. Prueba con el nombre de la organización o un tipo de dato, o <a href="/">vuelve a la lista completa</a>.</p>
+{% call sin_resultados(f, "/") %}{% endcall %}
 {% else %}
 <table class="registro">
   <caption class="oculto">Casos del registro</caption>
@@ -156,6 +165,7 @@
 {% endif %}
 
 {% endif %}
+</div>
 
 <p class="nota-riesgo">El riesgo es nuestra estimación del daño posible para las personas según los datos que se mencionan, confirmados o no. No es una valoración oficial. <a href="/criterios#riesgo">Cómo estimamos el riesgo</a>.</p>
 </section>
@@ -175,3 +185,5 @@
   </a>
 </nav>
 {% endblock %}
+
+{% block scripts %}<script src="/static/buscar.js?v=1" defer></script>{% endblock %}

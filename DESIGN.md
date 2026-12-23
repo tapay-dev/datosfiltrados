@@ -156,7 +156,7 @@ El movimiento es escaso y firmado: un solo momento por página, siempre partiend
 - Logos reales de organizaciones y organismos, cada uno en una caja blanca del tamaño del sello. Sin logo, sello de iniciales propio: redondo para organismos, cuadrado para organizaciones afectadas.
 - Isotipo propio: un bloque de documento negro con una línea de censura magenta que se escapa por el borde derecho.
 - Un momento de movimiento por página, desde contenido visible.
-- Sin recursos de terceros: fuentes auto-hospedadas (OFL), íconos propios en un sprite SVG, sin JavaScript.
+- Sin recursos de terceros: fuentes auto-hospedadas (OFL), íconos propios en un sprite SVG. JavaScript solo como mejora: `static/buscar.js` busca al escribir en la portada; sin él, todo sigue andando.
 
 **The One Signed Moment Rule.** Cada página tiene un solo momento de movimiento, y siempre parte de contenido visible: nada entra desde opacidad cero ni desde un recorte que lo oculte (por eso se descartó el barrido con clip-path del titular). El resto del movimiento es feedback de hover de 200 a 260ms.
 

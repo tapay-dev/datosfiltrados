@@ -85,7 +85,7 @@ docker compose cp web:/app/datos/datosfiltrados.db .
 
 ## Cómo está hecho
 
-Rust con [Axum](https://github.com/tokio-rs/axum), plantillas [Askama](https://github.com/askama-rs/askama) y SQLite con [sqlx](https://github.com/launchbadge/sqlx). El HTML se arma en el servidor y el sitio no usa JavaScript: la búsqueda, los filtros y las pestañas son enlaces y formularios.
+Rust con [Axum](https://github.com/tokio-rs/axum), plantillas [Askama](https://github.com/askama-rs/askama) y SQLite con [sqlx](https://github.com/launchbadge/sqlx). El HTML se arma en el servidor y todo funciona sin JavaScript: la búsqueda, los filtros y las pestañas son enlaces y formularios. Lo único con JavaScript es `static/buscar.js`, que busca mientras se escribe en la portada y, si no corre, deja la búsqueda con Enter.
 
 | Ruta | Qué hay |
 | --- | --- |

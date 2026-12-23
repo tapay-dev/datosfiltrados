@@ -21,7 +21,7 @@ Es un registro chileno en español con un criterio de confirmación explícito. 
 - El proyecto es de código abierto en un repo público de GitHub.
 
 ## Capabilities and Constraints
-- Stack: Rust (Axum, Askama, SQLite). El HTML se renderiza en el servidor, sin JavaScript, con CSS en static/estilo.css.
+- Stack: Rust (Axum, Askama, SQLite). El HTML se renderiza en el servidor, con CSS en static/estilo.css. Todo funciona sin JavaScript; el único script, static/buscar.js, busca mientras se escribe en la portada (mejora progresiva).
 - Rutas: `/`, `/noticia/{slug}`, `/leyes-y-normas`, `/estadisticas`.
 - Los datos llegan por migraciones SQL.
 - Organizaciones y organismos se muestran con su logo real (decisión del dueño, 2026-12-23), solo para identificarlos: el sitio no es oficial ni tiene relación con ellos, y lo dice en el pie y en /criterios. Cada logo es una copia local con su fuente, licencia y autor en `static/logos/logos.tsv`. Sin logo, se usa un sello de iniciales propio.
