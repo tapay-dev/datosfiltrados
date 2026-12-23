@@ -137,6 +137,8 @@ Para publicar lo que encuentre:
 3. Corre `python3 scripts/aprobar.py AAAA-MM`: crea la migración siguiente en `migrations/` y archiva los pendientes.
 4. Vuelve a desplegar, o reinicia el servidor en local, para aplicarla.
 
+Sin revisión humana: `python3 scripts/publicar_pendientes.py` aprueba de una vez todos los pendientes que pasan la validación. Antes arregla lo que no cambia el contenido (un riesgo fuera de la lista, una sigla larga), y lo que no valida queda pendiente. En datosfiltrados.cl corre todos los días después de la búsqueda.
+
 En `jobs/` están las unidades de systemd para ejecutar la búsqueda todos los días a las 15:00. Antes de instalarlas, ajusta `WorkingDirectory` en el `.service`.
 
 ```bash
