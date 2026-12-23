@@ -95,12 +95,19 @@ def prompt(mes):
 
 
 def extraer_json(salida):
-    """Toma el primer arreglo JSON de la respuesta, aunque venga dentro de un bloque de código."""
+    """Toma el primer arreglo JSON de la respuesta, aunque venga dentro de un bloque de código
+    o seguido de texto con corchetes (por ejemplo, la lista de fuentes en Markdown)."""
+    decodificador = json.JSONDecoder()
     inicio = salida.find("[")
-    fin = salida.rfind("]")
-    if inicio < 0 or fin < inicio:
-        raise ValueError("la respuesta no contiene un arreglo JSON")
-    return json.loads(salida[inicio : fin + 1])
+    while inicio >= 0:
+        try:
+            valor, _ = decodificador.raw_decode(salida, inicio)
+        except json.JSONDecodeError:
+            valor = None
+        if isinstance(valor, list) and all(isinstance(n, dict) for n in valor):
+            return valor
+        inicio = salida.find("[", inicio + 1)
+    raise ValueError("la respuesta no contiene un arreglo JSON")
 
 
 def buscador():
@@ -135,7 +142,8 @@ def buscar(mes):
     por_slug = {n["slug"]: n for n in previos}
     for n in nuevos:
         por_slug[n["slug"]] = n
-    combinados = sorted(por_slug.values(), key=lambda n: n["fecha"], reverse=True)
+    # Las actualizaciones no traen `fecha` (solo si cambia): van después de los casos nuevos.
+    combinados = sorted(por_slug.values(), key=lambda n: n.get("fecha") or "", reverse=True)
     archivo.write_text(json.dumps(combinados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"   {len(nuevos)} encontrados, {len(combinados)} pendientes en {archivo.relative_to(RAIZ)}")
 
