@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+
+{% block pagina %}p-criterios{% endblock %}
+
+{% macro nivel(puntos, clave) %}<span class="medidor riesgo-{{ clave }}" aria-hidden="true">{% for i in 1..=4 %}<i{% if i <= puntos %} class="lleno"{% endif %}></i>{% endfor %}</span>{% endmacro %}
+
+{% block contenido %}
+<article class="guia">
+  <header class="encabezado">
+    <h1 class="titular">Criterios del registro</h1>
+    <p class="bajada">Cómo estimamos el riesgo de cada caso, cuándo decimos que algo está confirmado y qué nunca publicamos.</p>
+  </header>
+
+  <section id="riesgo" aria-labelledby="titulo-riesgo">
+    <h2 id="titulo-riesgo">Cómo estimamos el riesgo</h2>
+    <p>El riesgo es nuestra estimación del daño que una filtración puede causar a las personas cuyos datos quedaron expuestos. No mide el tamaño del ataque ni el daño a la organización, y <strong>no es una valoración oficial</strong>: ninguna autoridad chilena publica una escala así.</p>
+    <p>El nivel lo fija el dato más sensible que se menciona en el caso, esté confirmado o no. Si el único dato que lo justifica no está confirmado, la ficha lo dice.</p>
+
+    <dl class="niveles">
+      <div>
+        <dt>{% call nivel(4, "muy-alto") %}{% endcall %}<span class="riesgo-texto riesgo-muy-alto">Muy alto</span></dt>
+        <dd>Datos de salud (fichas clínicas, diagnósticos, exámenes) o datos de tarjetas con los que se podría pagar a nombre de otra persona. Un dato de salud no se puede cambiar y puede exponer a discriminación o extorsión.</dd>
+      </div>
+      <div>
+        <dt>{% call nivel(3, "alto") %}{% endcall %}<span class="riesgo-texto riesgo-alto">Alto</span></dt>
+        <dd>Datos que permiten suplantar a una persona o entrar a sus cuentas: RUT, cédula o pasaporte, claves, ClaveÚnica, contraseñas aunque estén cifradas, datos bancarios o tributarios, firmas.</dd>
+      </div>
+      <div>
+        <dt>{% call nivel(2, "medio") %}{% endcall %}<span class="riesgo-texto riesgo-medio">Medio</span></dt>
+        <dd>Datos de contacto o de perfil: nombre, teléfono, dirección, fecha de nacimiento, direcciones IP. Sirven para estafas dirigidas. También usamos medio, marcado como <em>provisional</em>, cuando se sabe que salieron datos pero no cuáles.</dd>
+      </div>
+      <div>
+        <dt>{% call nivel(1, "bajo") %}{% endcall %}<span class="riesgo-texto riesgo-bajo">Bajo</span></dt>
+        <dd>Solo direcciones de correo, o solo información interna de la organización (documentos, contratos, planos) sin datos de personas.</dd>
+      </div>
+      <div>
+        <dt>{% call nivel(0, "sin-detalle") %}{% endcall %}<span class="riesgo-texto riesgo-sin-detalle">Sin detalle</span></dt>
+        <dd>No se ha informado qué datos quedaron expuestos, o el incidente fue una caída de servicios sin datos conocidos.</dd>
+      </div>
+      <div>
+        <dt>{% call nivel(0, "no-aplica") %}{% endcall %}<span class="riesgo-texto riesgo-no-aplica">No aplica</span></dt>
+        <dd>La organización desmintió el incidente. Conservamos el caso para dejar constancia, sin estimar riesgo.</dd>
+      </div>
+    </dl>
+
+    <p>El cálculo es automático a partir de la lista de datos expuestos de cada ficha. Cuando no refleja el caso (por ejemplo, el RUT de empresas proveedoras no es un dato de personas), lo fijamos a mano y la ficha explica por qué. Si crees que un nivel está mal, abre un aviso en el repositorio del proyecto.</p>
+  </section>
+
+  <section id="confirmado" aria-labelledby="titulo-confirmado">
+    <h2 id="titulo-confirmado">Qué significa confirmado</h2>
+    <p>Un caso, un organismo o un dato está <span class="marca marca-confirmado">Confirmado</span> solo si lo afirma la propia organización o institución, o si consta en un documento oficial: un comunicado, una querella, un hecho esencial o una resolución.</p>
+    <p>Si solo lo dicen la prensa, investigadores o el grupo atacante, queda <span class="marca marca-por_confirmar">Por confirmar</span> o, en un dato, <span class="marca marca-supuesto">Supuesto</span>. Si la organización lo niega, queda <span class="marca marca-desmentido">Desmentido</span> y lo conservamos para dejar constancia.</p>
+  </section>
+
+  <section id="que-publicamos" aria-labelledby="titulo-publicamos">
+    <h2 id="titulo-publicamos">Qué publicamos y qué no</h2>
+    <ul>
+      <li>Publicamos casos públicos, con fuentes que nombran a la organización.</li>
+      <li><strong>Nunca publicamos datos filtrados</strong> ni enlaces a ellos: nombramos el tipo de dato (RUT, fichas clínicas), nunca el dato.</li>
+      <li>Que una organización aparezca aquí no significa que haya infringido la ley.</li>
+      <li>Mostramos el logo de cada organización u organismo solo para identificarlo. Los logos pertenecen a sus dueños: su presencia no significa que el sitio sea oficial, ni que tenga relación con ellos o su respaldo. Cuando no hay logo, usamos un sello propio de iniciales.</li>
+    </ul>
+  </section>
+</article>
+{% endblock %}

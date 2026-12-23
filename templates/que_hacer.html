@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+
+{% block pagina %}p-que-hacer{% endblock %}
+
+{% macro nivel(puntos, clave) %}<span class="medidor riesgo-{{ clave }}" aria-hidden="true">{% for i in 1..=4 %}<i{% if i <= puntos %} class="lleno"{% endif %}></i>{% endfor %}</span>{% endmacro %}
+
+{% block contenido %}
+<article class="guia">
+  <header class="encabezado">
+    <h1 class="titular">Qué hacer si se filtraron tus datos</h1>
+    <p class="bajada">Pasos concretos según qué datos quedaron expuestos, y dónde reclamar o denunciar en Chile.</p>
+  </header>
+
+  <p class="recuadro"><span class="rotulo">Lo primero</span>Después de una filtración llegan los engaños: correos, mensajes y llamadas que dicen venir de la empresa afectada o del banco. <strong>Nadie legítimo te va a pedir tus claves ni un código por mensaje.</strong> Si tienes dudas, entra tú mismo al sitio o llama al número oficial, nunca desde el enlace que te enviaron.</p>
+
+  <ol class="indice">
+    <li><a href="#confirmar">Confirma si te afecta</a></li>
+    <li><a href="#segun-datos">Qué hacer según los datos expuestos</a></li>
+    <li><a href="#extorsion">Si te extorsionan</a></li>
+    <li><a href="#derechos">Tus derechos</a></li>
+    <li><a href="#reclamar">Dónde reclamar o denunciar</a></li>
+  </ol>
+
+  <section id="confirmar" aria-labelledby="t-confirmar">
+    <h2 id="t-confirmar">Confirma si te afecta</h2>
+    <p>Busca a la organización en <a href="/">el registro</a>: cada caso dice qué datos se habrían expuesto y si está confirmado. Revisa también si la organización te escribió. Si no lo hizo, puedes preguntarle directamente qué datos tuyos tiene y si fueron parte del incidente.</p>
+    <p>No busques tus datos en sitios que dicen mostrar filtraciones: muchos son trampas para robar más datos o instalar programas.</p>
+  </section>
+
+  <section id="segun-datos" aria-labelledby="t-datos">
+    <h2 id="t-datos">Qué hacer según los datos expuestos</h2>
+    <p>Los niveles son los mismos que usamos para estimar el riesgo de cada caso.</p>
+
+    <div class="pasos">
+      <h3>{% call nivel(4, "muy-alto") %}{% endcall %} Tarjetas o datos bancarios</h3>
+      <ul>
+        <li>Llama a tu banco, bloquea la tarjeta y pide una nueva.</li>
+        <li>Revisa tus movimientos de los últimos meses y activa los avisos de compra.</li>
+        <li>Si ves cargos que no hiciste, avísale al banco lo antes posible. La Ley 21.234 limita tu responsabilidad en fraudes con tarjetas y transferencias electrónicas.</li>
+      </ul>
+
+      <h3>{% call nivel(4, "muy-alto") %}{% endcall %} Datos de salud</h3>
+      <ul>
+        <li>Un diagnóstico no se puede cambiar como una clave. Pide a la clínica, hospital o isapre que te informe por escrito qué datos tuyos quedaron expuestos.</li>
+        <li>Desconfía de quien te contacte mencionando tu salud para pedirte dinero o datos.</li>
+        <li>Si alguien te amenaza con publicar tu información de salud, sigue los pasos de <a href="#extorsion">extorsión</a>.</li>
+      </ul>
+
+      <h3>{% call nivel(3, "alto") %}{% endcall %} Claves, contraseñas o ClaveÚnica</h3>
+      <ul>
+        <li>Cambia la clave en ese servicio y en todos los que usen la misma o una parecida.</li>
+        <li>Si fue tu ClaveÚnica, cámbiala desde su sitio oficial: con ella se hacen trámites del Estado y del SII a tu nombre.</li>
+        <li>Activa la verificación en dos pasos donde se pueda, sobre todo en tu correo y en tu banco.</li>
+        <li>Usa un gestor de contraseñas para tener claves distintas sin memorizarlas.</li>
+      </ul>
+
+      <h3>{% call nivel(3, "alto") %}{% endcall %} RUT, cédula o datos tributarios</h3>
+      <ul>
+        <li>Con tu RUT y otros datos pueden intentar pedir créditos o abrir cuentas a tu nombre. Revisa cada cierto tiempo tu informe de deudas en la CMF, que es gratuito con ClaveÚnica.</li>
+        <li>Si se filtró una copia de tu cédula, pregunta en el Registro Civil si te conviene bloquearla y renovarla.</li>
+        <li>Si aparece una deuda o una cuenta que no reconoces, reclama en la institución y haz la denuncia.</li>
+      </ul>
+
+      <h3>{% call nivel(2, "medio") %}{% endcall %} Nombre, teléfono, dirección o fecha de nacimiento</h3>
+      <ul>
+        <li>Espera intentos de estafa más creíbles: quien te llama puede saber tu nombre y tu dirección. Eso no prueba que sea quien dice ser.</li>
+        <li>No confirmes datos por teléfono a quien te llamó. Corta y llama tú al número oficial.</li>
+      </ul>
+
+      <h3>{% call nivel(1, "bajo") %}{% endcall %} Solo tu correo</h3>
+      <ul>
+        <li>Vas a recibir más correo basura y más intentos de engaño. Revisa bien el remitente antes de hacer clic.</li>
+        <li>Si usabas ese correo con la misma clave en otros sitios, cámbiala.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="extorsion" aria-labelledby="t-extorsion">
+    <h2 id="t-extorsion">Si te extorsionan</h2>
+    <ul>
+      <li>No pagues: pagar no garantiza que borren nada y te marca como alguien que paga.</li>
+      <li>No respondas ni negocies. Guarda los mensajes, correos, números y comprobantes.</li>
+      <li>Haz la denuncia en la PDI (Brigada del Cibercrimen) o en la Fiscalía.</li>
+    </ul>
+  </section>
+
+  <section id="derechos" aria-labelledby="t-derechos">
+    <h2 id="t-derechos">Tus derechos</h2>
+    <p>Hoy puedes pedir a cualquier organización que te diga qué datos tuyos tiene, que los corrija o que los elimine cuando ya no corresponda tenerlos (Ley 19.628). Si no responde, puedes ir a un juzgado civil.</p>
+    <p>Desde el <strong>15 de octubre de 2027</strong> rige la Ley 21.719: las organizaciones tendrán que avisar de las brechas y habrá una Agencia de Protección de Datos que fiscaliza y multa. El detalle está en <a href="/leyes-y-normas">leyes y normas</a>.</p>
+  </section>
+
+  <section id="reclamar" aria-labelledby="t-reclamar">
+    <h2 id="t-reclamar">Dónde reclamar o denunciar</h2>
+    <div class="tabla">
+      <table>
+        <thead><tr><th scope="col">Si…</th><th scope="col">Acude a</th></tr></thead>
+        <tbody>
+          <tr><td>Eres cliente de la empresa y no te informa o no te responde</td><td>SERNAC, con un reclamo</td></tr>
+          <tr><td>Es un banco, una aseguradora u otra entidad financiera</td><td>La propia entidad y, si no resuelve, la CMF</td></tr>
+          <tr><td>Sufriste un fraude, una suplantación o una extorsión</td><td>PDI (Brigada del Cibercrimen), Carabineros o Fiscalía, con una denuncia</td></tr>
+          <tr><td>Una organización no responde a tu solicitud sobre tus datos</td><td>Un juzgado civil</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="norma">Esta guía es informativa y no reemplaza asesoría legal. Si sabes de un caso que no está en el registro, <a href="/reportar">repórtalo de forma anónima</a>.</p>
+  </section>
+</article>
+{% endblock %}

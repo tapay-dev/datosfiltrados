@@ -1,0 +1,127 @@
+[
+  {
+    "slug": "fonasa-2026-05-02",
+    "organizacion": "Fondo Nacional de Salud (Fonasa)",
+    "sector": "Salud",
+    "fecha": "2026-05-02",
+    "fecha_incidente": null,
+    "tipo": "otro",
+    "estado": "desmentido",
+    "titulo": "Fonasa reporta una «anomalía» contenida y niega extracción de datos de usuarios",
+    "resumen": "Fonasa informó que detectó y contuvo una anomalía en un sistema institucional tras las alertas de la ANCI y negó que se extrajeran datos personales. En redes sociales, usuarios denunciaron que información suya aparecía en la plataforma Rutify.",
+    "detalle": "El 2 de mayo de 2026, Fonasa comunicó que había activado protocolos de resguardo y monitoreo reforzado tras las alertas de la Agencia Nacional de Ciberseguridad (ANCI) sobre posible actividad maliciosa en servicios públicos. Según el organismo, «se detectó y contuvo oportunamente una anomalía en un sistema institucional», sin efectos en la atención de salud ni extracción de información de personas.\n\nSegún BioBioChile, pacientes afirmaron en la red social X que sus datos de Fonasa habían sido publicados y pidieron explicaciones por la información que se podía consultar en Rutify. T13 informó que ese sitio difundió antecedentes de beneficiarios, entre ellos tramos y registros de procedimientos médicos, incluidos casos de menores de edad.\n\nLa directora subrogante de la ANCI descartó en esos días un ciberataque reciente y sostuvo que se trataba sobre todo de datos filtrados en el pasado. Según T13, advirtió que una porción menor de información nueva podría haberse obtenido con claves reutilizadas por funcionarios.\n\nEl 8 de mayo, la ANCI informó que no tenía evidencia de ataques a la infraestructura, pero que sí había detectado accesos no autorizados con credenciales válidas que permitieron extraer datos. El comunicado no nombra a las instituciones afectadas.",
+    "datos_expuestos": "Fonasa niega que se hayan extraído datos de sus sistemas. Según T13, en Rutify circularon tramos de beneficiarios y registros de procedimientos médicos, sin que se haya confirmado su origen.",
+    "afectados": null,
+    "respuesta": "Fonasa dijo que contuvo la anomalía, que la red asistencial operaba con normalidad y que se mantenía en coordinación con la ANCI. También llamó a no compartir datos personales ni claves y a no responder comunicaciones de origen desconocido.",
+    "fuentes": [
+      {
+        "tipo": "regulador",
+        "titulo": "Actualización ANCI: filtraciones por robo de credenciales",
+        "medio": "ANCI",
+        "url": "https://anci.gob.cl/noticias/actualizacion-anci-filtraciones-por-robo-de-credenciales/",
+        "fecha": "2026-05-08"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fonasa detecta anomalía y niega extracción de datos, pese a que pacientes acusan filtración",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/05/02/fonasa-afirma-que-detecto-y-controlo-una-anomalia-sin-afectar-a-usuarios-tras-filtracion-de-datos.shtml",
+        "fecha": "2026-05-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fonasa descarta un ciberataque y asegura que no existe afectación a usuarios",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/fonasa-descarta-ciberataque-asegura-no-existe-afectacion-usuarios-3-5-2026",
+        "fecha": "2026-05-03"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fonasa activa protocolos por alerta de ciberseguridad y descarta filtración de datos",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/nacional/noticia/fonasa-activa-protocolos-por-alerta-de-ciberseguridad-y-descarta-filtracion-de-datos/",
+        "fecha": "2026-05-03"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fonasa activa protocolos tras alerta de ciberseguridad y asegura que no hubo filtración de datos",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/fonasa-activa-protocolos-tras-alerta-de-ciberseguridad-y-asegura-que-no-hubo-filtracion-de-datos/",
+        "fecha": null
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "ANCI",
+        "rol": "Alertó a los servicios públicos, analizó las publicaciones de datos y, según Fonasa, se coordina con el organismo",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Tramo de Fonasa",
+        "confirmado": false,
+        "nota": "T13 informó que se difundía en Rutify; Fonasa niega extracción desde sus sistemas"
+      },
+      {
+        "dato": "Registros de procedimientos médicos",
+        "confirmado": false,
+        "nota": "T13 informó que se difundían en Rutify; Fonasa niega extracción desde sus sistemas"
+      }
+    ],
+    "notas": "Se clasificó como desmentido porque Fonasa niega la filtración, aunque sí reconoce una anomalía cuya naturaleza no explicó. No se encontró el comunicado original en el sitio de Fonasa: las citas vienen de la prensa. La ANCI no nombró a las instituciones con accesos indebidos, por lo que no se puede vincular su comunicado del 8 de mayo con Fonasa. Caso relacionado con operacion-rutify-2026-09-02."
+  },
+  {
+    "actualiza": true,
+    "slug": "operacion-rutify-2026-09-02",
+    "novedad": "Antes de la detención, el 7 de mayo de 2026, la unidad de investigación de BioBioChile publicó un análisis del código fuente de Rutify. Según el medio, al menos hasta enero de 2026 la plataforma usaba accesos a portales de agendamiento o de pacientes de UC Christus, RedSalud y Sanatorio Alemán, de los que habría obtenido datos de contacto, dirección, fecha de nacimiento, sexo o previsión de salud. El reportaje habla de una «posible intromisión» y no precisa si se usaron credenciales robadas o una falla de los portales. UC Christus respondió al medio que sus monitoreos no detectaban señales de filtración; la nota no recoge respuesta de RedSalud ni de Sanatorio Alemán.\n\nEl 8 de mayo, la ANCI informó que detectó accesos no autorizados con credenciales válidas, sin nombrar a las instituciones afectadas, y que no había evidencia de ataques a la infraestructura. El 11 de mayo, BioBioChile informó que Rutify había quedado fuera de línea.",
+    "fuentes": [
+      {
+        "tipo": "regulador",
+        "titulo": "Actualización ANCI: filtraciones por robo de credenciales",
+        "medio": "ANCI",
+        "url": "https://anci.gob.cl/noticias/actualizacion-anci-filtraciones-por-robo-de-credenciales/",
+        "fecha": "2026-05-08"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Desentrañando \"Rutify\": la plataforma hacker que expuso datos médicos y hoy es investigada por la PDI",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/05/07/desentranando-rutify-la-plataforma-hacker-que-expuso-datos-medicos-y-hoy-es-investigada-por-la-pdi.shtml",
+        "fecha": "2026-05-07"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Rutify offline: la contraofensiva hacker que tumbó página web que exhibía datos médicos de chilenos",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/05/11/rutify-offline-la-contraofensiva-hacker-que-tumbo-pagina-web-que-exhibia-datos-medicos-de-chilenos.shtml",
+        "fecha": "2026-05-11"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "UC Christus",
+        "rol": "Su portal habría sido consultado por Rutify, según BioBioChile; dice no tener señales de filtración",
+        "confirmado": false
+      },
+      {
+        "nombre": "RedSalud",
+        "rol": "Su portal habría sido consultado por Rutify, según BioBioChile",
+        "confirmado": false
+      },
+      {
+        "nombre": "Sanatorio Alemán",
+        "rol": "Su portal habría sido consultado por Rutify, según BioBioChile",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos de contacto, dirección, fecha de nacimiento, sexo y previsión de pacientes de prestadores privados de salud",
+        "confirmado": false,
+        "nota": "Según el análisis del código de Rutify de BioBioChile; ninguna de las tres instituciones lo ha confirmado"
+      }
+    ],
+    "notas": "Revisado a mano el 2026-12-23: la búsqueda de mayo lo traía como caso aparte; se suma a Rutify porque la única fuente que nombra a los tres prestadores es BioBioChile y UC Christus lo niega."
+  }
+]

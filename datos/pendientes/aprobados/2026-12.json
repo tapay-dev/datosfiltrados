@@ -1,0 +1,120 @@
+[
+  {
+    "slug": "fundacion-integra-2026-12-12",
+    "organizacion": "Fundación Integra",
+    "sector": "Educación",
+    "fecha": "2026-12-12",
+    "fecha_incidente": "2026-11-27",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "Fundación Integra confirma ciberataque que afecta sus plataformas y el pago de sueldos",
+    "resumen": "Fundación Integra confirmó un incidente de ciberseguridad ocurrido el 27 de noviembre que afecta sus plataformas digitales. Según T13, la situación generó dificultades para pagar las remuneraciones de diciembre.",
+    "detalle": "Fundación Integra, red de jardines infantiles vinculada al Ministerio de Educación, confirmó en un comunicado citado por T13 que sufrió un incidente de ciberseguridad el 27 de noviembre de 2026. La institución dijo estar desplegando medidas para enfrentar sus consecuencias y recuperar el funcionamiento de sus plataformas.\n\nSegún T13, organizaciones sindicales advirtieron que el incidente complicaba el pago de las remuneraciones de diciembre. La fundación respondió que realiza «los máximos esfuerzos humanos y técnicos» para cumplir con sus obligaciones laborales.\n\nEl 13 de diciembre, T13 informó que el sitio web institucional seguía sin funcionar con normalidad. Al 22 de diciembre, integra.cl aún mostraba un aviso de inconvenientes técnicos y ofrecía canales alternativos de atención.\n\nEn las declaraciones recogidas por T13, la fundación no precisa el tipo de ataque ni qué sistemas fueron alcanzados, y tampoco confirma ni descarta una exposición de datos personales.",
+    "datos_expuestos": "La fundación no ha informado públicamente, en las fuentes revisadas, si hubo datos personales expuestos.",
+    "afectados": null,
+    "respuesta": "Confirmó el incidente, inició una investigación interna y dijo haber implementado medidas adicionales para reforzar sus protocolos preventivos. En su sitio web indica que trabaja para restablecer el sistema «a la brevedad».",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Aviso de inconvenientes técnicos en el sitio web institucional",
+        "medio": "Fundación Integra",
+        "url": "https://www.integra.cl/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Fundación Integra confirma ciberataque y dificultades en el pago de remuneraciones",
+        "medio": "T13",
+        "url": "https://www.t13.cl/videos/t13-central/fundacion-integra-confirma-ciberataque-y-dificultades-en-el-pago-de-remuneraciones-12-12-2026",
+        "fecha": "2026-12-12"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Su sitio web sigue sin funcionar: qué se sabe del ciberataque que afectó a Fundación Integra",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/su-sitio-web-sigue-sin-funcionar-se-sabe-del-ciberataque-afecto-fundacion-integ-13-12-2026",
+        "fecha": "2026-12-13"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Sindicatos de Fundación Integra",
+        "rol": "Advirtieron, según T13, dificultades para el pago de las remuneraciones de diciembre",
+        "confirmado": false
+      }
+    ],
+    "datos": [],
+    "notas": "FECHA: se usa el 12-12, la nota de prensa más antigua que se encontró. El caso ya circulaba antes: el blog Security-Chu dice haber alertado el 1-12 y su boletín del 5-12 menciona un comunicado de Integra. Si se ubica ese comunicado con fecha, corresponde ajustar `fecha` y el slug. FUENTES: no se leyó el comunicado original, solo lo que cita T13. De la nota en video del 12-12 solo se pudo leer el titular y la bajada. El título de la fuente oficial es descriptivo, porque el aviso de integra.cl no tiene titular. TIPO: se puso «otro» porque ni Integra ni T13 hablan de ransomware. POSIBLE FILTRACIÓN: Security-Chu (https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html) afirma que el grupo de ransomware WallStreet publicó el 8-12 datos de la fundación, con documentos de personal (cédulas, certificados de antecedentes y de título, nóminas) e información de jardines por región, y que no vio datos de niños ni apoderados. No se encontró medio serio ni fuente oficial que lo confirme, por lo que quedó fuera del texto publicable. Si se confirma, habría que cambiar `tipo` a ransomware y completar `datos`. No se encontró mención a ANCI, Fiscalía ni PDI. OTRAS PISTAS NO INCLUIDAS: (1) Buda.com: brecha con datos de unas 190.000 personas en Chile, Colombia y Perú, comunicada el 26-11-2026; no está en el registro, pero queda fuera del rango de fechas. Conviene agregarla aparte: https://blog.buda.com/incidente-de-seguridad-nov-2026/ (visto solo en resultados de búsqueda, sin leer los artículos). (2) Gajardo Consultores: solo aparece reivindicado por el grupo The Gentlemen y en rastreadores de ransomware. (3) LATAM Airlines: caída de sitio y app desde el 14-12, sin causa informada ni ciberataque confirmado. (4) MiFonasa: supuesta falla de autenticación reportada por un investigador según el boletín NewsChu, sin confirmación en prensa u organismo oficial. (5) BioBioChile (15-12) informó tres intrusiones en empresas chilenas por la falla NemesIIS, sin nombrarlas. (6) Líder BCI: nota de LUN del 2-12 sobre estafas; no se pudo leer el cuerpo y no hay indicio de brecha propia. (7) T13 menciona un ataque a los SLEP en septiembre de 2026, que tampoco está en el registro y no se investigó. Las búsquedas en Reddit no devolvieron ningún hilo. Anglo American: no se encontraron novedades respecto de lo ya registrado."
+  },
+  {
+    "slug": "afp-cuprum-2026-12-11",
+    "organizacion": "AFP Cuprum",
+    "sector": "Previsión",
+    "fecha": "2026-12-11",
+    "fecha_incidente": null,
+    "tipo": "proveedor",
+    "estado": "por_confirmar",
+    "titulo": "AFP Cuprum: caída de canales digitales coincide con incidente de seguridad de su matriz",
+    "resumen": "El sitio web y el centro telefónico de AFP Cuprum estuvieron varios días sin servicio mientras su matriz estadounidense, Principal, enfrentaba un incidente de seguridad. La prensa plantea un posible vínculo, que no está confirmado oficialmente.",
+    "detalle": "BioBioChile informó el 11 de diciembre de 2026 que el sitio web y el centro de asesoría telefónica de AFP Cuprum estaban caídos. Según reclamos de usuarios citados por el medio, los problemas venían al menos desde el 7 de diciembre. Un aviso en el sitio decía que ambos canales no estaban disponibles temporalmente, sin explicar la causa.\n\nLa interrupción coincidió con un incidente en Principal Financial Group, matriz de la AFP. En un documento presentado ante la SEC, la compañía informó que el 2 de diciembre identificó actividad sospechosa en su entorno tecnológico y que desconectó algunos sistemas para proteger la información de sus clientes. También señaló que cree haber contenido esa actividad y que sigue investigando su alcance. El documento no menciona a Cuprum ni a Chile.\n\nBioBioChile planteó que la caída podría estar vinculada al incidente de la matriz. En las fuentes revisadas no hay una confirmación de Cuprum sobre ese vínculo.\n\nLa Superintendencia de Pensiones tomó conocimiento del caso el 9 de diciembre y ofició a la AFP para que entregara antecedentes, según BioBioChile y El Reporte Diario.\n\nRankia informó el 15 de diciembre que la portada del sitio y el acceso a la cuenta ya cargaban, y que no había confirmación de que las cuentas, los datos o los ahorros de los afiliados hubieran sido afectados.",
+    "datos_expuestos": "No hay confirmación de que se hayan expuesto datos de afiliados de Cuprum. Principal dice que aún investiga el alcance del incidente en sus sistemas.",
+    "afectados": null,
+    "respuesta": "Cuprum publicó un aviso de indisponibilidad temporal y, según Rankia, derivó los trámites a su aplicación, su WhatsApp oficial y sus sucursales. Principal informó el incidente a la SEC y, según la prensa, aseguró que los ahorros de pensiones están seguros.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Form 8-K, Item 8.01 Other Events",
+        "medio": "Principal Financial Group (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001126328/000110465926136587/tm2631756d2_8k.htm",
+        "fecha": "2026-12-11"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "AFP Cuprum sufre caída de sitio web en medio de incidente de seguridad mundial de Principal, su matriz",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/11/por-que-se-cayo-el-sitio-de-afp-cuprum-interrupcion-podria-estar-ligada-a-incidente-en-eeuu.shtml",
+        "fecha": "2026-12-11"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sitio web de AFP Cuprum lleva varios días caído: Se produce en medio de incidente de seguridad de su matriz estadounidense",
+        "medio": "Meganoticias",
+        "url": "https://www.meganoticias.cl/nacional/538484-sitio-web-afp-cuprum-caido-casi-una-semana-incidente-mundial-seguridad-matriz-estadounidense-principal-11-12-2026.html",
+        "fecha": "2026-12-11"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sitio web de AFP Cuprum cumple casi una semana caído por incidente global",
+        "medio": "El Reporte Diario",
+        "url": "https://reportediario.cl/2026/12/12/sitio-web-de-afp-cuprum-cumple-casi-una-semana-caido-por-incidente-global-ch-c2ce992ca3165188",
+        "fecha": "2026-12-12"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "¿Tu AFP fue hackeada? Lo que se sabe del caso Cuprum y cómo revisar tus fondos",
+        "medio": "Rankia",
+        "url": "https://www.rankia.cl/noticias/afp/7590089-afp-fue-hackeada-que-sabe-caso-cuprum-como-revisar-tus-fondos",
+        "fecha": "2026-12-15"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Principal Financial Group",
+        "rol": "Matriz de la AFP; informó un incidente de seguridad en sus propios sistemas",
+        "confirmado": true
+      },
+      {
+        "nombre": "Superintendencia de Pensiones",
+        "rol": "Tomó conocimiento el 9 de diciembre y ofició a Cuprum para pedir antecedentes, según confirmó a El Reporte Diario",
+        "confirmado": true
+      },
+      {
+        "nombre": "SEC (Estados Unidos)",
+        "rol": "Recibió el formulario 8-K en que Principal informó el incidente",
+        "confirmado": true
+      }
+    ],
+    "datos": [],
+    "notas": "DECISIÓN EDITORIAL: el incidente de Principal está confirmado, pero que haya causado la caída de Cuprum es una inferencia de la prensa. BioBioChile dice que «podría» estar ligado; El Reporte Diario lo afirma con más fuerza, sin fuente oficial. Por eso queda «por_confirmar». Si el registro exige un ataque confirmado a la organización chilena, conviene esperar antes de publicarlo. FECHAS: el 2-12 es el día en que Principal detectó la actividad sospechosa, no una fecha confirmada para Cuprum, por eso `fecha_incidente` es null. El inicio de la caída el 7-12 proviene de reclamos de usuarios en redes citados por la prensa. SUPERINTENDENCIA: el oficio consta por la prensa; no se encontró un comunicado en spensiones.cl. AHORROS: la afirmación de que están seguros la atribuye la prensa a Principal y no aparece en el 8-K. ESTADO: al 22-12 la portada de cuprum.cl cargaba sin avisos del incidente; no se revisó el acceso a la cuenta ni se encontró un comunicado de restablecimiento. No se encontró pronunciamiento de la ANCI. El hackeo a Cuprum de marzo de 2019 es un caso distinto."
+  }
+]

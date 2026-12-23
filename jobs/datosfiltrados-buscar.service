@@ -1,0 +1,10 @@
+# Copia este archivo a ~/.config/systemd/user/ y ajusta WorkingDirectory a la ruta de tu copia del repositorio.
+[Unit]
+Description=datosfiltrados.cl: buscar casos del mes en curso (quedan pendientes de revisión)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/datosfiltrados
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin
+ExecStart=/usr/bin/python3 -I scripts/buscar_mes.py
+TimeoutStartSec=2h

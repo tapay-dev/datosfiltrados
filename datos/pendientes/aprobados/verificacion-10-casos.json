@@ -1,0 +1,819 @@
+[
+  {
+    "slug": "anglo-american-los-bronces-2026-12-22",
+    "organizacion": "Anglo American Chile (División Los Bronces)",
+    "sector": "Minería",
+    "fecha": "2026-12-22",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "por_confirmar",
+    "titulo": "Anglo American investiga «evento de ciberseguridad» tras alerta por supuesta filtración en Los Bronces",
+    "resumen": "Una plataforma de inteligencia de amenazas alertó de una posible filtración de documentos internos de la división Los Bronces, atribuida a un actor llamado «Korruptex». Anglo American confirmó que la ANCI le avisó de un evento de ciberseguridad y que hay una investigación en curso, pero no ha confirmado ninguna filtración.",
+    "detalle": "Según 24horas, la plataforma de inteligencia de amenazas Vecert Analyzer publicó entre el 21 y el 22 de diciembre de 2026 una alerta preventiva. En ella atribuía a un actor llamado «Korruptex» la supuesta difusión de documentos internos de la división Los Bronces de Anglo American Chile.\n\nSegún esa alerta, citada por 24horas y La Razón, el material incluiría documentos de seguridad y de contratos, listados de contratistas y capturas parciales de un sistema local de la operación minera. También podría contener datos personales como RUT, teléfonos, correos y firmas manuscritas. Los mismos medios dicen que Vecert no pudo verificar por su cuenta una intrusión en la red corporativa ni una extracción completa de datos, y que no se sabe cómo se obtuvieron los documentos.\n\nConsultada por 24horas, Anglo American dijo que la Agencia Nacional de Ciberseguridad (ANCI) le había alertado de un evento de ciberseguridad y que hay una investigación en curso. Ambos medios advierten que esto no equivale a confirmar una filtración ni una vulneración de sus sistemas.\n\nEl caso surge en medio de la emergencia ambiental por descargas de Los Bronces al estero San Francisco y al río Mapocho, que motivó denuncias de la SMA ante la Fiscalía. Ese tema es aparte del incidente informático.",
+    "datos_expuestos": "Según Vecert (no verificado): documentos de seguridad y contratos, listados de contratistas, capturas parciales de un sistema operativo de la mina y posibles datos personales (RUT, teléfonos, correos, firmas manuscritas).",
+    "afectados": null,
+    "respuesta": "La empresa dijo que la ANCI le alertó de un evento de ciberseguridad y que hay una investigación en curso. No ha confirmado ni descartado una filtración.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Posible filtración de datos: investigan \"evento de ciberseguridad\" en Anglo American",
+        "medio": "24horas",
+        "url": "https://www.24horas.cl/actualidad/nacional/posible-filtracion-datos-anglo-american",
+        "fecha": "2026-12-22"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Anglo American ahora pasa a ser víctima: Investigan «evento de ciberseguridad»",
+        "medio": "La Razón",
+        "url": "https://www.larazon.cl/2026/12/22/anglo-american-ahora-pasa-a-ser-victima-investigan-evento-de-ciberseguridad/",
+        "fecha": "2026-12-22"
+      }
+    ],
+    "verificado": true,
+    "notas": "Solo 24horas y La Razón (que cita a 24horas) cubren el caso. No encontré un comunicado propio de Anglo American ni de la ANCI, ni cobertura en BioBío, Emol, DF o La Tercera. No sé cuántas personas estarían afectadas ni si los documentos son auténticos. La alerta de Vecert es una afirmación de un tercero.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Alertó a la empresa de un evento de ciberseguridad",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Documentos de seguridad y contratos",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert Analyzer"
+      },
+      {
+        "dato": "Listados de contratistas",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert Analyzer"
+      },
+      {
+        "dato": "Capturas de un sistema de la operación",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert Analyzer"
+      },
+      {
+        "dato": "RUT",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert Analyzer"
+      },
+      {
+        "dato": "Teléfonos",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert Analyzer"
+      },
+      {
+        "dato": "Correos electrónicos",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert Analyzer"
+      },
+      {
+        "dato": "Firmas manuscritas",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert Analyzer"
+      }
+    ]
+  },
+  {
+    "slug": "cancilleria-2026-11-10",
+    "organizacion": "Ministerio de Relaciones Exteriores",
+    "sector": "Sector público",
+    "fecha": "2026-11-11",
+    "fecha_incidente": null,
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Ciberataque afecta al Sistema de Atención Consular de Cancillería, en especial al registro de visas",
+    "resumen": "El Mostrador reveló el 11 de noviembre de 2026 un ciberataque contra el Sistema de Atención Consular, sobre todo el registro de visas, iniciado unas dos semanas antes. El 25 de noviembre Cancillería reconoció un episodio ocurrido semanas atrás y dijo que fue detectado y neutralizado.",
+    "detalle": "Según El Mostrador (11-nov-2026), un ataque contra el Sistema de Atención Consular (SAC), la plataforma de trámites consulares, llevaba unas dos semanas afectándolo, sobre todo al registro de visas. Según fuentes del medio, el ataque habría empezado con un correo de phishing abierto por un integrante del cuerpo diplomático. Ese correo traía código malicioso que se replicaría cada unos 10 minutos. Las mismas fuentes dicen que se descartó apagar el sistema porque más de un millón de chilenos en el exterior perderían acceso a sus trámites. El origen no está determinado. El medio menciona sospechas sobre un grupo criminal oriental o un actor estatal.\n\nEn esa nota, la Cancillería dijo que estaba haciendo análisis forenses para evaluar los incidentes y que todo episodio se informa por los canales gubernamentales que corresponden. La ANCI confirmó al medio que investigaba la vulneración. Sin embargo, dijo sospechar de un ataque de denegación de servicio (DDoS) y que no le habían informado del mecanismo de malware descrito por las fuentes.\n\nEl 22 de noviembre, El Mostrador informó que según sus fuentes el ataque seguía sin contenerse tras más de tres semanas. También dijo que la Dirección de Inteligencia de la Armada visitó la Cancillería el 12 de noviembre para ofrecer apoyo. Según el medio, el ministerio no respondió sobre ese rol ni sobre ofertas de ayuda internacional.\n\nSegún Emol (25-nov-2026), el ministerio, encabezado por Francisco Pérez Mackenna, reconoció que hubo un episodio semanas atrás que fue detectado y neutralizado, y dijo que los sistemas institucionales funcionan con normalidad. No se refirió a qué datos podrían haberse visto comprometidos.",
+    "datos_expuestos": "No determinado públicamente. Según la prensa, el blanco principal sería el registro de visas del SAC. Ninguna autoridad ha confirmado qué datos personales se habrían expuesto.",
+    "afectados": null,
+    "respuesta": "Primero dijo que hacía análisis forenses y que los incidentes se informan por canales gubernamentales. El 25-nov afirmó que el episodio fue detectado y neutralizado y que los sistemas operan con normalidad. No respondió sobre el rol de la Armada.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Cancillería revela ciberataque a sus sistemas institucionales y afirma que fue \"detectado y neutralizado\"",
+        "medio": "Emol",
+        "url": "https://emol.com/noticias/Nacional/2026/11/25/1218206/cancilleria-ciberataque-sistemas-detectado-neutralizado.html",
+        "fecha": "2026-11-25"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque al sistema de visas de Cancillería abre ventana a crimen organizado transnacional",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/unidad-de-investigacion/2026/11/11/ciberataque-al-sistema-de-visas-de-cancilleria-abre-ventana-a-crimen-organizado-transnacional/",
+        "fecha": "2026-11-11"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo a la Cancillería: Inteligencia Naval comienza a indagar",
+        "medio": "El Mostrador",
+        "url": "https://elmostrador.cl/unidad-de-investigacion/2026/11/22/hackeo-a-la-cancilleria-inteligencia-naval-comienza-a-indagar/",
+        "fecha": "2026-11-22"
+      }
+    ],
+    "verificado": true,
+    "notas": "La nota de El Mostrador que reveló el caso es del 11-nov, no del 10-nov. El Mostrador dice que el ataque seguía activo el 22-nov, mientras Cancillería dijo el 25-nov que fue neutralizado. La ANCI habló de un posible DDoS, no de phishing con malware. El buscador muestra oficios de la Cámara (IDs 344790, 344791, 345695) que piden detalles sobre la contención, los datos comprometidos y la fecha de aviso a la ANCI, pero camara.cl bloqueó el acceso (403) y no pude leerlos. No encontré la respuesta del ministerio a esos oficios ni novedades en diciembre. No hay fecha exacta de inicio del ataque.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Investiga la vulneración",
+        "confirmado": true
+      },
+      {
+        "nombre": "Dirección de Inteligencia de la Armada",
+        "rol": "Habría visitado la Cancillería para ofrecer apoyo",
+        "confirmado": false
+      },
+      {
+        "nombre": "Cámara de Diputados",
+        "rol": "Oficios de fiscalización sobre la contención y los datos comprometidos",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos del registro de visas del Sistema de Atención Consular",
+        "confirmado": false,
+        "nota": "Según la prensa; ninguna autoridad lo ha confirmado"
+      }
+    ]
+  },
+  {
+    "slug": "hospital-clinico-uchile-2026-11-14",
+    "organizacion": "Hospital Clínico Universidad de Chile",
+    "sector": "Salud",
+    "fecha": "2026-11-16",
+    "fecha_incidente": "2026-11-14",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "Ciberataque deja sin agendamiento web ni telefónico al Hospital Clínico U. de Chile",
+    "resumen": "El Hospital Clínico de la U. de Chile informó un incidente de ciberseguridad detectado el sábado 14 de noviembre de 2026. Afectó parte de sus sistemas y dejó fuera de servicio el agendamiento por la web y por el Centro de Contactos, aunque la atención clínica siguió funcionando.",
+    "detalle": "Según el comunicado del hospital que recogen T13, El Dínamo y NIVEL4 (16-nov-2026), sus equipos de TI detectaron un incidente de ciberseguridad la mañana del sábado 14 de noviembre. El incidente afectó la disponibilidad de parte de los sistemas institucionales. El hospital dijo que activó protocolos de seguridad, respuesta y contención, sobre todo para evitar daños a los datos de los pacientes.\n\nEl hospital indicó que la atención clínica seguía operativa, aunque con dificultades en algunos procesos de atención y servicios de apoyo. El agendamiento de consultas por la página web y por el Centro de Contactos quedó temporalmente fuera de servicio. Sus equipos trabajan con la ANCI y con la Vicerrectoría de Tecnologías de la Información de la Universidad de Chile para evaluar el alcance y recuperar los sistemas de forma gradual, en el marco de la Ley 21.663.\n\nSegún BioBioChile (17-nov) y Emol (18-nov), la diputada Lilian Betancurt (PDG, Comisión de Salud) envió cinco oficios a la ANCI, la Superintendencia de Salud, la Rectoría de la U. de Chile, la Subsecretaría de Redes Asistenciales y un Servicio de Salud. Pide saber si se comprometieron fichas clínicas. El diputado Roberto Arroyo pidió que la ciberseguridad sea prioridad en los servicios esenciales.\n\nNingún medio informa que se hayan confirmado robo o exposición de datos, ni que algún grupo haya reivindicado el ataque. Tampoco se ha publicado el tipo de ataque ni la fecha de restablecimiento total.",
+    "datos_expuestos": "No hay confirmación de exposición de datos. El hospital dijo que sus medidas buscaban impedir daños a los datos de los pacientes, y los diputados preguntan si se comprometieron fichas clínicas.",
+    "afectados": null,
+    "respuesta": "Activó protocolos de seguridad, respuesta y contención, coordinó con la ANCI y la Vicerrectoría de TI de la U. de Chile y mantuvo la atención clínica. Pidió disculpas por las molestias y dijo que restablecería los servicios de forma segura.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hospital Clínico de la Universidad de Chile confirma ciberataque: presenta \"dificultades en procesos de atención y servicios\"",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/hospital-clinico-universidad-chile-denuncia-ciberataque-presenta-dificultades-p-16-11-2026",
+        "fecha": "2026-11-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque golpea sistemas del Hospital Clínico de la U. de Chile: qué pasa con la atención de pacientes",
+        "medio": "El Dínamo",
+        "url": "https://www.eldinamo.cl/pais/2026/11/16/ciberataque-golpea-sistemas-del-hospital-clinico-de-la-u-de-chile-que-pasa-con-la-atencion-de-pacientes/",
+        "fecha": "2026-11-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque a Hospital Clínico de la U. de Chile activa a parlamentarios por efectos del hackeo",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/17/ciberataque-a-hospital-clinico-de-la-u-de-chile-activa-a-parlamentarios-por-efectos-del-hackeo.shtml",
+        "fecha": "2026-11-17"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque al Hospital Clínico de la U. de Chile: Diputados piden esclarecer si se comprometieron fichas de pacientes",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/11/18/1217412/ciberataque-hospital-clinico-universidad-chile.html",
+        "fecha": "2026-11-18"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ataques informáticos encienden las alertas en Chile: Agencia de Ciberseguridad asegura estar \"atenta\" a amenazas",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/11/18/1217463/ciberataque-chile-vulnerabilidad-hospitales-infraestructuras.html",
+        "fecha": "2026-11-18"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Ciberataque afecta sistemas del Hospital Clínico de la Universidad de Chile",
+        "medio": "NIVEL4 Labs",
+        "url": "https://blog.nivel4.com/ciberataque/ciberataque-hospital-clinico-universidad-chile",
+        "fecha": "2026-11-16"
+      }
+    ],
+    "verificado": true,
+    "notas": "El 14-nov es la fecha del incidente. El hospital lo comunicó el 16-nov, que es la primera cobertura que encontré. No solo cayó la agenda web: también el Centro de Contactos y otros procesos de apoyo. Hay diferencias entre medios: BioBío dice que Arroyo es del PSC y Emol que es independiente de la bancada PDG. Emol dice que uno de los oficios fue al «Servicio de Salud Biobío», mientras BioBío habla del «Servicio de Salud respectivo». No encontré fecha de normalización, reivindicación ni confirmación de exfiltración. NIVEL4 afirma que la querella de septiembre mencionaba 53 registros, dato que no aparece en T13.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Trabaja con el hospital en la evaluación y la recuperación",
+        "confirmado": true
+      },
+      {
+        "nombre": "Vicerrectoría de Tecnologías de la Información, U. de Chile",
+        "rol": "Trabaja con el hospital en la evaluación y la recuperación",
+        "confirmado": true
+      },
+      {
+        "nombre": "Cámara de Diputados",
+        "rol": "Oficios a la ANCI, la Superintendencia de Salud, la Rectoría de la U. de Chile y la Subsecretaría de Redes Asistenciales",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Fichas clínicas",
+        "confirmado": false,
+        "nota": "Los diputados preguntan si se comprometieron; no hay confirmación"
+      }
+    ]
+  },
+  {
+    "slug": "hospital-clinico-uchile-2026-09-30",
+    "organizacion": "Hospital Clínico Universidad de Chile",
+    "sector": "Salud",
+    "fecha": "2026-09-30",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Hospital Clínico U. de Chile se querella por filtración de datos de exámenes de imagenología",
+    "resumen": "El Hospital Clínico de la U. de Chile presentó una querella por acceso ilícito y receptación de datos informáticos. Terceros accedieron a su plataforma RIS PACS de Imagenología y los datos de exámenes de pacientes se publicaron en un foro. La ANCI avisó a la universidad el 20 de septiembre de 2026.",
+    "detalle": "Según T13 (30-sep-2026), el hospital se querelló tras confirmar un ciberataque y la filtración de información médica confidencial de pacientes. El sistema afectado fue RIS PACS, la plataforma del Servicio de Imagenología que gestiona y muestra radiografías, escáneres y otros exámenes. El hospital no detectó la intrusión por sí mismo: la ANCI avisó a la Universidad de Chile el domingo 20 de septiembre de 2026 de una publicación en un foro de internet titulada «Red Clinica Chile 120 GB».\n\nLa querella fue presentada por el director general, Eduardo Tobar Almonacid, ante el 3° Juzgado de Garantía de Santiago, por acceso ilícito y receptación de datos informáticos, sin imputados identificados. Pide que intervenga la Brigada del Cibercrimen de la PDI y que se intercepten las comunicaciones de los administradores del foro. La causa la lleva el Ministerio Público. Según la propia querella, citada por T13, todavía no se conoce la magnitud total de la información sustraída.\n\nSegún T13, el hospital contactó a AGFA, proveedor de la plataforma, para contener el incidente. También inhabilitó la cuenta comprometida, suspendió de forma preventiva la plataforma externa de consulta y abrió procesos administrativos para saber si participó personal interno.\n\nAntes de eso, la firma CronUp registró que el grupo Direwolf publicó al Hospital Clínico como víctima el 30 de agosto de 2026, con 240 GB supuestamente exfiltrados. NIVEL4 recoge el mismo reclamo, difundido por el investigador Chum1ng0. Ni el hospital ni la ANCI han vinculado públicamente ese reclamo con la filtración del foro.",
+    "datos_expuestos": "Según la querella, citada por T13: RUT, nombre completo, sexo, edad, fecha de nacimiento, fecha y hora de exámenes, nombre y modalidad del examen (imagenología y medicina nuclear), médico solicitante y resultados.",
+    "afectados": null,
+    "respuesta": "Presentó una querella criminal, contactó a AGFA para contener el incidente, inhabilitó la cuenta comprometida, suspendió la plataforma externa de consulta y abrió sumarios internos.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hospital Clínico de la U. de Chile se querella tras sufrir ciberataque y filtración de información médica confidencial",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/hospital-clinico-chile-querella-tras-ciberataque-filtracion-informacion-confidencial-30-9-2026",
+        "fecha": "2026-09-30"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Hospital Clínico de la U. de Chile se querella tras ciberataque",
+        "medio": "NIVEL4 Labs",
+        "url": "https://blog.nivel4.com/brecha-de-datos/hospital-clinico-filtracion-examenes-pacientes",
+        "fecha": "2026-09-30"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Oldelval y el Hospital Clínico, bajo ransomware",
+        "medio": "CiberLATAM",
+        "url": "https://ciberlatam.com/investigaciones/oldelval-hospital-clinico-ransomware",
+        "fecha": "2026-10-26"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Chile bajo ataque: Agosto 2026 rompe todos los récords de ransomware en la historia del país",
+        "medio": "CronUp Ciberseguridad",
+        "url": "https://www.cronup.com/chile-bajo-ataque-agosto-2026-rompe-todos-los-records-de-ransomware-en-la-historia-del-pais/",
+        "fecha": "2026-09-02"
+      }
+    ],
+    "verificado": true,
+    "notas": "T13 no habla de ransomware: el hecho confirmado es un acceso no autorizado y una filtración, con una cuenta comprometida en una plataforma del proveedor AGFA. El vínculo con ransomware viene solo de CronUp y NIVEL4 por el reclamo de Direwolf (30-ago, 240 GB), que no está confirmado como el mismo hecho. El foro habla de 120 GB. «Red Clinica» coincide con el dominio institucional redclinica.cl. La página de CronUp solo indica «Última actualización: 02 Sep 2026». No hay fecha exacta del acceso ni cifra de pacientes afectados. NIVEL4 menciona 53 registros en otra nota, sin respaldo en T13. No consulté el foro, por las reglas de la tarea.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Avisó a la universidad de la publicación de los datos",
+        "confirmado": true
+      },
+      {
+        "nombre": "3er Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella del hospital",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Lleva la investigación",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI, Brigada del Cibercrimen",
+        "rol": "El hospital pidió su intervención",
+        "confirmado": true
+      },
+      {
+        "nombre": "AGFA (proveedor de la plataforma)",
+        "rol": "Contactado para contener el incidente",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "RUT",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      },
+      {
+        "dato": "Nombre completo",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      },
+      {
+        "dato": "Sexo y edad",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      },
+      {
+        "dato": "Fecha de nacimiento",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      },
+      {
+        "dato": "Fecha y hora de los exámenes",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      },
+      {
+        "dato": "Tipo de examen (incluida medicina nuclear)",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      },
+      {
+        "dato": "Médico solicitante",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      },
+      {
+        "dato": "Resultados de exámenes",
+        "confirmado": true,
+        "nota": "Según la querella del hospital"
+      }
+    ]
+  },
+  {
+    "slug": "forus-2026-09-17",
+    "organizacion": "Forus S.A.",
+    "sector": "Retail",
+    "fecha": "2026-09-16",
+    "fecha_incidente": "2026-09-15",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Forus informa a la CMF incidente de ciberseguridad causado por un agente externo",
+    "resumen": "Forus S.A. informó a la CMF mediante hecho esencial del 16 de septiembre de 2026 que el día anterior supo que algunos de sus sistemas fueron afectados por un agente externo. Dijo que el incidente estaba contenido y que no afectó datos personales, aunque luego LockBit se atribuyó el ataque y, según un medio especializado, publicó datos de ex trabajadores.",
+    "detalle": "En su hecho esencial del 16 de septiembre de 2026 a la CMF, firmado por el subgerente general Manuel Somarriva, Forus informó que el día anterior supo que algunos de sus sistemas fueron afectados por un incidente de ciberseguridad causado por un agente externo. La empresa activó sus planes de prevención, detección y respuesta con apoyo de expertos externos y análisis forense digital. Dijo que el incidente estaba contenido, que las tiendas operaban con normalidad y que los demás canales de venta tenían intermitencias en recuperación. Agregó que no se habían afectado datos personales de clientes, colaboradores ni otras personas, y que aún no podía proyectar efectos financieros. Diario Estrategia (17-sep) y DF (21-sep) recogieron el mismo contenido.\n\nSegún el sitio especializado Security-Chu (4-oct-2026), el grupo de ransomware LockBit incluyó a Forus S.A. en su sitio de filtraciones el 18 de septiembre. Días después publicó un archivo de unos 98 GiB. El mismo medio dice que ahí aparece un archivo de finiquitos de 2022 con 2.737 registros de ex trabajadores (nombre, RUT, fecha de nacimiento, dirección, teléfono, correo, cargo, entre otros) y otro de contactos de distribuidores. Security-Chu señala que esto contradice lo informado a la CMF y que, a la fecha de su nota, Forus no había respondido a su consulta.\n\nEn la ficha de Forus en la CMF, entre el 16 de septiembre y el 22 de diciembre de 2026 solo figuran hechos esenciales sobre reparto de dividendos. No hay actualizaciones sobre el incidente ni sobre su impacto financiero.",
+    "datos_expuestos": "Según Forus, ningún dato personal. Según Security-Chu (no verificado por Forus), LockBit publicó datos de unos 2.737 registros de ex trabajadores finiquitados en 2022 y contactos de distribuidores.",
+    "afectados": null,
+    "respuesta": "Hecho esencial a la CMF: activó protocolos con expertos y análisis forense, dio el incidente por contenido, afirmó que no hubo afectación de datos personales y se comprometió a informar efectos financieros si los hubiera. No hay comunicación posterior registrada.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Hecho Esencial Forus S.A. – Ref.: Informa incidente de ciberseguridad (doc. 2026090604367)",
+        "medio": "Forus S.A. vía CMF",
+        "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=dcee485d4282c7b52d46bdab536ca226VFdwQmVVNXFRVFZOUkZsM1RrUk5NazUzUFQwPQ==&secuencia=-1&t=1797989896",
+        "fecha": "2026-09-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Forus fue afectado por incidente de ciberseguridad",
+        "medio": "Diario Estrategia",
+        "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6018570/forus-afectado-incidente-ciberseguridad",
+        "fecha": "2026-09-17"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Incidente de ciberseguridad afecta sistemas de Forus",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/empresas/industria/incidente-de-ciberseguridad-afecta-sistemas-de-forus",
+        "fecha": "2026-09-21"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "LockBit publica datos de ex trabajadores de Forus tras el incidente informado a la CMF",
+        "medio": "Security-Chu",
+        "url": "https://www.security-chu.com/2026/10/lockbit-publica-datos-incidente-de-ciberseguridad-Forus.html",
+        "fecha": "2026-10-04"
+      }
+    ],
+    "verificado": true,
+    "notas": "Encontré y leí el hecho esencial en la CMF (PDF escaneado, 16-sep-2026, 11:48). El 17-sep es la fecha de la nota de Estrategia, no la del hecho esencial. Forus nunca usó la palabra «ransomware»: la atribución a LockBit y los datos de ex trabajadores vienen solo de terceros, y no visité el sitio de filtraciones. La cifra de 2.737 es de registros, no de personas confirmadas. No encontré pronunciamiento de SERNAC ni de la ANCI. Queda pendiente si Forus corrigió su afirmación sobre datos personales.",
+    "organismos": [
+      {
+        "nombre": "Comisión para el Mercado Financiero (CMF)",
+        "rol": "Recibió el hecho esencial de la empresa",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombre y RUT de ex trabajadores",
+        "confirmado": false,
+        "nota": "Según Security-Chu, que atribuye la publicación a LockBit; Forus afirma que no hubo datos personales afectados"
+      },
+      {
+        "dato": "Fecha de nacimiento de ex trabajadores",
+        "confirmado": false,
+        "nota": "Según Security-Chu, que atribuye la publicación a LockBit; Forus afirma que no hubo datos personales afectados"
+      },
+      {
+        "dato": "Dirección, teléfono y correo de ex trabajadores",
+        "confirmado": false,
+        "nota": "Según Security-Chu, que atribuye la publicación a LockBit; Forus afirma que no hubo datos personales afectados"
+      },
+      {
+        "dato": "Cargo de ex trabajadores",
+        "confirmado": false,
+        "nota": "Según Security-Chu, que atribuye la publicación a LockBit; Forus afirma que no hubo datos personales afectados"
+      },
+      {
+        "dato": "Contactos de distribuidores",
+        "confirmado": false,
+        "nota": "Según Security-Chu, que atribuye la publicación a LockBit; Forus afirma que no hubo datos personales afectados"
+      }
+    ]
+  },
+  {
+    "slug": "operacion-rutify-2026-09-02",
+    "organizacion": "Varios organismos públicos (Operación Rutify)",
+    "sector": "Sector público",
+    "fecha": "2026-09-02",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "«Operación Rutify»: PDI detiene a joven de 18 años acusado de robar y vender datos de organismos públicos",
+    "resumen": "La PDI y la Fiscalía Supraterritorial detuvieron en la Región de Coquimbo a un joven de 18 años, señalado como administrador de la plataforma «Rutify». Lo acusan de obtener credenciales con malware y extraer y vender en masa datos de organismos como Sernac, Fonasa, TGR, IPS y Servel.",
+    "detalle": "Según BioBioChile, Emol, Meganoticias y 24horas (2 y 3-sep-2026), la Brigada del Cibercrimen de la PDI y la Fiscalía Supraterritorial, a cargo del fiscal Miguel Ángel Orellana y con apoyo técnico de la ANCI, cerraron una investigación de unos cuatro meses. Meganoticias dice que empezó en mayo. Se hicieron dos allanamientos y se incautaron dispositivos para peritaje.\n\nSegún la Fiscalía, citada por Emol y BioBío, el detenido era el administrador de «Rutify», una plataforma desde Coquimbo donde se reunían, ordenaban y ofrecían a terceros datos personales extraídos de sistemas públicos y privados, en Chile y en el extranjero. Según el subprefecto Marcelo Wong, jefe nacional de Cibercrimen, el grupo usaba programas maliciosos para obtener credenciales, tomar control de cuentas y extraer información en masa, además de claves de acceso.\n\nLos medios nombran como afectados a Sernac, Fonasa, la Tesorería General de la República, el IPS, la Municipalidad de Las Condes, la Secretaría de Gobierno Digital y empresas privadas. Emol y Meganoticias suman al Servel, y Meganoticias dice que se instaló una herramienta de acceso remoto en su portal CDOMEX. Meganoticias también menciona al Servicio Nacional de Aduanas.\n\nEl joven fue formalizado por acceso ilícito a sistemas informáticos y receptación de datos. Según 24horas y BioBío, se le aplicó la ley de responsabilidad penal adolescente. Quedó con arraigo nacional y sujeción a la vigilancia de un Centro de Reinserción. No se pidió internación provisoria y la investigación sigue abierta.",
+    "datos_expuestos": "Bases con datos personales y credenciales o claves de acceso extraídas de sistemas públicos y privados. Los detalles por organismo no se han publicado.",
+    "afectados": null,
+    "respuesta": "En este caso responden la Fiscalía y la PDI, no los organismos: formalización, cautelares de menor intensidad e incautación de equipos. No encontré comunicados de los organismos afectados sobre esta operación.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "\"Operación Rutify\": Desarticulan red hacker, liderada por joven de 18 años, por robo masivo de datos",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/09/02/operacion-rutify-desarticulan-red-hacker-liderada-por-joven-de-18-anos-por-robo-masivo-de-datos.shtml",
+        "fecha": "2026-09-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "\"Operación Rutify\": Detienen a joven acusado de robar y vender datos personales de Sernac, Fonasa y Tesorería General",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/09/02/1210333/adolescente-detenido-ataque-cibernetico-instituciones.html",
+        "fecha": "2026-09-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Operación \"Rutify\": PDI detiene a implicado en red que habría vulnerado sistemas de Fonasa, Servel, Tesorería y Sernac",
+        "medio": "Meganoticias",
+        "url": "https://www.meganoticias.cl/nacional/530780-operacion-rutif-pdi-red-vulnerar-sistemas-organismos-estado-datos-02-09-2026.html",
+        "fecha": "2026-09-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Operación Rutify: PDI detiene a joven de 18 años acusado de liderar banda que robaba y vendía datos personales",
+        "medio": "24horas",
+        "url": "https://www.24horas.cl/actualidad/nacional/operacion-rutify-detienen-joven-de-18-anos-acusado-robo-venta-datos-personales",
+        "fecha": "2026-09-03"
+      }
+    ],
+    "verificado": true,
+    "notas": "Hay un solo formalizado, aunque se habla de una «estructura» o «banda». Los medios lo llaman «joven de 18 años» y «adolescente» a la vez; que se le aplique la ley penal adolescente sugiere que parte de los hechos ocurrió cuando era menor de edad, pero ninguna fuente lo dice. Meganoticias cita además intercepción ilícita y fraude informático (Ley 21.459), cargos que otros medios no mencionan. BioBío y Chócale hablan de extorsión, pero no figura entre los delitos formalizados. No hay cifra de registros ni de personas, ni novedades judiciales posteriores. No encontré comunicado oficial de Fiscalía o PDI en sus sitios.",
+    "organismos": [
+      {
+        "nombre": "PDI, Brigada del Cibercrimen",
+        "rol": "Investigó y detuvo al acusado",
+        "confirmado": true
+      },
+      {
+        "nombre": "Fiscalía Supraterritorial",
+        "rol": "Formalizó al acusado",
+        "confirmado": true
+      },
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Dio apoyo técnico a la investigación",
+        "confirmado": true
+      },
+      {
+        "nombre": "Sernac",
+        "rol": "Afectado según la prensa",
+        "confirmado": false
+      },
+      {
+        "nombre": "Fonasa",
+        "rol": "Afectado según la prensa",
+        "confirmado": false
+      },
+      {
+        "nombre": "Tesorería General de la República",
+        "rol": "Afectada según la prensa",
+        "confirmado": false
+      },
+      {
+        "nombre": "Instituto de Previsión Social (IPS)",
+        "rol": "Afectado según la prensa",
+        "confirmado": false
+      },
+      {
+        "nombre": "Servel",
+        "rol": "Afectado según la prensa",
+        "confirmado": false
+      },
+      {
+        "nombre": "Municipalidad de Las Condes",
+        "rol": "Afectada según la prensa",
+        "confirmado": false
+      },
+      {
+        "nombre": "Secretaría de Gobierno Digital",
+        "rol": "Afectada según la prensa",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales y claves de acceso",
+        "confirmado": true,
+        "nota": "Según la PDI"
+      },
+      {
+        "dato": "Datos personales de usuarios de organismos públicos",
+        "confirmado": true,
+        "nota": "Según la Fiscalía; no se detalla qué datos por institución"
+      }
+    ]
+  },
+  {
+    "slug": "huatacondo-2026-10-29",
+    "organizacion": "Planta solar y baterías Huatacondo",
+    "sector": "Energía",
+    "fecha": "2026-10-29",
+    "fecha_incidente": "2026-08-27",
+    "tipo": "otro",
+    "estado": "por_confirmar",
+    "titulo": "Planta solar y baterías de Huatacondo siguen desconectadas tras incidente registrado como ciberataque",
+    "resumen": "El 27 de agosto de 2026, el Coordinador Eléctrico Nacional registró la desconexión forzada del parque solar Huatacondo y de su BESS en Tarapacá, con un ciberataque como causa informada. Casi tres meses después ambas instalaciones seguían fuera de servicio y no se han publicado hallazgos técnicos.",
+    "detalle": "Según pv magazine (29-oct-2026), las bitácoras del Coordinador Eléctrico Nacional (CEN) registran que el 27 de agosto, a las 13:10, el centro de control pidió desconectar del sistema eléctrico el parque Huatacondo (103 MW, Tarapacá) y su sistema de baterías (98 MW / 312 MWh, en comisionamiento), por un ciberataque a las instalaciones. Según el mismo medio, el parque pertenece a un consorcio de Sojitz (60%), Shikoku Electric Power (30%) y Eiffage (10%), y el BESS lo desarrolla AustrianSolar Chile Four SpA. Ni el CEN ni AustrianSolar respondieron a pv magazine. El medio advierte que los reportes del CEN no son peritajes técnicos.\n\nEse mismo día, el CEN registró pedidos de desconexión en el transformador TR1 de la subestación Santa Rita, también por ciberataque, y la pérdida de supervisión y telecontrol en las centrales térmicas Olivos y Espinos (Los Vilos). Según pv magazine (17-nov), T13 informó que estos dos últimos casos fueron descartados como ataques, aunque el medio no pudo confirmarlo con documentos.\n\nSegún pv magazine y ESS News (17-nov), el CEN confirmó que activó sus protocolos para proteger el sistema tras recibir información de la empresa afectada, calificó el caso de excepcional y dijo que la investigación sigue en curso, sin dar detalles por confidencialidad. Al 14 de noviembre, ambas instalaciones tenían 0% de disponibilidad. Según Emol (18-nov), el seremi de Energía de Tarapacá, Juan Ignacio Boudon, dijo que la desconexión se mantiene por razones atribuibles al titular.\n\nEl diputado Cristián Araya envió el 11 de noviembre oficios a los ministerios de Energía y Seguridad Pública. Pregunta si se cumplieron los plazos de notificación de la Ley Marco de Ciberseguridad, qué sistemas se comprometieron y cuándo se reconectará la planta (pv magazine y Redimin). Según El Desconcierto (20-nov), la Comisión de Minería y Energía pidió un informe al presidente del CEN, Humberto Espejo, mediante el oficio N° 117.",
+    "datos_expuestos": "No se informa exposición de datos. El efecto conocido es operativo: la generación y el almacenamiento están fuera de servicio.",
+    "afectados": null,
+    "respuesta": "El titular no ha hecho declaraciones públicas. El CEN activó protocolos de desconexión, dijo que investiga y calificó el caso de excepcional. El seremi atribuye al titular que la planta siga desconectada.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Chilean solar plant offline for two months following cyberattack",
+        "medio": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/10/29/chilean-solar-plant-offline-for-two-months-following-cyberattack/",
+        "fecha": "2026-10-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Una planta solar lleva meses desconectada tras un ciberataque y ahora el Congreso exige explicaciones",
+        "medio": "Redimin",
+        "url": "https://www.redimin.cl/una-planta-solar-lleva-meses-desconectada-tras-un-ciberataque-y-ahora-el-congreso-exige-explicaciones",
+        "fecha": "2026-11-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Chilean PV plant hit by cyberattack remains disconnected",
+        "medio": "pv magazine",
+        "url": "https://www.pv-magazine.com/2026/11/17/chilean-pv-plant-hit-by-cyberattack-remains-disconnected/",
+        "fecha": "2026-11-17"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Chile solar-plus-storage plant remains offline after cyberattack",
+        "medio": "ESS News",
+        "url": "https://www.ess-news.com/2026/11/17/chile-solar-plus-storage-plant-remains-offline-after-cyberattack/",
+        "fecha": "2026-11-17"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ataques informáticos encienden las alertas en Chile: Agencia de Ciberseguridad asegura estar \"atenta\" a amenazas",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/11/18/1217463/ciberataque-chile-vulnerabilidad-hospitales-infraestructuras.html",
+        "fecha": "2026-11-18"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque a parque solar Huatacondo de Tarapacá: Diputados exigen informe al Coordinador Eléctrico",
+        "medio": "El Desconcierto",
+        "url": "https://eldesconcierto.cl/actualidad/ciberataque-parque-solar-huatacondo-tarapaca-diputados-exigen-informe-al-coordinador-electrico-n5464291",
+        "fecha": "2026-11-20"
+      }
+    ],
+    "verificado": true,
+    "notas": "No es una filtración de datos sino un incidente operativo en infraestructura crítica. La causa «ciberataque» es la que informó el operador al CEN y no hay confirmación técnica pública. T13 fecha el ataque el 26-ago y el CEN el 27-ago. El nombre de la sociedad del BESS aparece como «Chile Four» y como «Chile Cuatro». No hallé información posterior a noviembre sobre reconexión ni respuestas a los oficios. El reportaje de T13 no lo leí directamente; lo cito a través de pv magazine.",
+    "organismos": [
+      {
+        "nombre": "Coordinador Eléctrico Nacional",
+        "rol": "Registró la desconexión y activó sus protocolos",
+        "confirmado": true
+      },
+      {
+        "nombre": "Seremi de Energía de Tarapacá",
+        "rol": "Atribuyó al titular que la planta siga desconectada",
+        "confirmado": true
+      },
+      {
+        "nombre": "Cámara de Diputados",
+        "rol": "Oficios a Energía y Seguridad, e informe pedido por la Comisión de Minería y Energía",
+        "confirmado": true
+      }
+    ],
+    "datos": []
+  },
+  {
+    "slug": "sermig-2026-08-18",
+    "organizacion": "Servicio Nacional de Migraciones (Sermig)",
+    "sector": "Sector público",
+    "fecha": "2026-08-18",
+    "fecha_incidente": "2026-08-18",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "Ataque informático deja sitio del Servicio de Migraciones con imagen de Pinochet y envía correos masivos",
+    "resumen": "La madrugada del 18 de agosto de 2026, el sitio web del Sermig mostró una foto de Augusto Pinochet y un extracto de un discurso suyo, y quedó inhabilitado unas cuatro horas. Además se enviaron correos masivos con remitente del servicio, que lo calificó como un ataque informático en investigación.",
+    "detalle": "Según 24horas (18-ago-2026), la portada del sitio del Servicio Nacional de Migraciones mostró una fotografía de Augusto Pinochet y un extracto de su discurso del Día de la Juventud de 1981. Esto impidió hacer trámites de residencia, nacionalidad y permisos entre las 05:00 y las 09:00 aproximadamente. La imagen también llegó a algunos usuarios por correos oficiales del servicio.\n\nSegún El Desconcierto (19-ago), en la madrugada se enviaron dos correos masivos con remitente del Sermig: uno con una caricatura y otro con la foto de Pinochet y un texto dirigido a los «Jóvenes de Chile». El periodista Patricio Sainz opinó en X que alguien habría tenido acceso a la cuenta del proveedor de envíos masivos del servicio, pero es una apreciación suya y no está confirmada.\n\nEn un comunicado que cita 24horas, el Sermig lo calificó como un ataque informático aún en investigación. Dijo que la Dirección de Datos restableció el servicio, lamentó los inconvenientes para los usuarios y afirmó que desde esa mañana todo funcionaba con normalidad. Nadie reivindicó el ataque y no se ha informado de responsables ni de exposición de datos.",
+    "datos_expuestos": "No se informa exposición de datos personales. Se alteró la portada del sitio y se usaron los canales de correo masivo del servicio.",
+    "afectados": null,
+    "respuesta": "Comunicado: calificó el hecho como ataque informático en investigación, la Dirección de Datos restableció el servicio, lamentó las molestias a los usuarios y confirmó la normalidad desde esa mañana.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Foto de Pinochet inhabilita página del Servicio de Migraciones: aseguran ser víctima de hackeo",
+        "medio": "24horas",
+        "url": "https://www.24horas.cl/actualidad/nacional/foto-pinochet-servicio-nacional-migraciones-hackeo",
+        "fecha": "2026-08-18"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Con imagen del dictador Pinochet: Servicio Nacional de Migraciones sufre hackeo y envía correos masivos",
+        "medio": "El Desconcierto",
+        "url": "https://eldesconcierto.cl/actualidad/con-imagen-del-dictador-pinochet-servicio-nacional-migraciones-sufre-hackeo-y-envia-correos-masivos-n5461485",
+        "fecha": "2026-08-19"
+      }
+    ],
+    "verificado": true,
+    "notas": "No encontré el comunicado en serviciomigraciones.cl: la sección de noticias nacionales no tiene entradas de agosto sobre el tema. No hallé querella, investigación de Fiscalía ni pronunciamiento de la ANCI. El buscador atribuye a BioBío el detalle de los dos correos, pero no leí esa nota. Se desconoce el vector de entrada.",
+    "organismos": [],
+    "datos": []
+  },
+  {
+    "slug": "telecomunicaciones-2026-08-08",
+    "organizacion": "Entel, Movistar y Telmex",
+    "sector": "Telecomunicaciones",
+    "fecha": "2026-08-08",
+    "fecha_incidente": null,
+    "tipo": "acceso_no_autorizado",
+    "estado": "por_confirmar",
+    "titulo": "Fiscalía y PDI investigan presunto ciberespionaje de «Lilac Typhoon» contra telecos chilenas",
+    "resumen": "Según El Mercurio, la Fiscalía Centro Norte y la PDI investigan por sabotaje informático una alerta de inteligencia de EE.UU. sobre actividad del grupo «Lilac Typhoon», vinculado a China, con malware en Entel, Movistar y Telmex. Las empresas no se han pronunciado y no se ha determinado si hubo acceso a datos de usuarios.",
+    "detalle": "Según Emol, que cita a El Mercurio, el 8 de agosto de 2026 se supo que la PDI presentó ante la Fiscalía Metropolitana Centro Norte un documento reservado con la información que Estados Unidos entregó al gobierno anterior. La Fiscalía abrió una investigación por presunto sabotaje informático. El 9 de agosto, Emol y 24horas detallaron que el informe atribuye la actividad a «Lilac Typhoon» o «Tifón Lila», que según Microsoft tendría origen en China, y que menciona malware en Entel, Movistar y Telmex. 24horas suma a la constructora Brotec.\n\nSegún 24horas y BioBioChile (10-ago), el informe describe el uso de ShadowPad, un troyano para acceso remoto, captura de pantalla y manipulación de archivos. BioBío dice que en Movistar se detectó actividad desde septiembre de 2024 y que Entel y Telmex aparecen como entidades afectadas o potenciales víctimas. El informe recomienda análisis forense, restringir protocolos en routers y gestionar parches.\n\nEl antecedente se hizo público en febrero. Según Emol (26-feb-2026), el embajador Brandon Judd entregó el informe al ministro de Seguridad Luis Cordero el 12 de febrero. Tras la conferencia de prensa de Judd, el gobierno derivó el caso a la Fiscalía Centro Norte (fiscal Xavier Armendáriz), a la ANCI y al Estado Mayor Conjunto. En esa conferencia, Judd dijo que las intrusiones apuntaron a varias telecos privadas y pusieron en riesgo la privacidad de casi todos los usuarios de celular del país.\n\nSegún Emol (9-ago), los diputados René Manuel García (RN), Fabián Ossandón (PDG) y Leandro Kunstmann (Republicano) pidieron aclarar si se expuso información sensible.",
+    "datos_expuestos": "No determinado. El informe estadounidense habla de capacidad de espionaje y exfiltración. Judd afirmó que estaba en riesgo la información personal de casi todos los usuarios de celular, pero no hay confirmación de datos efectivamente extraídos.",
+    "afectados": null,
+    "respuesta": "En los artículos leídos no hay declaraciones de Entel, Movistar ni Telmex. El Estado respondió con una investigación penal de la Fiscalía Centro Norte y la PDI.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "\"Cable chino\": Indagan a grupo de ciberespionaje asiático y eventuales accesos a empresas chilenas",
+        "medio": "Emol (El Mercurio)",
+        "url": "https://www.emol.com/noticias/Nacional/2026/08/08/1207936/indagan-grupo-ciberespionaje-cable-chino.html",
+        "fecha": "2026-08-08"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "\"Detectar y defenderse\": Las sugerencias norteamericanas a Chile tras \"posibles ataques informáticos\" a firmas locales",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/08/09/1207982/sugerencias-norteamericanas-chile-ataques-informaticos.html",
+        "fecha": "2026-08-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "\"De la más absoluta gravedad\": Diputados piden esclarecer eventual ciberespionaje a empresas de telecomunicaciones",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/08/09/1208011/diputados-espionaje-telecomunicaciones-chile.html",
+        "fecha": "2026-08-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "PDI investiga posible espionaje a Entel, Movistar y Telmex tras advertencia de Estados Unidos",
+        "medio": "24horas",
+        "url": "https://24horas.cl/actualidad/nacional/pdi-investiga-posible-espionaje-a-entel-movistar-telmex-hackeo",
+        "fecha": "2026-08-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "EEUU alertó ciberataques a empresas chilenas de telecomunicaciones ligados a hackers chinos",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/08/10/eeuu-alerto-ciberataques-a-empresas-chilenas-de-telecomunicaciones-ligados-a-hackers-chinos.shtml",
+        "fecha": "2026-08-10"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ante advertencia de EE.UU. por hackeo a empresas chilenas: ¿Qué tan vulnerable es Chile a ciberataques?",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/02/26/1192693/hackeo-ciber-ataques-chile-cable.html",
+        "fecha": "2026-02-26"
+      }
+    ],
+    "verificado": true,
+    "notas": "La versión web de Emol del 8-ago no nombra a las empresas ni al grupo; los nombres aparecen en la cobertura del 9-ago. La alerta general de EE.UU. sobre telecos es pública desde febrero de 2026. Ningún artículo identifica la agencia estadounidense; no se menciona FBI, CISA ni Salt Typhoon. BioBío no cita a Brotec, 24horas sí. No hay confirmación de las empresas, de la ANCI ni de Subtel, ni novedades judiciales posteriores a agosto. «Telmex» corresponde a la filial chilena del grupo de Claro, pero las fuentes usan solo «Telmex».",
+    "organismos": [
+      {
+        "nombre": "Fiscalía Centro Norte",
+        "rol": "Investiga un posible sabotaje informático",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI",
+        "rol": "Presentó a la Fiscalía el informe de Estados Unidos",
+        "confirmado": true
+      },
+      {
+        "nombre": "Embajada de Estados Unidos",
+        "rol": "Entregó al Gobierno el informe sobre los ataques",
+        "confirmado": true
+      },
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "El Gobierno le derivó el caso en febrero",
+        "confirmado": true
+      },
+      {
+        "nombre": "Cámara de Diputados",
+        "rol": "Diputados piden aclarar si se expuso información",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos de usuarios de telefonía móvil",
+        "confirmado": false,
+        "nota": "El embajador de EE.UU. dijo que estaban en riesgo; no hay confirmación de que se hayan extraído"
+      }
+    ]
+  },
+  {
+    "slug": "poder-judicial-2026-05-28",
+    "organizacion": "Poder Judicial de Chile",
+    "sector": "Sector público",
+    "fecha": "2026-05-28",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Poder Judicial confirma filtración de cuentas de su portal de noticias tras alerta de la ANCI",
+    "resumen": "Tras una alerta de Vecert Analyzer sobre el grupo System_Rippers, la ANCI notificó al Poder Judicial el 28 de mayo de 2026. El Poder Judicial reconoció una filtración de cuentas de funcionarios usadas para publicar en su portal de noticias y descartó efectos en la tramitación de causas y en la Oficina Judicial Virtual.",
+    "detalle": "Según BioBioChile (28-may-2026), la empresa Vecert Analyzer alertó esa noche de que el grupo System_Rippers decía haber vulnerado los sistemas del Poder Judicial. Las capturas difundidas por el grupo mostrarían estructuras de bases de datos con nombres, correos, direcciones físicas y registros de sesión, además de cuentas @pjud.cl junto a aparentes hashes de contraseñas. El grupo ofrecía los datos a la venta. La ANCI dijo al medio que había notificado a la institución y que estaba verificando la información que circulaba en redes.\n\nSegún Emol y Meganoticias (29-may), el área de Ciberseguridad de la Corporación Administrativa del Poder Judicial informó que la alerta notificada por la ANCI correspondía solo a una filtración de cuentas vinculadas a la publicación de contenidos en su portal de noticias. Descartó efectos en la tramitación de causas y en la Oficina Judicial Virtual. Agregó que las cuentas fueron cifradas, que ahora requieren doble factor de autenticación y que está tomando las acciones legales correspondientes.",
+    "datos_expuestos": "Cuentas de funcionarios del portal de noticias: según la alerta, nombres, correos, direcciones físicas, registros de sesión y aparentes hashes de contraseñas.",
+    "afectados": null,
+    "respuesta": "Reconoció una filtración limitada a cuentas del portal de noticias, descartó efectos en causas y en la OJV, cifró las cuentas, exigió doble factor y anunció acciones legales.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Poder Judicial informa filtración de cuentas tras alerta de ciberseguridad: Descartan afectación a causas",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2026/05/29/1201347/poder-judicial-alerta-ciberseguridad.html",
+        "fecha": "2026-05-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Alerta de ciberseguridad en Poder Judicial: Difundieron datos de funcionarios",
+        "medio": "Meganoticias",
+        "url": "https://www.meganoticias.cl/nacional/523315-alerta-de-ciberseguridad-en-poder-judicial-difundieron-datos-de-funcionarios-29-05-2026.html",
+        "fecha": "2026-05-29"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "ANCI en alerta por presunto hackeo al Poder Judicial advertido por compañía internacional",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/05/28/anci-en-alerta-por-presunto-hackeo-al-poder-judicial-advertido-por-compania-internacional.shtml",
+        "fecha": "2026-05-28"
+      }
+    ],
+    "verificado": true,
+    "notas": "No encontré el comunicado en pjud.cl; el texto llega a través de Emol y Meganoticias. No se conoce cuántas cuentas o funcionarios se afectaron. Solo BioBío nombra al grupo System_Rippers, a partir de Vecert. No se informó querella concreta, avance judicial ni el vector de acceso. Las capturas estaban en Telegram y no las consulté.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Notificó a la institución y verificó la información",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Cuentas de funcionarios del portal de noticias",
+        "confirmado": true,
+        "nota": "Según el Poder Judicial"
+      },
+      {
+        "dato": "Nombres y correos",
+        "confirmado": false,
+        "nota": "Según capturas difundidas por el grupo atacante"
+      },
+      {
+        "dato": "Direcciones físicas",
+        "confirmado": false,
+        "nota": "Según capturas difundidas por el grupo atacante"
+      },
+      {
+        "dato": "Registros de sesión",
+        "confirmado": false,
+        "nota": "Según capturas difundidas por el grupo atacante"
+      },
+      {
+        "dato": "Hashes de contraseñas",
+        "confirmado": false,
+        "nota": "Según capturas difundidas por el grupo atacante"
+      }
+    ]
+  }
+]

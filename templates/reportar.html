@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+
+{% block pagina %}p-reportar{% endblock %}
+
+{% block contenido %}
+<article class="guia">
+  <header class="encabezado">
+    <h1 class="titular">Reporta un caso</h1>
+    <p class="bajada">¿Supiste de una filtración o un ciberataque en Chile que no está en el registro? Cuéntanos. Es anónimo y lo revisa una persona antes de publicar nada.</p>
+  </header>
+
+  {% if enviado %}
+  <div class="recuadro aviso-enviado" role="status">
+    <span class="rotulo">Recibido, gracias</span>
+    <p>Vamos a buscar fuentes que lo respalden. Si las encontramos, el caso aparecerá en el registro con esas fuentes, nunca con tu reporte como prueba. Si dejaste un contacto, podríamos escribirte para preguntar algo.</p>
+    <p><a href="/">Volver al registro</a> · <a href="/reportar">Reportar otro caso</a></p>
+  </div>
+  {% else %}
+
+  <div class="reporte">
+    <form class="formulario" method="post" action="/reportar" accept-charset="utf-8">
+      {% if let Some(e) = error %}<p class="error" role="alert">{{ e }}</p>{% endif %}
+
+      <label for="que_paso">Qué pasó</label>
+      <span class="ayuda-campo" id="ayuda-que-paso">Qué organización, qué viste, qué tipo de datos se habrían expuesto (por ejemplo «RUT y correos de clientes») y, si lo tienes, un enlace. No pegues los datos.</span>
+      <textarea id="que_paso" name="que_paso" required maxlength="4000" rows="8" aria-describedby="ayuda-que-paso">{{ r.que_paso }}</textarea>
+
+      <label for="contacto">Contacto <span class="opcional">opcional</span></label>
+      <span class="ayuda-campo" id="ayuda-contacto">Un correo o un teléfono, solo si quieres que te escribamos. Si lo dejas vacío, no tenemos forma de saber quién eres.</span>
+      <input id="contacto" name="contacto" type="text" maxlength="200" value="{{ r.contacto }}" aria-describedby="ayuda-contacto" autocomplete="off">
+
+      <div class="trampa" aria-hidden="true">
+        <label for="sitio">No llenes este campo</label>
+        <input id="sitio" name="sitio" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <button type="submit" class="boton">Enviar reporte</button>
+    </form>
+
+    <aside class="reporte-notas" aria-label="Cómo cuidamos tu anonimato">
+      <h2>Tu anonimato</h2>
+      <ul>
+        <li>No guardamos tu dirección IP, la hora exacta ni datos de tu navegador; solo el día en que llegó el reporte.</li>
+        <li>El sitio no usa cookies ni contadores de terceros.</li>
+        <li>El contacto es opcional. Sin él, no sabemos quién eres.</li>
+        <li>Si te preocupa que te identifiquen, no lo envíes desde el computador o la red de tu trabajo.</li>
+      </ul>
+      <h2>Qué no enviar</h2>
+      <ul>
+        <li><strong>No pegues ni adjuntes datos filtrados</strong>: RUT, claves, archivos o capturas con datos de personas. Nos basta con saber qué tipo de datos eran.</li>
+        <li>Esto no es una denuncia. Para denunciar un delito, acude a la PDI o a la Fiscalía.</li>
+      </ul>
+      <p class="norma">Publicamos un caso solo si encontramos fuentes que nombran a la organización. <a href="/criterios">Criterios del registro</a>.</p>
+    </aside>
+  </div>
+  {% endif %}
+</article>
+{% endblock %}

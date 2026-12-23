@@ -1,0 +1,17 @@
+[
+  {
+    "actualiza": true,
+    "slug": "hospital-clinico-uchile-2026-09-30",
+    "novedad": "El 16 de noviembre de 2026, T13 informó que el hospital denunció la vulneración de 53 registros con información confidencial. La nota no precisa si se trata de pacientes, exámenes o archivos.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataques en Chile: el ataque que dejó desconectada una planta eléctrica y encendió las alertas",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/ciberataques-chile-ataque-dejo-desconectada-una-planta-electrica-encendio-las-a-16-11-2026",
+        "fecha": "2026-11-16"
+      }
+    ],
+    "notas": "Fusión revisada a mano el 2026-12-23. afectados sigue en null: la nota no dice que los 53 registros sean 53 personas."
+  }
+]

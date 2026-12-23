@@ -1,0 +1,1526 @@
+[
+  {
+    "slug": "kfc-chile-2026-11-23",
+    "organizacion": "KFC Chile",
+    "sector": "Retail",
+    "fecha": "2026-11-23",
+    "fecha_incidente": "2026-10-28",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "KFC Chile se querella por desvío de finiquitos usando credenciales de exsupervisora",
+    "resumen": "KFC Chile presentó una querella por fraude informático. Según la acción, alguien usó la cuenta bancaria empresarial de una exsupervisora a la que no se le había quitado el acceso y reemplazó las nóminas de pago de finiquitos, desviando unos $51 millones.",
+    "detalle": "Según The Clinic, KFC Chile cargó el 28 de octubre de 2026 dos nóminas legítimas en la plataforma BCI Empresas para pagar finiquitos a 73 trabajadores. Minutos después esas nóminas fueron eliminadas y reemplazadas por otras dos con destinatarios distintos.\n\nSegún la querella, presentada ante el 4° Juzgado de Garantía de Santiago, las operaciones se hicieron con el usuario de una exsupervisora de remuneraciones cuyo acceso no había sido dado de baja a tiempo. Los firmantes aprobaron las transferencias creyendo que eran las originales.\n\nAl día siguiente el equipo de remuneraciones vio que los pagos no habían llegado a los trabajadores. La empresa les pagó directamente después.",
+    "datos_expuestos": "No se informa exposición de datos personales. El incidente consistió en el uso indebido de credenciales de banca empresarial para alterar nóminas de pago.",
+    "afectados": 73,
+    "respuesta": "Presentó una querella por fraude informático contra las dos personas cuyas cuentas recibieron el dinero y pidió retener los fondos disponibles. Pagó directamente a los trabajadores afectados.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "KFC Chile presenta querella por fraude informático: denuncian desvío de más de $51 millones destinados a finiquitos de trabajadores",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2026/11/23/kfc-chile-presenta-querella-por-fraude-informatico-denuncian-desvio-de-mas-de-51-millones-destinados-a-finiquitos-de-trabajadores/",
+        "fecha": "2026-11-23"
+      }
+    ],
+    "verificado": false,
+    "notas": "El sitio bloqueó la lectura (403). Los datos vienen de extractos de búsqueda de una sola fuente y el titular se reconstruyó desde la URL. Los 73 afectados son trabajadores cuyo finiquito se retrasó; luego recibieron el pago. Es fraude con credenciales no revocadas, no una intrusión externa.",
+    "organismos": [
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella de la empresa",
+        "confirmado": true
+      },
+      {
+        "nombre": "BCI (plataforma BCI Empresas)",
+        "rol": "Plataforma donde se reemplazaron las nóminas de pago",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales de banca empresarial de una exsupervisora",
+        "confirmado": true,
+        "nota": "Según la querella de KFC Chile"
+      }
+    ]
+  },
+  {
+    "slug": "sodimac-2026-10-26",
+    "organizacion": "Sodimac (Grupo Falabella)",
+    "sector": "Retail",
+    "fecha": "2026-10-26",
+    "fecha_incidente": "2026-06-25",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "Sodimac se querella contra exgerente por copiar miles de archivos corporativos a USB",
+    "resumen": "Sodimac presentó una querella contra un exgerente al que acusa de copiar información corporativa confidencial a dispositivos USB externos, tras detectar actividad inusual en su cuenta.",
+    "detalle": "Según Perú Retail, que cita a La Tercera, el CSIRT del Grupo Falabella detectó el 25 de junio de 2026 actividad anómala en la cuenta corporativa del exgerente de Excelencia Operacional. La revisión inicial habló de unos 9.300 archivos copiados a USB en una noche. El registro completo sumó 43.530 eventos de copia, correspondientes a 17.622 nombres de archivo únicos.\n\nSegún la querella, el exejecutivo sostuvo que se trataba de un respaldo personal y que tenía una autorización antigua para usar USB. Sodimac señala que no puede garantizar la recuperación ni la eliminación de los archivos.",
+    "datos_expuestos": "Documentos corporativos confidenciales. La querella no establece que se hayan entregado a terceros ni menciona datos de clientes.",
+    "afectados": null,
+    "respuesta": "Presentó una querella criminal invocando las obligaciones de confidencialidad y el Código de Ética.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Sodimac se querella contra exgerente por extraer 17.622 archivos corporativos en un pendrive",
+        "medio": "Perú Retail",
+        "url": "https://www.peru-retail.com/sodimac-se-querella-contra-exgerente-por-extraer-17-622-archivos-corporativos-en-un-pendrive/",
+        "fecha": "2026-10-26"
+      }
+    ],
+    "verificado": false,
+    "notas": "No se pudo leer la fuente (403) y no encontré la nota original de La Tercera. La fecha de publicación es la de Perú Retail. Es una filtración interna, no un ataque externo.",
+    "organismos": [
+      {
+        "nombre": "CSIRT del Grupo Falabella",
+        "rol": "Detectó la actividad anómala",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Documentos corporativos confidenciales (17.622 archivos)",
+        "confirmado": true,
+        "nota": "Según la querella de Sodimac"
+      }
+    ]
+  },
+  {
+    "slug": "grupo-defensa-2026-05-14",
+    "organizacion": "Grupo Defensa (estudio de abogados)",
+    "sector": "Servicios legales",
+    "fecha": "2026-05-14",
+    "fecha_incidente": "2026-04-22",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ransomware Akira cifra y borra datos del bufete Grupo Defensa y exige rescate",
+    "resumen": "El estudio jurídico Grupo Defensa confirmó un ataque del grupo Akira que cifró discos, borró parte de su información y vino con una exigencia de rescate en criptomonedas.",
+    "detalle": "Según 24horas, el bufete recibió el mensaje extorsivo el 22 de abril de 2026. Un informe interno indica que se cifraron discos duros y se eliminó una parte importante de la información.\n\nLa querella, presentada ante el 7° Juzgado de Garantía de Santiago, también alega el robo de información confidencial, estados financieros y secretos comerciales. Invoca acceso ilícito, ataque a datos informáticos, fraude informático y extorsión, entre otros delitos.\n\nSegún el medio, Akira derivó la negociación a la dark web y amenazó con publicar los datos en su blog. No se informó el monto exigido.",
+    "datos_expuestos": "Según la querella, información confidencial del estudio, estados financieros y secretos comerciales, además de datos borrados.",
+    "afectados": null,
+    "respuesta": "Confirmó el incidente, contrató empresas externas de ciberseguridad para recuperar sus sistemas y presentó una querella, que fue declarada admisible. Dice que su operación legal funciona con normalidad.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers “Akira” atacan al bufete de abogados Grupo Defensa: borraron data y exigieron millonario rescate",
+        "medio": "24horas",
+        "url": "https://www.24horas.cl/informe-especial/codigo/hackers-akira-atacan-al-bufete-de-abogados-grupo-defensa-borraron",
+        "fecha": "2026-05-14"
+      }
+    ],
+    "verificado": true,
+    "notas": "No se publicó el monto del rescate ni si se filtraron datos de clientes del estudio.",
+    "organismos": [
+      {
+        "nombre": "7° Juzgado de Garantía de Santiago",
+        "rol": "Declaró admisible la querella",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Información confidencial del estudio",
+        "confirmado": true,
+        "nota": "Según la querella de del estudio"
+      },
+      {
+        "dato": "Estados financieros",
+        "confirmado": true,
+        "nota": "Según la querella de del estudio"
+      },
+      {
+        "dato": "Secretos comerciales",
+        "confirmado": true,
+        "nota": "Según la querella de del estudio"
+      }
+    ]
+  },
+  {
+    "slug": "canvas-instructure-2026-05-07",
+    "organizacion": "Instructure (Canvas) y universidades chilenas",
+    "sector": "Educación",
+    "fecha": "2026-05-07",
+    "fecha_incidente": "2026-05-07",
+    "tipo": "proveedor",
+    "estado": "confirmado",
+    "titulo": "Hackeo a la plataforma Canvas afecta a universidades chilenas",
+    "resumen": "El grupo ShinyHunters intervino Canvas, la plataforma académica de Instructure, y publicó una lista de 8.809 instituciones afectadas que incluye varias universidades e institutos chilenos.",
+    "detalle": "Según el Diario Financiero, el 7 de mayo de 2026 los usuarios de Canvas en todo el mundo vieron un mensaje firmado por ShinyHunters en vez de sus cursos. Los atacantes publicaron un archivo con 8.809 instituciones y fijaron el 12 de mayo como plazo para negociar.\n\nEn la lista figuran la Pontificia Universidad Católica, la Universidad Andrés Bello, la Universidad del Desarrollo, la Universidad Autónoma, la UTEM, la Facultad de Economía y Negocios y la Escuela de Postgrado de la U. de Chile, los institutos profesionales Virginio Gómez e IPP, y el Instituto de Directores de Chile.\n\nSegún el mismo medio, el ataque habría aprovechado las cuentas gratuitas para profesores (Free-For-Teacher), que Canvas desactivó temporalmente. La UNAB suspendió sus actividades en línea ese día y aisló sus comunicaciones con el proveedor.",
+    "datos_expuestos": "Instructure reconoció la exposición de nombres, correos, números de identificación estudiantil y mensajes internos, y dijo no tener evidencia de filtración de contraseñas ni datos financieros. Los atacantes afirman tener unos 275 millones de registros (3,65 TB), cifra no verificada.",
+    "afectados": null,
+    "respuesta": "Instructure confirmó el incidente y la brecha en su infraestructura en la nube. La UTEM reforzó el monitoreo y la UNAB suspendió sus actividades en línea y criticó que las medidas del proveedor fueron insuficientes.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo a Canvas: estas son las universidades chilenas que se vieron afectadas",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/df-mas/coffee-break/hackeo-a-canvas-estas-son-las-universidades-chilenas-que-se-vieron",
+        "fecha": "2026-05-08"
+      }
+    ],
+    "verificado": true,
+    "notas": "La lista chilena sale del archivo de los atacantes. Según DF, esas instituciones podrían estar afectadas, pero ninguna confirmó qué datos propios se expusieron. Algunas notas internacionales sitúan el inicio del incidente a fines de abril.",
+    "organismos": [
+      {
+        "nombre": "Instructure (Canvas)",
+        "rol": "Proveedor de la plataforma; confirmó el incidente",
+        "confirmado": true
+      },
+      {
+        "nombre": "Universidad Andrés Bello",
+        "rol": "Suspendió sus actividades en línea",
+        "confirmado": true
+      },
+      {
+        "nombre": "UTEM",
+        "rol": "Reforzó el monitoreo",
+        "confirmado": true
+      },
+      {
+        "nombre": "PUC, UDD, U. Autónoma, U. de Chile (FEN y Postgrado), IP Virginio Gómez, IPP e Instituto de Directores",
+        "rol": "Figuran en la lista publicada por los atacantes",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombres",
+        "confirmado": true,
+        "nota": "Según Instructure"
+      },
+      {
+        "dato": "Correos electrónicos",
+        "confirmado": true,
+        "nota": "Según Instructure"
+      },
+      {
+        "dato": "Números de identificación estudiantil",
+        "confirmado": true,
+        "nota": "Según Instructure"
+      },
+      {
+        "dato": "Mensajes internos de la plataforma",
+        "confirmado": true,
+        "nota": "Según Instructure"
+      },
+      {
+        "dato": "Unos 275 millones de registros (3,65 TB)",
+        "confirmado": false,
+        "nota": "Según los atacantes"
+      }
+    ]
+  },
+  {
+    "slug": "ss-araucania-sur-2026-05-05",
+    "organizacion": "Servicio de Salud Araucanía Sur",
+    "sector": "Salud",
+    "fecha": "2026-05-05",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Filtración de datos sensibles de pacientes del Servicio de Salud Araucanía Sur",
+    "resumen": "El servicio de salud informó una filtración de datos sensibles de pacientes, detectada por plataformas externas de monitoreo. Fuentes del caso estiman que podría superar los 25 mil registros.",
+    "detalle": "Según BioBioChile, la filtración se detectó por alertas de plataformas externas de monitoreo. El incidente se informó a la ANCI y al Ministerio de Salud, y después se denunció ante el Ministerio Público.\n\nEl medio indica que las medidas de contención fueron el cambio obligatorio de contraseñas, la revisión de accesos y cuentas activas, la desactivación de usuarios inactivos y un mayor monitoreo.\n\nNo se ha confirmado oficialmente el total de registros ni el tipo exacto de información comprometida, y la investigación sigue abierta.",
+    "datos_expuestos": "Datos de pacientes descritos como sensibles, sin detalle oficial de su naturaleza.",
+    "afectados": null,
+    "respuesta": "Emitió un comunicado, informó a la ANCI y al Minsal, presentó una denuncia ante la Fiscalía y aplicó medidas de contención de cuentas y contraseñas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Filtran más de 25 mil datos sensibles de pacientes desde Servicio de Salud Araucanía Sur",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/05/05/filtran-mas-de-25-mil-datos-sensibles-de-pacientes-desde-servicio-de-salud-araucania-sur.shtml",
+        "fecha": "2026-05-05"
+      }
+    ],
+    "verificado": true,
+    "notas": "El titular da más de 25 mil como hecho, pero el cuerpo lo presenta como estimación no confirmada. No hay fechas de la intrusión ni de la denuncia. Coincide en el tiempo con la alerta de comienzos de mayo de 2026 y podría estar relacionado, sin que se haya confirmado.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Recibió el reporte del servicio",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio de Salud",
+        "rol": "Recibió el reporte del servicio",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió la denuncia",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos sensibles de pacientes",
+        "confirmado": true,
+        "nota": "Según el servicio; sin detalle oficial de qué datos"
+      },
+      {
+        "dato": "Más de 25 mil registros",
+        "confirmado": false,
+        "nota": "Estimación de fuentes del caso"
+      }
+    ]
+  },
+  {
+    "slug": "bancoestado-2026-05-02",
+    "organizacion": "BancoEstado",
+    "sector": "Banca",
+    "fecha": "2026-05-02",
+    "fecha_incidente": null,
+    "tipo": "otro",
+    "estado": "desmentido",
+    "titulo": "BancoEstado descarta afectación tras alerta de filtración masiva de datos",
+    "resumen": "Durante la alerta de presunta filtración de datos públicos de comienzos de mayo de 2026, BancoEstado aseguró que sus servicios, sus plataformas y los datos de sus clientes no fueron afectados.",
+    "detalle": "Según El Dínamo y T13, circularon alertas de la firma Vecert Analyzer sobre un posible robo de datos de organismos públicos, y BancoEstado aparecía entre las instituciones mencionadas.\n\nEl banco declaró que sus plataformas operaban con total normalidad. Dijo que no había afectación de servicios, exposición de datos de clientes ni alteración de cuentas o transacciones.",
+    "datos_expuestos": "Ninguno, según el banco.",
+    "afectados": null,
+    "respuesta": "Negó cualquier afectación y recomendó a sus clientes proteger sus datos personales.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ante alerta por filtración de datos: Banco Estado descarta que sus servicios y plataformas hayan sido afectados",
+        "medio": "El Dínamo",
+        "url": "https://www.eldinamo.cl/pais/2026/05/03/ante-alerta-por-filtracion-de-datos-banco-estado-descarta-que-sus-servicios-y-plataformas-hayan-sido-afectados/",
+        "fecha": "2026-05-03"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Por eventual filtración de datos: BancoEstado confirma que “no hay afectación en los servicios”",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/negocios/nacional/por-eventual-filtracion-datos-bancoestado-confirma-no-hay-afectacion-servicios-2-5-2026",
+        "fecha": "2026-05-02"
+      }
+    ],
+    "verificado": true,
+    "notas": "Forma parte de la misma alerta que las entradas de ClaveÚnica y Tesorería. Fonasa también descartó afectación.",
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "Datos de clientes",
+        "confirmado": false,
+        "nota": "Según la alerta de Vecert; el banco lo niega"
+      }
+    ]
+  },
+  {
+    "slug": "tesoreria-tgr-2026-05-01",
+    "organizacion": "Tesorería General de la República (TGR)",
+    "sector": "Sector público",
+    "fecha": "2026-05-01",
+    "fecha_incidente": null,
+    "tipo": "acceso_no_autorizado",
+    "estado": "desmentido",
+    "titulo": "Tesorería niega vulneración tras alerta de acceso a credenciales administrativas",
+    "resumen": "Una alerta de Vecert Analyzer afirmó que un atacante había obtenido credenciales administrativas de la TGR. El organismo dijo no tener evidencia de vulneraciones ni de incidentes.",
+    "detalle": "Según El Mostrador, el 1 de mayo de 2026 una alerta de ciberinteligencia basada en Vecert Analyzer habló de una posible brecha técnica en la Tesorería. Supuestamente un atacante habría accedido a credenciales administrativas de alto nivel, con posible efecto en los procesos de recaudación. La ANCI informó que investigaba actividad maliciosa que involucraba a servicios públicos y operadores de telecomunicaciones.\n\nSegún CNN Chile, el sábado 2 de mayo la TGR declaró que sus sistemas operaban con normalidad. Dijo no tener evidencia de vulneraciones ni incidentes de ciberseguridad y que la información tributaria seguía resguardada.",
+    "datos_expuestos": "La alerta mencionaba credenciales administrativas. La TGR lo niega.",
+    "afectados": null,
+    "respuesta": "Negó cualquier afectación y aseguró monitoreo continuo de su infraestructura.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Tesorería descarta afectación por presunto ciberataque: “Nuestros servicios se encuentran operando con normalidad”",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/tesoreria-descarta-afectacion-por-presunto-ciberataque-nuestros-servicios-se-encuentran-operando-con-normalidad/",
+        "fecha": "2026-05-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Gobierno descarta filtración en ClaveÚnica y afirma que el sistema opera con normalidad",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/pais/2026/05/02/gobierno-descarta-filtracion-en-claveunica-y-afirma-que-el-sistema-opera-con-normalidad/",
+        "fecha": "2026-05-02"
+      }
+    ],
+    "verificado": true,
+    "notas": "La ANCI confirmó después una sola filtración activa, por robo de credenciales de un funcionario, en una institución que no nombró. No consta que fuera la TGR.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Investigaba actividad maliciosa en servicios públicos",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales administrativas",
+        "confirmado": false,
+        "nota": "Según la alerta; la Tesorería lo niega"
+      }
+    ]
+  },
+  {
+    "slug": "claveunica-gobierno-digital-2026-05-01",
+    "organizacion": "Secretaría de Gobierno Digital (ClaveÚnica) y Registro Civil",
+    "sector": "Sector público",
+    "fecha": "2026-05-01",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "desmentido",
+    "titulo": "Gobierno niega filtración de ClaveÚnica; ANCI atribuye el caso a credenciales robadas",
+    "resumen": "Ante alertas de filtración masiva de datos públicos vinculados a ClaveÚnica, el gobierno y el Registro Civil negaron una vulneración de sus sistemas. La ANCI confirmó un solo caso de filtración activa, causado por el robo de usuario y clave de un funcionario en una institución que no identificó.",
+    "detalle": "Según El Mostrador, a comienzos de mayo de 2026 circularon reportes de Vecert Analyzer que vinculaban una posible filtración con ClaveÚnica y el Registro Civil. Otros medios mencionaron un sitio de consulta por RUT que exponía datos personales y de salud.\n\nLa Secretaría de Gobierno Digital dijo que no había evidencia de afectación de la infraestructura ni de la base de datos de ClaveÚnica. El Registro Civil afirmó que la información no provenía de sus bases.\n\nSegún 24horas y Radio U. de Chile, la directora (s) de la ANCI, Michelle Bordachar, dijo que solo una institución mostraba una filtración activa. No fue un hackeo de servidores: robaron el usuario y la clave de un funcionario. Añadió que la mayor parte de los datos venía de filtraciones antiguas que los atacantes reorganizaron.",
+    "datos_expuestos": "Según la ANCI, sobre todo datos de filtraciones antiguas (nombres, RUT, direcciones y algunos datos de salud) y una fracción reciente obtenida con la credencial robada.",
+    "afectados": null,
+    "respuesta": "Gobierno Digital dijo que ClaveÚnica estaba operativa y segura y que coordinaba con la ANCI. La ANCI hizo cerrar los accesos comprometidos y recomendó el doble factor.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Gobierno descarta filtración en ClaveÚnica y afirma que el sistema opera con normalidad",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/pais/2026/05/02/gobierno-descarta-filtracion-en-claveunica-y-afirma-que-el-sistema-opera-con-normalidad/",
+        "fecha": "2026-05-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Por robo del usuario a un funcionario: Directora (s) de la ANCI confirma un caso de filtración de datos",
+        "medio": "24horas",
+        "url": "https://www.24horas.cl/actualidad/nacional/por-robo-del-usuario-a-un-funcionario-directora-s-de-la-anci-confirma-caso-de-filtracion-de-datos",
+        "fecha": "2026-05-03"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "ANCI descarta nuevo ciberataque y atribuye filtración a datos antiguos",
+        "medio": "Radio Universidad de Chile",
+        "url": "https://radio.uchile.cl/?p=904799",
+        "fecha": "2026-05-03"
+      }
+    ],
+    "verificado": true,
+    "notas": "Es la alerta de mayo de 2026 asociada al sitio rutify.live, no tu caso 'Operación Rutify' de septiembre. Revisa que no se dupliquen. Fonasa también descartó afectación. La institución con la filtración activa no fue identificada.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Confirmó un caso de credenciales robadas en una institución que no identificó",
+        "confirmado": true
+      },
+      {
+        "nombre": "Registro Civil",
+        "rol": "Negó que los datos provengan de sus bases",
+        "confirmado": true
+      },
+      {
+        "nombre": "Secretaría de Gobierno Digital",
+        "rol": "Negó afectación de ClaveÚnica",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos de filtraciones antiguas (nombre, RUT, dirección, algunos de salud)",
+        "confirmado": true,
+        "nota": "Según la ANCI"
+      },
+      {
+        "dato": "Usuario y clave de un funcionario",
+        "confirmado": true,
+        "nota": "Según la ANCI"
+      }
+    ]
+  },
+  {
+    "slug": "bci-2026-04-21",
+    "organizacion": "BCI (Banco de Crédito e Inversiones)",
+    "sector": "Banca",
+    "fecha": "2026-04-21",
+    "fecha_incidente": "2026-02-26",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "BCI acusa a exejecutivo de sacar planos de sucursales y datos de seguridad informática",
+    "resumen": "BCI se querelló contra un exejecutivo al que acusa de usar sus claves para extraer planos de sucursales, datos de infraestructura y direcciones IP y MAC, y enviarlos a un estudio jurídico.",
+    "detalle": "Según 24horas, el 26 de febrero de 2026 el monitoreo de seguridad del banco detectó envíos de información corporativa a una cuenta externa no autorizada. Ese mismo día, interrogado, el exejecutivo reconoció el envío y dijo que lo entregó a un estudio jurídico para una asesoría particular.\n\nSegún la querella, presentada en el 7° Juzgado de Garantía de Santiago por acceso ilícito con divulgación de información, el material incluía fotos y planos de sucursales, detalles de infraestructura, direcciones IP y MAC, proveedores con RUT, procesos internos y presupuestos.",
+    "datos_expuestos": "Planos y fotos de sucursales, direcciones IP y MAC, lista de proveedores con RUT, procesos internos y presupuestos. El banco dice que no se afectaron datos de clientes.",
+    "afectados": null,
+    "respuesta": "Presentó una querella, calificó el caso como un hecho puntual contrario a sus protocolos y aseguró que no se afectó información de clientes.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "BCI acusa que empleado filtró planos de sucursales y datos de seguridad informática a estudio jurídico",
+        "medio": "24horas",
+        "url": "https://www.24horas.cl/informe-especial/codigo/bci-acusa-que-empleado-filtro-planos-de-sucursales-y-datos-de-seguridad",
+        "fecha": "2026-04-21"
+      }
+    ],
+    "verificado": true,
+    "notas": "Filtración interna. No se identificó el estudio jurídico receptor.",
+    "organismos": [
+      {
+        "nombre": "7° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella del banco",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Planos y fotos de sucursales",
+        "confirmado": true,
+        "nota": "Según la querella de BCI"
+      },
+      {
+        "dato": "Direcciones IP y MAC",
+        "confirmado": true,
+        "nota": "Según la querella de BCI"
+      },
+      {
+        "dato": "Proveedores con su RUT",
+        "confirmado": true,
+        "nota": "Según la querella de BCI"
+      },
+      {
+        "dato": "Procesos internos y presupuestos",
+        "confirmado": true,
+        "nota": "Según la querella de BCI"
+      }
+    ]
+  },
+  {
+    "slug": "gore-araucania-2026-03-17",
+    "organizacion": "Gobierno Regional de La Araucanía (GORE)",
+    "sector": "Sector público",
+    "fecha": "2026-03-17",
+    "fecha_incidente": "2026-03-01",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "GORE Araucanía denuncia acceso ilícito y extracción de datos de su Oficina de Partes",
+    "resumen": "El gobernador regional presentó una querella por acceso ilícito. Alguien entró con una cuenta administrativa de contraseña vencida, se dio privilegios altos y extrajo 21,4 MB del sistema de Oficina de Partes.",
+    "detalle": "Según BioBioChile, el 1 de marzo de 2026 el intruso entró por una cuenta administrativa con contraseña vencida, cambió la clave y se asignó privilegios de alto nivel. Pasó del servidor de intranet al sistema de Oficina de Partes, desde donde extrajo información.\n\nLa empresa LAZOS se atribuyó el acceso y dijo que hacía una limpieza y actualización de credenciales. El gobernador René Saffirio cuestionó esa versión, porque la empresa no tiene contratos con el GORE desde 2021. Las autoridades identificaron una IP con domicilio en Temuco.",
+    "datos_expuestos": "21,4 MB extraídos del sistema de Oficina de Partes. No se describió su contenido.",
+    "afectados": null,
+    "respuesta": "Presentó una querella por acceso ilícito ante el Juzgado de Garantía de Temuco y anunció que se determinarán responsabilidades.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Roban datos desde sistemas del GORE Araucanía tras ciberataque: Gobernador interpuso querella",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-la-araucania/2026/03/17/roban-datos-desde-sistemas-del-gore-araucania-tras-ciberataque-gobernador-interpuso-querella.shtml",
+        "fecha": "2026-03-17"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "GORE Araucanía interpuso querella por ciberataque que robó información de Oficina de Partes",
+        "medio": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/judicial/gore-araucania-interpuso-querella-por-ciberataque-que-robo-informacion/2026-03-18/122814.html",
+        "fecha": "2026-03-18"
+      }
+    ],
+    "verificado": true,
+    "notas": "La versión de la empresa LAZOS (mantención de credenciales) choca con la del GORE.",
+    "organismos": [
+      {
+        "nombre": "Juzgado de Garantía de Temuco",
+        "rol": "Recibió la querella del Gobierno Regional",
+        "confirmado": true
+      },
+      {
+        "nombre": "Empresa LAZOS",
+        "rol": "Se atribuyó el acceso como mantención de credenciales; el GORE lo cuestiona",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "21,4 MB del sistema de Oficina de Partes",
+        "confirmado": true,
+        "nota": "Según el Gobierno Regional; no se describió su contenido"
+      }
+    ]
+  },
+  {
+    "slug": "copec-2026-01-09",
+    "organizacion": "Copec",
+    "sector": "Energía",
+    "fecha": "2026-01-09",
+    "fecha_incidente": null,
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Copec confirma acceso no autorizado; grupo Anubis dice haber robado datos",
+    "resumen": "Copec confirmó un incidente de ciberseguridad por acceso no autorizado a un sistema interno de almacenamiento y dijo que lo contuvo sin afectar datos de clientes. El grupo Anubis se atribuyó el ataque.",
+    "detalle": "Según Ex-Ante y The Clinic, Copec informó un acceso no autorizado a un sistema de almacenamiento de uso interno, que bloqueó y comunicó a las autoridades. Dijo que la operación de Copec y sus filiales no se vio afectada.\n\nSegún The Clinic, el grupo Anubis afirmó haber sustraído cerca de seis terabytes de información. La empresa sostuvo que los sistemas con datos personales de clientes, claves o acceso a plataformas digitales no fueron comprometidos.",
+    "datos_expuestos": "Según Copec, solo información de un sistema interno, sin datos de clientes. Anubis dice tener unos 6 TB, cifra no verificada.",
+    "afectados": null,
+    "respuesta": "Contuvo el incidente, notificó a las autoridades y mantiene monitoreo permanente.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "El hackeo a Copec que se logró contener sin afectar a los clientes",
+        "medio": "Ex-Ante",
+        "url": "https://www.ex-ante.cl/el-hackeo-a-copec-que-se-logro-contener-sin-afectar-a-los-clientes/",
+        "fecha": "2026-01-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Copec logró frenar ataque cibernético de grupo de hackers internacionales: empresa asegura que datos de clientes no se vieron comprometidos",
+        "medio": "The Clinic",
+        "url": "https://www.theclinic.cl/2026/01/09/copec-logro-frenar-ataque-cibernetico-de-grupo-de-hackers-internacionales-empresa-asegura-que-datos-de-clientes-no-se-vieron-comprometidos/",
+        "fecha": "2026-01-09"
+      }
+    ],
+    "verificado": false,
+    "notas": "Ambos sitios bloquearon la lectura (403). Los datos vienen de extractos de búsqueda y el titular de The Clinic se reconstruyó desde la URL. DF también tituló que Copec confirma el hackeo. Anubis es un grupo de extorsión. Copec no habló de ransomware.",
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "Información de un sistema interno de almacenamiento",
+        "confirmado": true,
+        "nota": "Según Copec"
+      },
+      {
+        "dato": "Unos 6 TB de información",
+        "confirmado": false,
+        "nota": "Según el grupo Anubis"
+      }
+    ]
+  },
+  {
+    "slug": "clinica-davila-2025-12-19",
+    "organizacion": "Clínica Dávila (Servicios Médicos S.A.)",
+    "sector": "Salud",
+    "fecha": "2025-12-19",
+    "fecha_incidente": "2025-12-18",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Hackeo a Clínica Dávila con robo y publicación de datos de pacientes",
+    "resumen": "Clínica Dávila sufrió un ataque que dejó caídos su agenda web y la consulta de resultados. Según la prensa, el grupo Devman se llevó unos 250 GB de datos de pacientes y publicó parte tras no recibir el rescate.",
+    "detalle": "Según Emol, la clínica reconoció un hackeo ocurrido la tarde del jueves 18 de diciembre de 2025. El agendamiento web dejó de funcionar y la consulta de resultados tuvo intermitencias. La clínica dijo que informó a las autoridades y encargó un análisis forense.\n\nSegún T13, que cita a Interferencia, el grupo Devman sustrajo unos 250 GB: fichas y diagnósticos, exámenes de alta sensibilidad como VIH, y copias de cédulas. Al no recibir el rescate, empezó a publicar parte del material.\n\nSegún CNN Chile, el SERNAC ofició a la clínica y a Servicios Médicos S.A. y les dio 10 días hábiles para informar la cronología, el número de afectados y las medidas adoptadas.",
+    "datos_expuestos": "Según la prensa: fichas clínicas, diagnósticos, exámenes sensibles (incluido VIH), copias de cédulas de identidad y bases operativas.",
+    "afectados": null,
+    "respuesta": "Activó protocolos de mitigación, informó a las autoridades, hizo un análisis forense, anunció acciones legales y dijo que contactará a los pacientes afectados. No pagó el rescate, según la prensa.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Clínica Dávila sufre hackeo y encarga análisis forense para evaluar el impacto del ataque",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2025/12/19/1186381/hackean-sitio-web-clinica-davila.html",
+        "fecha": "2025-12-19"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sernac oficia a Clínica Dávila y a Servicios Médicos por filtración de datos sensibles tras hackeo",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/sernac-oficia-a-clinica-davila-y-a-servicios-medicos-por-filtracion-de-datos-sensibles-tras-hackeo_20251224/",
+        "fecha": "2025-12-24"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Clínica Dávila anuncia acciones legales tras filtración de datos de pacientes: afectados serán contactados",
+        "medio": "T13",
+        "url": "https://www.t13.cl/noticia/nacional/clinica-davila-asegura-contactara-pacientes-resulten-afectados-por-filtracion-31-12-2025",
+        "fecha": "2025-12-31"
+      }
+    ],
+    "verificado": true,
+    "notas": "La atribución a Devman y la cifra de 250 GB vienen de la prensa. La clínica no confirmó públicamente qué datos se publicaron. No hay número oficial de pacientes afectados.",
+    "organismos": [
+      {
+        "nombre": "SERNAC",
+        "rol": "Ofició a la clínica y a Servicios Médicos S.A.",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Fichas clínicas y diagnósticos",
+        "confirmado": false,
+        "nota": "Según la prensa"
+      },
+      {
+        "dato": "Exámenes sensibles, incluido VIH",
+        "confirmado": false,
+        "nota": "Según la prensa"
+      },
+      {
+        "dato": "Copias de cédulas de identidad",
+        "confirmado": false,
+        "nota": "Según la prensa"
+      }
+    ]
+  },
+  {
+    "slug": "registro-civil-2025-12-19",
+    "organizacion": "Servicio de Registro Civil e Identificación",
+    "sector": "Sector público",
+    "fecha": "2025-12-19",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "desmentido",
+    "titulo": "Registro Civil niega filtración de datos de 10 millones de personas",
+    "resumen": "Una alerta de VECERT habló de una posible filtración de datos de unos 10 millones de personas desde el Registro Civil. El servicio negó cualquier filtración o vulneración de sus sistemas.",
+    "detalle": "Según BioBioChile, VECERT publicó una alerta con un reporte fechado el 15 de diciembre de 2025 que atribuía la filtración a un actor llamado BreachLabs.\n\nEl Registro Civil dijo que la información no correspondía a datos ni parámetros de sus bases. Agregó que analizó la alerta y la comunicó a la ANCI y a la unidad de Cibercrimen de la PDI. La ANCI confirmó que alertó al servicio, pero no quiso referirse al caso por tratarse de una amenaza en curso.",
+    "datos_expuestos": "Según la alerta, datos registrales de unos 10 millones de personas. El servicio lo niega.",
+    "afectados": null,
+    "respuesta": "Negó filtración y vulneración, informó a la ANCI y a la PDI y ofreció colaborar con las autoridades.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Registro Civil descarta vulneración de sistema y filtración de los datos de 10 millones de personas",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2025/12/20/registro-civil-descarta-vulneracion-de-sistema-y-filtracion-de-los-datos-de-10-millones-de-personas.shtml",
+        "fecha": "2025-12-20"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Investigan \"alerta\" de filtración de datos de 10 millones de chilenos por hackeo al Registro Civil",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2025/12/19/investigan-alerta-de-filtracion-de-datos-de-10-millones-de-chilenos-por-hackeo-al-registro-civil.shtml",
+        "fecha": "2025-12-19"
+      }
+    ],
+    "verificado": true,
+    "notas": "La cifra de 10 millones viene solo de la alerta de VECERT.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Alertó al servicio",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI, Cibercrimen",
+        "rol": "Recibió la información del servicio",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos registrales de unos 10 millones de personas",
+        "confirmado": false,
+        "nota": "Según la alerta de VECERT; el servicio lo niega"
+      }
+    ]
+  },
+  {
+    "slug": "sernageomin-2025-12-16",
+    "organizacion": "Servicio Nacional de Geología y Minería (Sernageomin)",
+    "sector": "Sector público",
+    "fecha": "2025-12-16",
+    "fecha_incidente": "2025-12-14",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ciberataque deja fuera de servicio el sitio web y aplicaciones del Sernageomin",
+    "resumen": "Sernageomin confirmó un incidente informático que tumbó su sitio web y varias aplicaciones de geología y minería. La prensa lo describió como un secuestro de datos. El monitoreo volcánico no se vio afectado.",
+    "detalle": "Según BioBioChile, el ataque ocurrió la tarde del domingo 14 de diciembre de 2025. El servicio apagó sus plataformas al recibir las alertas y activó su protocolo de incidentes. El monitoreo volcánico del OVDAS siguió operando con normalidad.\n\nEl medio describe un secuestro de datos, un término asociado al ransomware, y otras fuentes señalan que se comprometieron cuatro servidores. El servicio anunció una querella. En marzo de 2026 seguía recuperando su sistema SIGEX.",
+    "datos_expuestos": "No se informó qué datos se perdieron o filtraron.",
+    "afectados": null,
+    "respuesta": "Activó su protocolo de seguridad, apagó sus plataformas, atendió por sus direcciones regionales, denunció ante el Ministerio Público y anunció una querella.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Confirman ciberataque que afecta sistemas del Sernageomin: no estaría comprometido monitoreo volcánico",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2025/12/16/confirman-ciberataque-que-afecta-sistemas-del-sernageomin.shtml",
+        "fecha": "2025-12-16"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Lo que se sabe del ataque cibernético a sistemas de Sernageomin: diputada citará a ministra de Minería",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2025/12/16/lo-que-se-sabe-del-ataque-cibernetico-a-sistemas-de-sernageomin-diputada-citara-a-ministra-de-mineria.shtml",
+        "fecha": "2025-12-16"
+      }
+    ],
+    "verificado": true,
+    "notas": "El servicio no confirmó oficialmente que fuera ransomware y no se atribuyó a ningún grupo. La fecha del incidente se deduce de 'el domingo por la tarde'.",
+    "organismos": [
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió la denuncia del servicio",
+        "confirmado": true
+      }
+    ],
+    "datos": []
+  },
+  {
+    "slug": "lipigas-2025-12-14",
+    "organizacion": "Lipigas",
+    "sector": "Energía",
+    "fecha": "2025-12-14",
+    "fecha_incidente": "2025-12-14",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "Acceso no autorizado a notificaciones de LipiApp envía mensajes electorales",
+    "resumen": "El día de la segunda vuelta presidencial, desconocidos usaron el sistema de notificaciones de la app de Lipigas para enviar mensajes a favor de un candidato. La empresa confirmó el acceso y lo denunció.",
+    "detalle": "Según El Dínamo, usuarios de LipiApp recibieron mensajes que llamaban a votar por José Antonio Kast. Lipigas confirmó un acceso no autorizado a su sistema de notificaciones, detectado en la madrugada. Otros medios dicen que el acceso se detectó a las 04:48 y se bloqueó a las 04:58 sobre la plataforma OneSignal, y que el mensaje llegó a cerca del 10% de los usuarios.\n\nSegún la prensa, la empresa denunció ante la Fiscalía Oriente y el Servel e informó a la SEC y a la ANCI. La PDI investiga un presunto sabotaje informático.",
+    "datos_expuestos": "No se informó exposición de datos. El abuso fue del canal de notificaciones push.",
+    "afectados": null,
+    "respuesta": "Confirmó el acceso no autorizado, lo contuvo, activó sus protocolos, pidió disculpas y dijo que no participa en política. Presentó denuncias ante la Fiscalía y el Servel.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Tras denuncias en redes sociales por mensajes a favor de Kast: Lipigas confirma “ingreso no autorizado” a su app",
+        "medio": "El Dínamo",
+        "url": "https://www.eldinamo.cl/pais/2025/12/14/lipigas-confirma-ingreso-no-autorizado-a-su-app-tras-mensajes-a-favor-de-kast/",
+        "fecha": "2025-12-14"
+      }
+    ],
+    "verificado": true,
+    "notas": "Los horarios, la plataforma OneSignal y el 10% de usuarios vienen de otros medios (El Mostrador, La Tercera) vistos solo en extractos. No se estableció quién estuvo detrás.",
+    "organismos": [
+      {
+        "nombre": "Fiscalía Oriente",
+        "rol": "Recibió la denuncia de la empresa",
+        "confirmado": false
+      },
+      {
+        "nombre": "Servel",
+        "rol": "Recibió la denuncia de la empresa",
+        "confirmado": false
+      },
+      {
+        "nombre": "SEC y ANCI",
+        "rol": "Informadas por la empresa",
+        "confirmado": false
+      },
+      {
+        "nombre": "PDI",
+        "rol": "Investiga un presunto sabotaje informático",
+        "confirmado": false
+      }
+    ],
+    "datos": []
+  },
+  {
+    "slug": "leon-corp-2025-11-18",
+    "organizacion": "León Corp SpA (León Servicio Automotriz, leon.cl)",
+    "sector": "Servicios automotrices",
+    "fecha": "2025-11-18",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "por_confirmar",
+    "titulo": "SERNAC abre procedimiento colectivo por presunta filtración de datos de 392 mil clientes",
+    "resumen": "Tras una denuncia de ODECU, el SERNAC abrió un Procedimiento Voluntario Colectivo contra León Corp por la supuesta aparición en la deep web de datos de unas 392 mil personas. La empresa niega una filtración masiva.",
+    "detalle": "Según CNN Chile, la ANCI habría detectado el 8 de julio de 2025 una base de datos vinculada a la empresa. Contendría nombres, direcciones, correos, teléfonos, RUT y registros de servicios automotrices.\n\nLa empresa negó una filtración masiva. Dijo que los hechos no corresponden a la realidad y que solo hubo un incidente acotado a un cliente.\n\nEl SERNAC ofició a la empresa y a la ANCI, y abrió el procedimiento por una posible vulneración grave de los derechos de seguridad y privacidad de los consumidores. Fue el primero abierto a partir de una denuncia de una asociación de consumidores.",
+    "datos_expuestos": "Según la denuncia: nombres, direcciones, correos, teléfonos, RUT e historial de servicios automotrices.",
+    "afectados": 392000,
+    "respuesta": "Niega una filtración masiva y reconoce solo un incidente acotado a un cliente.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Datos de 392 mil personas en la deep web: Sernac inicia procedimiento compensatorio con empresa automotriz por filtración masiva",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/pais/datos-de-392-mil-personas-en-la-deep-web-sernac-inicia-procedimiento-compensatorio-con-empresa-automotriz-por-filtracion-masiva_20251119/",
+        "fecha": "2025-11-19"
+      }
+    ],
+    "verificado": true,
+    "notas": "Los 392 mil afectados son la cifra de la denuncia y la empresa la disputa. Una ficha del SERNAC actualizada el 2 de junio de 2026 registraría el procedimiento como cerrado y fracasado; no la leí.",
+    "organismos": [
+      {
+        "nombre": "SERNAC",
+        "rol": "Abrió un procedimiento voluntario colectivo",
+        "confirmado": true
+      },
+      {
+        "nombre": "ODECU",
+        "rol": "Presentó la denuncia",
+        "confirmado": true
+      },
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Habría detectado la base de datos; el SERNAC le ofició",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombres",
+        "confirmado": false,
+        "nota": "Según la denuncia; la empresa lo niega"
+      },
+      {
+        "dato": "Direcciones",
+        "confirmado": false,
+        "nota": "Según la denuncia; la empresa lo niega"
+      },
+      {
+        "dato": "Correos electrónicos",
+        "confirmado": false,
+        "nota": "Según la denuncia; la empresa lo niega"
+      },
+      {
+        "dato": "Teléfonos",
+        "confirmado": false,
+        "nota": "Según la denuncia; la empresa lo niega"
+      },
+      {
+        "dato": "RUT",
+        "confirmado": false,
+        "nota": "Según la denuncia; la empresa lo niega"
+      },
+      {
+        "dato": "Historial de servicios automotrices",
+        "confirmado": false,
+        "nota": "Según la denuncia; la empresa lo niega"
+      }
+    ]
+  },
+  {
+    "slug": "cleo-chile-2025-11-07",
+    "organizacion": "Cleo Chile SpA (pasarela de pagos de Megawin y Rojabet)",
+    "sector": "Fintech",
+    "fecha": "2025-11-07",
+    "fecha_incidente": "2025-10-05",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Credenciales robadas permiten devoluciones fraudulentas por $440 millones en fintech Cleo",
+    "resumen": "Con credenciales válidas de empleados de dos casas de apuestas, seis personas entraron al Back Office de la fintech Cleo y ordenaron 225 devoluciones fraudulentas por unos $440 millones.",
+    "detalle": "Según BioBioChile, el 5 y 6 de octubre de 2025 los atacantes usaron usuarios y claves de empleados de los comercios Megawin y Rojabet para entrar al sistema interno de Cleo. Obtuvieron un token de sesión y enviaron órdenes de devolución a una ruta del sistema que no tenía los controles habituales.\n\nAsí devolvieron compras rechazadas, varias veces la misma, y transfirieron los fondos a cuentas de terceros en Banco Santander y Banco Falabella. Otros 73 intentos, por unos $124 millones, fallaron porque el sistema ya había sido deshabilitado.",
+    "datos_expuestos": "No se informó exposición de datos personales. El daño fue financiero, por uso de credenciales comprometidas.",
+    "afectados": null,
+    "respuesta": "Cleo detectó el uso indebido, activó sus protocolos, suspendió algunas operaciones, identificó las IP de los atacantes y presentó una querella por fraude informático contra seis personas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Piratas informáticos atacan plataforma de pagos de casas de apuestas: se llevaron $440 millones",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2025/11/07/piratas-informaticos-atacan-plataforma-de-pagos-de-casas-de-apuestas-se-llevaron-440-millones.shtml",
+        "fecha": "2025-11-07"
+      }
+    ],
+    "verificado": true,
+    "notas": "Las credenciales eran de empleados de los comercios clientes, no de Cleo. La ruta de sistema sin controles fue una falla de Cleo.",
+    "organismos": [
+      {
+        "nombre": "Megawin y Rojabet",
+        "rol": "Comercios cuyas credenciales se usaron",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales de empleados de los comercios",
+        "confirmado": true,
+        "nota": "Según la querella de Cleo"
+      }
+    ]
+  },
+  {
+    "slug": "spd-ministerio-seguridad-2025-09-25",
+    "organizacion": "Subsecretaría de Prevención del Delito (Ministerio de Seguridad Pública)",
+    "sector": "Sector público",
+    "fecha": "2025-09-25",
+    "fecha_incidente": "2025-09-11",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ataque informático, presuntamente ransomware, paraliza sistemas de la Subsecretaría de Prevención del Delito",
+    "resumen": "La Subsecretaría de Prevención del Delito sufrió un incidente informático que la obligó a un apagón de varios días. Fuentes de La Tercera hablan de ransomware.",
+    "detalle": "Según La Tercera, la mañana del 11 de septiembre de 2025 funcionarios de la sede de Morandé 360 no pudieron entrar a sus sistemas. Fuentes del medio dicen que fue ransomware y que la intrusión entró por un software de la División de Estudios.\n\nUnos 40 computadores fueron retirados para análisis. Siguieron fuera de línea plataformas administrativas y sistemas en línea como Sirecc, Sigepra y Sievap, y la recuperación completa podía tardar hasta el 6 de octubre.\n\nLa subsecretaría lo calificó como un incidente informático sin afectación de información crítica y dijo que restableció sus servicios críticos con respaldos. Según BioBioChile, el gobierno descartó daños graves.",
+    "datos_expuestos": "La subsecretaría dice que no hubo pérdida de información crítica. La División de Estudios guarda bases de encuestas y estadísticas delictuales, y el alcance seguía en revisión.",
+    "afectados": null,
+    "respuesta": "Informó a la ANCI, denunció ante la PDI, abrió una investigación interna, desconectó equipos y restauró servicios con respaldos.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Ministerio de Seguridad denuncia ante PDI ataque informático que puso en riesgo información confidencial",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/nacional/noticia/ministerio-de-seguridad-denuncia-ante-pdi-ataque-informatico-que-puso-en-riesgo-informacion-confidencial/",
+        "fecha": "2025-09-25"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Gobierno descarta daños graves tras ciberataque que afectó a Subsecretaría de Prevención del Delito",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2025/09/26/gobierno-descarta-danos-graves-tras-ciberataque-que-afecto-a-subsecretaria-de-prevencion-del-delito.shtml",
+        "fecha": "2025-09-26"
+      }
+    ],
+    "verificado": true,
+    "notas": "El ransomware no fue confirmado oficialmente; viene de fuentes anónimas de La Tercera.",
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Informada por la subsecretaría",
+        "confirmado": true
+      },
+      {
+        "nombre": "PDI",
+        "rol": "Recibió la denuncia",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Bases de encuestas y estadísticas delictuales",
+        "confirmado": false,
+        "nota": "Alcance en revisión; la subsecretaría dice que no hubo pérdida de información crítica"
+      }
+    ]
+  },
+  {
+    "slug": "isp-2025-07-01",
+    "organizacion": "Instituto de Salud Pública (ISP)",
+    "sector": "Salud",
+    "fecha": "2025-07-01",
+    "fecha_incidente": "2025-06-27",
+    "tipo": "ransomware",
+    "estado": "confirmado",
+    "titulo": "Ciberataque paraliza sistemas del ISP y retrasa exámenes de VIH y hepatitis",
+    "resumen": "Un incidente informático dejó caídos los servidores, el sitio web y los sistemas de registro del ISP durante semanas. Afectó trámites sanitarios, aduaneros y la entrega de exámenes confirmatorios en hospitales.",
+    "detalle": "Según Emol, el incidente empezó el viernes 27 de junio de 2025. Dejó fuera de servicio los servidores, los canales digitales, los sistemas de registro y consulta, el SIAC, el sitio web y la conexión con otros servicios del Estado. El ISP siguió atendiendo solicitudes urgentes.\n\nSegún CIPER, al menos siete hospitales sufrieron retrasos en la entrega de resultados confirmatorios de VIH y hepatitis, y la espera llegó a unos 30 días. Columnas y reportes posteriores lo describen como ransomware.\n\nSegún el comunicado del 4 de julio de 2025, el ISP denunció ante el Ministerio Público.",
+    "datos_expuestos": "No se confirmó públicamente robo ni filtración de datos. Algunas notas mencionan posible exposición de datos que el ISP administra.",
+    "afectados": null,
+    "respuesta": "Siguió atendiendo urgencias, restableció servicios por etapas, creó formularios alternativos, coordinó con Aduanas y denunció ante la Fiscalía.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Comunicado 04 de julio 2025",
+        "medio": "Instituto de Salud Pública",
+        "url": "https://www.ispch.cl/comunicados-isp/comunicado-04-de-julio-2025/",
+        "fecha": "2025-07-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Incidente informático afecta al ISP desde el viernes: Organismo está atendiendo \"solicitudes urgentes\"",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Nacional/2025/07/01/1170914/isp-incidente-informatico.html",
+        "fecha": "2025-07-01"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hospitales fueron afectados por retrasos en entrega de resultados VIH y hepatitis tras el ciberataque al Instituto de Salud Pública",
+        "medio": "CIPER Chile",
+        "url": "https://www.ciperchile.cl/2025/08/19/hospitales-fueron-afectados-por-retrasos-en-entrega-de-resultados-vih-y-hepatitis-tras-el-ciberataque-al-instituto-de-salud-publica/",
+        "fecha": "2025-08-19"
+      }
+    ],
+    "verificado": true,
+    "notas": "No pude leer el comunicado oficial (error de certificado del sitio); su contenido viene de extractos de búsqueda. El ransomware no aparece confirmado oficialmente en lo que leí. La fecha del 27 de junio sale de 'desde el viernes' y de otros reportes.",
+    "organismos": [
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió la denuncia del ISP",
+        "confirmado": true
+      },
+      {
+        "nombre": "Servicio Nacional de Aduanas",
+        "rol": "Coordinó trámites alternativos con el ISP",
+        "confirmado": true
+      }
+    ],
+    "datos": []
+  },
+  {
+    "slug": "municipalidad-concepcion-2025-05-08",
+    "organizacion": "Municipalidad de Concepción",
+    "sector": "Sector público",
+    "fecha": "2025-05-08",
+    "fecha_incidente": "2025-04-14",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Robo de ClaveÚnica de autoridades municipales de Concepción permite aprobar factura de $39 millones",
+    "resumen": "La municipalidad se querelló después de que alteraran la ClaveÚnica del alcalde y de cuatro funcionarios de finanzas y se aprobara en el SII una factura de $39 millones por una obra inexistente.",
+    "detalle": "Según BioBioChile, el 14 de abril de 2025 el director de Finanzas recibió un correo de recuperación de ClaveÚnica y vio que su clave había sido cambiada. El alcalde tampoco pudo entrar a sitios del Estado.\n\nAl revisar las facturas del mes, el municipio encontró una por $39 millones de la empresa EYE SPA, por el cambio de techo de un colegio que no es municipal. Ya estaba aprobada. Una revisión interna detectó una cuenta falsa creada a nombre de otro funcionario para aprobarla.\n\nLa municipalidad avisó al SII para cambiar los administradores de su plataforma.",
+    "datos_expuestos": "Credenciales de ClaveÚnica y acceso al SII del alcalde y cuatro funcionarios de finanzas y adquisiciones.",
+    "afectados": 5,
+    "respuesta": "Bloqueó las credenciales, denunció ante la PDI, avisó al SII y presentó una querella ante el Juzgado de Garantía de Concepción por abuso de dispositivos, acceso ilícito, falsificación y uso malicioso.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Municipio de Concepción se querella por hackeo de clave única: detectan factura por $39 millones",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2025/05/08/municipio-de-concepcion-se-querella-por-hackeo-de-clave-unica-detectan-factura-por-39-millones.shtml",
+        "fecha": "2025-05-08"
+      }
+    ],
+    "verificado": true,
+    "notas": "Mismo patrón que los casos de Walmart Chile (2025) e Integramédica (2024). 'Afectados' son las cinco autoridades con credenciales comprometidas.",
+    "organismos": [
+      {
+        "nombre": "PDI",
+        "rol": "Recibió la denuncia",
+        "confirmado": true
+      },
+      {
+        "nombre": "Servicio de Impuestos Internos (SII)",
+        "rol": "Avisado para cambiar los administradores de la plataforma",
+        "confirmado": true
+      },
+      {
+        "nombre": "Juzgado de Garantía de Concepción",
+        "rol": "Recibió la querella",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "ClaveÚnica del alcalde y cuatro funcionarios",
+        "confirmado": true,
+        "nota": "Según la querella de la municipalidad"
+      },
+      {
+        "dato": "Acceso a la plataforma del SII",
+        "confirmado": true,
+        "nota": "Según la querella de la municipalidad"
+      }
+    ]
+  },
+  {
+    "slug": "uc-christus-2025-03-06",
+    "organizacion": "UC Christus Servicios Clínicos",
+    "sector": "Salud",
+    "fecha": "2025-03-06",
+    "fecha_incidente": "2025-01-02",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "UC Christus acusa a extrabajador de sabotaje informático y borrado de 34 mil suscripciones",
+    "resumen": "UC Christus se querelló por sabotaje informático contra un extrabajador. Lo acusa de mantener un usuario no autorizado en la plataforma Toku después de su despido y de borrar 34.108 suscripciones de convenios de salud.",
+    "detalle": "Según La Tercera, el extrabajador fue despedido el 2 de diciembre de 2024. Al día siguiente habría creado un usuario nuevo en la plataforma Toku, y el 2 de enero de 2025 habría entrado y eliminado 34.108 suscripciones de clientes del área de Convenios de Salud.\n\nLa querella también le atribuye cargas de archivos que asociaban suscripciones a clientes equivocados y errores de cobro. Se presentó ante el 4° Juzgado de Garantía de Santiago e invoca la Ley 21.459.",
+    "datos_expuestos": "Borrado y alteración de registros de suscripciones de convenios. La clínica dice que no hubo acceso a información clínica o sensible de pacientes.",
+    "afectados": null,
+    "respuesta": "Presentó una querella y aseguró que no hubo riesgo para la institución ni acceso a datos clínicos, y que tenía respaldos al día.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "UC Christus presenta querella por sabotaje informático contra ex trabajador",
+        "medio": "La Tercera",
+        "url": "https://www.latercera.com/pulso-pm/noticia/uc-christus-presenta-querella-por-sabotaje-informatico-contra-ex-trabajador/",
+        "fecha": "2025-03-06"
+      }
+    ],
+    "verificado": true,
+    "notas": "Sabotaje interno. Las 34.108 suscripciones son registros, no personas.",
+    "organismos": [
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Registros de suscripciones de convenios (34.108, borrados)",
+        "confirmado": true,
+        "nota": "Según la querella de UC Christus"
+      }
+    ]
+  },
+  {
+    "slug": "walmart-chile-2025-01-07",
+    "organizacion": "Walmart Chile",
+    "sector": "Retail",
+    "fecha": "2025-01-07",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Walmart Chile denuncia fraude con ClaveÚnica alterada de sus ejecutivos",
+    "resumen": "Walmart Chile denunció fraude informático: terceros alteraron la ClaveÚnica y la clave tributaria de altos ejecutivos y aceptaron en el SII facturas por servicios inexistentes, luego vendidas a empresas de factoring.",
+    "detalle": "Según el Diario Financiero, una empresa de factoring advirtió a Walmart de facturas irregulares aprobadas por sus ejecutivos. La compañía comprobó que la ClaveÚnica y la clave tributaria de algunos de ellos habían sido cambiadas para entrar al SII.\n\nHasta la denuncia, Walmart había identificado facturas irregulares por unos $380 millones. La gerenta legal pidió revisar y reforzar la seguridad de ClaveÚnica y citó un caso similar de Integramédica en 2024.",
+    "datos_expuestos": "Credenciales de ClaveÚnica y clave tributaria de altos ejecutivos.",
+    "afectados": null,
+    "respuesta": "Denunció ante la Brigada del Cibercrimen de la PDI y la Fiscalía Centro Norte, anunció una querella y alertó al SII, al Registro Civil, a Gobierno Digital, a ministerios y a gremios.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Walmart Chile ingresa denuncia por fraude informático tras vulneración de Clave Única de altos ejecutivos",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/empresas/retail/walmart-chile-ingresa-denuncia-por-fraude-informatico-tras-vulneracion",
+        "fecha": "2025-01-07"
+      }
+    ],
+    "verificado": true,
+    "notas": "No se conoce el número de ejecutivos afectados. Es un fraude con credenciales personales usadas contra la empresa, no una intrusión en sus sistemas.",
+    "organismos": [
+      {
+        "nombre": "PDI, Brigada del Cibercrimen",
+        "rol": "Recibió la denuncia",
+        "confirmado": true
+      },
+      {
+        "nombre": "Fiscalía Centro Norte",
+        "rol": "Recibió la denuncia",
+        "confirmado": true
+      },
+      {
+        "nombre": "Servicio de Impuestos Internos (SII)",
+        "rol": "Alertado por la empresa",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "ClaveÚnica de altos ejecutivos",
+        "confirmado": true,
+        "nota": "Según Walmart Chile"
+      },
+      {
+        "dato": "Clave tributaria de altos ejecutivos",
+        "confirmado": true,
+        "nota": "Según Walmart Chile"
+      }
+    ]
+  },
+  {
+    "slug": "defensoria-penal-publica-2024-11-28",
+    "organizacion": "Defensoría Penal Pública",
+    "sector": "Sector público",
+    "fecha": "2024-11-28",
+    "fecha_incidente": null,
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "Defensoría Penal Pública confirma ataque informático a sus redes",
+    "resumen": "La Defensoría Penal Pública informó un ataque informático a sus redes hecho por desconocidos. Activó protocolos para contenerlo y lo denunció ante la PDI.",
+    "detalle": "Según 24horas, el organismo dijo que el ataque fue reciente, sin precisar la fecha, y que evaluaba sus causas e impacto. Indicó que su prioridad era proteger la información sensible de usuarios, funcionarios y colaboradores.\n\nNo se informó el tipo de ataque, los datos afectados ni a los responsables.",
+    "datos_expuestos": "No informados.",
+    "afectados": null,
+    "respuesta": "Activó protocolos de respuesta y contención y denunció ante la PDI.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Defensoría Penal Pública confirma ataque informático “perpetrado por desconocidos”",
+        "medio": "24horas",
+        "url": "https://www.24horas.cl/actualidad/nacional/defensoria-penal-publica-confirma-ataque-informatico",
+        "fecha": "2024-11-28"
+      }
+    ],
+    "verificado": true,
+    "notas": "Un agregador de ransomware estima el ataque para el 27 de noviembre de 2024; no lo visité ni lo cito. No encontré actualizaciones posteriores.",
+    "organismos": [
+      {
+        "nombre": "PDI",
+        "rol": "Recibió la denuncia",
+        "confirmado": true
+      }
+    ],
+    "datos": []
+  },
+  {
+    "slug": "ccu-2024-09-26",
+    "organizacion": "CCU (Compañía Cervecerías Unidas)",
+    "sector": "Industria",
+    "fecha": "2024-09-26",
+    "fecha_incidente": "2024-09-25",
+    "tipo": "acceso_no_autorizado",
+    "estado": "confirmado",
+    "titulo": "CCU informa a la CMF ciberataque con fuga de información en ventas y distribución",
+    "resumen": "CCU informó por hecho esencial un incidente causado por un agente externo que afectó sistemas de venta y distribución y provocó una fuga de información de alcance aún en evaluación.",
+    "detalle": "Según Emol, CCU supo del incidente el miércoles 25 de septiembre de 2024 y lo informó a la CMF. Dijo que lo contuvo rápido, que la operación continuó y que trabajaba en contención, erradicación y recuperación.\n\nLa compañía reconoció una fuga de información cuyo alcance y contenido estaba en evaluación. Dijo no tener antecedentes para proyectar efectos financieros.",
+    "datos_expuestos": "Fuga de información de alcance no precisado.",
+    "afectados": null,
+    "respuesta": "Informó a la CMF, contuvo el incidente, restableció sistemas gradualmente y se comprometió a informar efectos financieros si los hubiera.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "\"Fuga de información\": La empresa CCU fue víctima de un ciberataque a sus áreas de venta y distribución",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2024/09/27/1143836/ccu-sufre-ciberataque.html",
+        "fecha": "2024-09-27"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CCU fue víctima de un \"incidente de ciberseguridad\"",
+        "medio": "Cooperativa",
+        "url": "https://cooperativa.cl/noticias/economia/empresas/grupos-economicos/ccu-fue-victima-de-un-incidente-de-ciberseguridad/2024-09-27/183412.html",
+        "fecha": "2024-09-27"
+      }
+    ],
+    "verificado": true,
+    "notas": "El hecho esencial a la CMF y el formulario 6-K a la SEC son del 26 de septiembre de 2024; no los leí. No se atribuyó a ningún grupo.",
+    "organismos": [
+      {
+        "nombre": "Comisión para el Mercado Financiero (CMF)",
+        "rol": "Recibió el hecho esencial",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Información de las áreas de venta y distribución",
+        "confirmado": true,
+        "nota": "Según CCU; alcance en evaluación"
+      }
+    ]
+  },
+  {
+    "slug": "integramedica-bupa-2024-09-04",
+    "organizacion": "Integramédica (Grupo Bupa Chile)",
+    "sector": "Salud",
+    "fecha": "2024-09-04",
+    "fecha_incidente": null,
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Grupo Bupa se querella por facturas falsas aprobadas con claves robadas de ejecutivos",
+    "resumen": "Integramédica, del Grupo Bupa, se querelló tras el hackeo de la ClaveÚnica y la clave tributaria de dos ejecutivos de compras, con las que se aprobaron en el SII facturas falsas por más de $300 millones.",
+    "detalle": "Según CNN Chile, terceros usaron las credenciales de dos ejecutivos de compras para entrar a la plataforma del SII y aceptar facturas por bienes o servicios nunca prestados.\n\nLa querella, presentada ante el 4° Juzgado de Garantía de Santiago contra quienes resulten responsables, invoca abuso de dispositivos, acceso ilícito, falsificación y uso malicioso de instrumento mercantil. Advierte que las empresas podrían tener que pagar a las de factoring que compraron las facturas.",
+    "datos_expuestos": "Credenciales de ClaveÚnica y clave tributaria de dos ejecutivos.",
+    "afectados": 2,
+    "respuesta": "Presentó una querella criminal.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Grupo Bupa presenta querella por millonario cobro de facturas falsas tras hackeo a sus ejecutivos",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/negocios/grupo-bupa-presenta-querella-por-millonario-cobro-de-facturas-falsas-tras-hackeo-a-su-sistema-informatico_20240904/",
+        "fecha": "2024-09-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Vulneraron claves y emitieron más de $300 millones en facturas: Grupo Bupa se querella tras \"hackeo\"",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2024/09/05/vulneraron-claves-y-emitieron-mas-de-300-millones-en-facturas-grupo-bupa-se-querella-tras-hackeo.shtml",
+        "fecha": "2024-09-05"
+      }
+    ],
+    "verificado": true,
+    "notas": "Según DF (caso Walmart), la querella fue declarada admisible en septiembre de 2024 y no mostraba avances a enero de 2025.",
+    "organismos": [
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella",
+        "confirmado": true
+      },
+      {
+        "nombre": "Servicio de Impuestos Internos (SII)",
+        "rol": "Plataforma donde se aceptaron las facturas falsas",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "ClaveÚnica y clave tributaria de dos ejecutivos",
+        "confirmado": true,
+        "nota": "Según la querella de Integramédica"
+      }
+    ]
+  },
+  {
+    "slug": "bancoestado-2024-09-04",
+    "organizacion": "BancoEstado",
+    "sector": "Banca",
+    "fecha": "2024-09-04",
+    "fecha_incidente": null,
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "BancoEstado denuncia robo de $6.100 millones por manipulación de un sistema informático",
+    "resumen": "BancoEstado se querelló por el robo de unos $6.100 millones. Lo atribuye a un extrabajador coludido con una empresa externa de servicios informáticos, que habrían manipulado un sistema del banco desde 2021.",
+    "detalle": "Según BioBioChile, la contraloría interna del banco detectó en revisiones de rutina la manipulación de uno de sus sistemas informáticos, en curso desde 2021, para obtener beneficios económicos.\n\nLa querella, presentada ante el 7° Juzgado de Garantía de Santiago, incluye delito informático, lavado de activos y asociación criminal para el lavado.",
+    "datos_expuestos": "El banco dice que no se afectaron cuentas, fondos ni datos de clientes.",
+    "afectados": null,
+    "respuesta": "Presentó una querella, aseguró que no hay impacto en clientes y que tiene seguros que cubren el patrimonio.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Al BancoEstado le robaron $6.100 millones: fue un extrabajador confabulado con una empresa informática",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2024/09/04/bancoestado-revela-que-le-robaron-6-100-millones-fue-un-extrabajador-junto-con-empresa-informatica.shtml",
+        "fecha": "2024-09-04"
+      }
+    ],
+    "verificado": true,
+    "notas": "Es un fraude interno con un proveedor de TI, no una brecha de datos. Inclúyelo solo si tu registro admite fraudes informáticos internos.",
+    "organismos": [
+      {
+        "nombre": "7° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella",
+        "confirmado": true
+      }
+    ],
+    "datos": []
+  },
+  {
+    "slug": "itau-2024-07-09",
+    "organizacion": "Banco Itaú Chile",
+    "sector": "Banca",
+    "fecha": "2024-07-09",
+    "fecha_incidente": "2023-12-12",
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Itaú acusa a exejecutiva de enviarse datos de clientes corporativos antes de irse",
+    "resumen": "Itaú se querelló contra una exjefa de Plataforma de Inversiones a la que acusa de enviar a su correo personal planillas con datos de contacto, montos y tasas de clientes corporativos.",
+    "detalle": "Según Chócale, que cita a La Segunda, la exejecutiva habría enviado el 12 de diciembre de 2023 tres archivos Excel a su correo personal. Contenían teléfonos, correos, montos y tipos de operación y tasas de clientes de los segmentos mayorista, institucional y grandes empresas.\n\nEl área de ciberseguridad del banco lo detectó el 3 de enero de 2024 en una revisión preventiva aleatoria. La querella, presentada ante el 4° Juzgado de Garantía de Santiago, la acusa de revelar secretos comerciales a un banco competidor.",
+    "datos_expuestos": "Datos de contacto, montos, tipos de operación y tasas de clientes corporativos.",
+    "afectados": null,
+    "respuesta": "Presentó una querella por revelación de secretos comerciales.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Banco Itaú presentó querella contra ex ejecutiva por revelación de secretos comerciales",
+        "medio": "Chócale",
+        "url": "https://chocale.cl/2024/07/banco-itau-presento-querella-contra-ex-ejecutiva-por-revelacion-de-secretos-comerciales/",
+        "fecha": "2024-07-09"
+      }
+    ],
+    "verificado": true,
+    "notas": "Filtración interna. No se informó el número de clientes. La fuente original es La Segunda.",
+    "organismos": [
+      {
+        "nombre": "4° Juzgado de Garantía de Santiago",
+        "rol": "Recibió la querella",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Teléfonos y correos de clientes corporativos",
+        "confirmado": true,
+        "nota": "Según la querella de Itaú"
+      },
+      {
+        "dato": "Montos, tipos de operación y tasas",
+        "confirmado": true,
+        "nota": "Según la querella de Itaú"
+      }
+    ]
+  },
+  {
+    "slug": "colmena-2024-06-28",
+    "organizacion": "Isapre Colmena",
+    "sector": "Salud",
+    "fecha": "2024-06-28",
+    "fecha_incidente": "2024-06-27",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "Incidente de ciberseguridad deja sin servicios a Isapre Colmena",
+    "resumen": "Isapre Colmena informó a sus afiliados un incidente de ciberseguridad que dejó sin funcionar la emisión de bonos electrónicos, el sitio web, las sucursales y el call center.",
+    "detalle": "Según BioBioChile, Colmena comunicó el incidente y dijo que tomó medidas inmediatas para restablecer la operación. Pidió disculpas y advirtió a los afiliados sobre posibles fraudes por correo.\n\nSegún Emol y otros medios, los servicios se restablecieron gradualmente a comienzos de julio de 2024.",
+    "datos_expuestos": "No se informó exposición de datos. El impacto informado fue la caída de servicios.",
+    "afectados": null,
+    "respuesta": "Tomó medidas de contención y recuperación, informó a sus afiliados y advirtió contra correos fraudulentos.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Isapre Colmena reporta \"incidente de ciberseguridad\" que afectó servicios a usuarios",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2024/06/28/isapre-colmena-reporta-incidente-de-ciberseguridad-que-afecto-servicios-a-usuarios.shtml",
+        "fecha": "2024-06-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Isapre Colmena reporta incidente de ciberseguridad: afectó sitio web, sucursales y call center",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/empresas/salud/isapre-colmena-reporta-ciberataque-afecto-sitio-web-sucursales-y-call",
+        "fecha": "2024-06-28"
+      }
+    ],
+    "verificado": true,
+    "notas": "La fecha del 27 de junio viene de un titular de Chócale; BioBio lo reporta el 28 sin precisar el día. No se informó el tipo de ataque.",
+    "organismos": [],
+    "datos": []
+  },
+  {
+    "slug": "santander-2024-05-14",
+    "organizacion": "Banco Santander Chile",
+    "sector": "Banca",
+    "fecha": "2024-05-14",
+    "fecha_incidente": null,
+    "tipo": "proveedor",
+    "estado": "confirmado",
+    "titulo": "Acceso no autorizado a base de datos de Santander en un proveedor afecta a clientes en Chile",
+    "resumen": "Santander informó un acceso no autorizado a una base de datos alojada en un proveedor externo, con datos de clientes de Chile, España y Uruguay. En febrero de 2026 el SERNAC presentó una demanda colectiva.",
+    "detalle": "Según Emol, el banco informó por hecho esencial a la CMF un acceso no autorizado a su base de clientes. Fuentes del banco dijeron que afectó a los cerca de 4 millones de clientes en Chile, además de empleados y algunos exempleados. El banco afirmó que no se filtraron credenciales, claves ni información de transacciones. Según DF, la CMF dijo que el incidente se le informó el 10 de mayo de 2024.\n\nEl SERNAC ofició al banco en mayo de 2024 y en junio de 2025 abrió un Procedimiento Voluntario Colectivo. Según Chócale, el procedimiento fracasó porque el banco ofreció compensar solo a quienes habían reclamado.\n\nEl 19 de febrero de 2026 el SERNAC demandó colectivamente al banco ante el 3er Juzgado Civil de Santiago (rol C-2541-2026). Santander dijo que los hechos y los fundamentos de la demanda son incorrectos y que se defenderá.",
+    "datos_expuestos": "Datos de la ficha de clientes, según fuentes del banco. No se filtraron claves, credenciales, números de tarjeta ni transacciones.",
+    "afectados": 4000000,
+    "respuesta": "Informó a la CMF y al SERNAC, aseguró que los fondos y la operación no se vieron afectados, ofreció compensar solo a reclamantes y rechaza la demanda colectiva.",
+    "fuentes": [
+      {
+        "tipo": "regulador",
+        "titulo": "Juicio: SERNAC - BANCO SANTANDER (datos personales)",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/portal/604/w3-article-88460.html",
+        "fecha": "2026-02-19"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Ciberataque: Filtración de datos de Santander afectó a los cerca de 4 millones de clientes en Chile",
+        "medio": "Emol",
+        "url": "https://www.emol.com/noticias/Economia/2024/05/14/1130719/ciberataque-filtracion-santander-clientes-chile.html",
+        "fecha": "2024-05-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CMF asegura que incidente fue informado el 10 de mayo e instruye entregar detalles",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/mercados/banca-fintech/cmf-instruye-a-banco-santander-reportar-detalles-de-incidente-de",
+        "fecha": "2024-05-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "SERNAC no logra acuerdo con Santander y presenta demanda colectiva por filtración de datos en 2024",
+        "medio": "Chócale",
+        "url": "https://chocale.cl/2026/03/sernac-no-logra-acuerdo-con-santander-y-presenta-demanda-colectiva-por-filtracion-de-datos-en-2024/",
+        "fecha": "2026-03-23"
+      }
+    ],
+    "verificado": true,
+    "notas": "Los 4 millones vienen de fuentes no identificadas citadas por Emol, no de una cifra oficial. La nota de DF no la leí completa. Si prefieres registrar la demanda de 2026 como entrada aparte, usa el slug santander-2026-02-19.",
+    "organismos": [
+      {
+        "nombre": "Comisión para el Mercado Financiero (CMF)",
+        "rol": "Recibió el hecho esencial e instruyó entregar detalles",
+        "confirmado": true
+      },
+      {
+        "nombre": "SERNAC",
+        "rol": "Procedimiento voluntario colectivo fracasado y demanda colectiva (rol C-2541-2026)",
+        "confirmado": true
+      },
+      {
+        "nombre": "3er Juzgado Civil de Santiago",
+        "rol": "Tramita la demanda colectiva",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Datos de la ficha de clientes",
+        "confirmado": true,
+        "nota": "Según el banco"
+      },
+      {
+        "dato": "Cerca de 4 millones de clientes",
+        "confirmado": false,
+        "nota": "Cifra de fuentes del banco citadas por Emol"
+      }
+    ]
+  },
+  {
+    "slug": "zapping-2024-03-14",
+    "organizacion": "Zapping",
+    "sector": "Telecomunicaciones",
+    "fecha": "2024-03-14",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "desmentido",
+    "titulo": "Zapping niega filtración de datos de pago de más de 100 mil usuarios",
+    "resumen": "Cybernews reportó una base de datos expuesta con información de unos 100 mil usuarios de Zapping. La empresa negó que Chile y Brasil se vieran afectados y negó la filtración de datos sensibles de tarjetas.",
+    "detalle": "Según El Dínamo, Cybernews atribuyó la exposición a un error de configuración de los servidores. Habría expuesto nombres, correos, direcciones IP y datos parciales de tarjetas, como cuatro dígitos y el nombre del titular.\n\nZapping negó la filtración de datos sensibles de tarjetas en Chile, Perú y Brasil. Reconoció que durante su lanzamiento en Perú quedaron expuestos durante tres días de enero intentos de registro, sin datos sensibles. Conadecus anunció que estudiaba acciones legales.",
+    "datos_expuestos": "Según Cybernews: nombres, correos, IP y datos parciales de pago. La empresa solo reconoce datos de intentos de registro en Perú.",
+    "afectados": null,
+    "respuesta": "Negó la afectación en Chile y Brasil y la filtración de datos de tarjetas, y explicó el incidente acotado de Perú.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Zapping TV descarta filtración de datos bancarios de más de 100.000 clientes",
+        "medio": "El Dínamo",
+        "url": "https://www.eldinamo.cl/entretencion/2024/03/14/zapping-tv-descarta-filtracion-de-datos-bancarios-de-mas-de-100-000-clientes/",
+        "fecha": "2024-03-14"
+      }
+    ],
+    "verificado": true,
+    "notas": "Desmentido parcial: reconoce una exposición menor en Perú. Las cifras están en disputa; otra fuente dice que la empresa habló de no más de 3.000 personas.",
+    "organismos": [
+      {
+        "nombre": "Conadecus",
+        "rol": "Anunció que estudiaba acciones legales",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Nombres y correos",
+        "confirmado": false,
+        "nota": "Según Cybernews; la empresa lo niega"
+      },
+      {
+        "dato": "Direcciones IP",
+        "confirmado": false,
+        "nota": "Según Cybernews; la empresa lo niega"
+      },
+      {
+        "dato": "Datos parciales de tarjetas",
+        "confirmado": false,
+        "nota": "Según Cybernews; la empresa lo niega"
+      }
+    ]
+  }
+]

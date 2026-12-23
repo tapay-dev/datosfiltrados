@@ -1,0 +1,7 @@
+/target
+/datos/*.db*
+# Respuestas crudas de la búsqueda mensual: traen rutas y datos de la máquina que la corrió.
+*.respuesta.txt
+/.playwright-mcp
+# Configuración local: el comando del agente de búsqueda.
+/jobs/buscador.local

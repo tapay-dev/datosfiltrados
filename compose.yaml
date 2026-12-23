@@ -1,0 +1,16 @@
+# datosfiltrados.cl con Docker Compose:  docker compose up -d --build
+# Escucha solo en 127.0.0.1: el proxy del servidor (nginx, Caddy…) pone el HTTPS delante.
+services:
+  web:
+    build: .
+    image: datosfiltrados
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8787:8787"
+    environment:
+      SITIO_URL: https://datosfiltrados.cl
+    volumes:
+      - datos:/app/datos
+
+volumes:
+  datos:

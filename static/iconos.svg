@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Íconos propios de datosfiltrados.cl: trazo 1.75, viewBox 24, sin relleno. -->
+  <symbol id="investiga" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/><path d="M8 10.5h5"/>
+  </symbol>
+  <symbol id="fiscaliza" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 4h6v3H9z"/><path d="M9 5.5H6v15h12v-15h-3"/><path d="m9 13 2 2 4-4"/>
+  </symbol>
+  <symbol id="reporta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3v10"/><path d="m8 9 4 4 4-4"/><path d="M3.5 14.5 6 19h12l2.5-4.5"/><path d="M3.5 14.5h5l1 2h5l1-2h5"/>
+  </symbol>
+  <symbol id="apoya" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6z"/><path d="M12 8v8M8 12h8"/>
+  </symbol>
+  <symbol id="sanciona" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m13.5 4.5 6 6"/><path d="m11 7 6 6"/><path d="m12.2 5.8 4 4-4.4 4.4-4-4z"/><path d="m9.8 12.2-6.3 6.3"/><path d="M13 20h8"/>
+  </symbol>
+  <symbol id="buscar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>
+  </symbol>
+  <symbol id="filtros" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 7h9"/><path d="M17 7h3"/><circle cx="15" cy="7" r="2"/><path d="M4 17h3"/><path d="M11 17h9"/><circle cx="9" cy="17" r="2"/>
+  </symbol>
+  <symbol id="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 12h15"/><path d="m13 6 6 6-6 6"/>
+  </symbol>
+  <symbol id="corazon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z"/>
+  </symbol>
+</svg>

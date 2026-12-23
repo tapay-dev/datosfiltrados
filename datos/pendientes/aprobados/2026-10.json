@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "principal-agf-2026-10-15",
+    "organizacion": "Principal Asset Management Administradora General de Fondos",
+    "sector": "Fondos de inversión",
+    "fecha": "2026-10-15",
+    "fecha_incidente": null,
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "CMF multa a Principal AGF por dejar cartolas de clientes accesibles en internet",
+    "resumen": "La CMF aplicó una multa de UF 200 a la administradora de fondos de Principal por dos infracciones, una de ellas haber dejado accesibles en internet 46 cartolas de 44 partícipes de dos fondos. Según la CMF, citada por Diario Financiero, 29 de esos documentos fueron accedidos por personas no identificadas.",
+    "detalle": "La sanción consta en la Resolución Exenta N° 10.995 de la CMF, del 2 de octubre de 2026, y se dio a conocer el 15 de octubre, según CNN Chile y Diario Financiero.\n\nDe acuerdo con esos medios, las cartolas correspondían a movimientos de octubre de 2023 de los fondos Principal Real Estate USA y Principal Digital Real Estate USA. Quedaron expuestas por una carga inadecuada de archivos al sitio web de la administradora, realizada entre el 21 y el 29 de noviembre de 2023.\n\nCNN Chile informa que los documentos estuvieron accesibles hasta el 7 de mayo de 2025. Según ese medio, la administradora se enteró por el reclamo de un cliente y los retiró el mismo día. La CMF, citada por Diario Financiero, señala que 29 cartolas, asociadas a 28 clientes, fueron accedidas y que se desconoce la identidad de quienes lo hicieron.\n\nLa multa también cubre una segunda infracción, ajena a la exposición de datos: la comercialización de cuotas de un fondo extranjero no inscrito en la CMF, que la propia administradora autodenunció, según CNN Chile. El regulador consideró que los incumplimientos se originaron en defectos operacionales corregidos después y de impacto acotado. En contra pesaron la duración de la exposición y una sanción previa de 2023.",
+    "datos_expuestos": "Cartolas de movimientos de partícipes de dos fondos. Según Diario Financiero, incluirían nombre, RUT, dirección, plan de asesoría y saldos.",
+    "afectados": 44,
+    "respuesta": "Principal dijo a Diario Financiero que se trata de «situaciones puntuales» detectadas por la propia administradora e informadas de manera oportuna a la autoridad, y que adoptó medidas desde el primer momento. En sus descargos, según CNN Chile, las calificó como defectos operacionales aislados y ya corregidos, sin dolo ni beneficio económico.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "CMF multa a AGF de Principal por deficiencias en manejo de información de clientes y en la oferta de valores extranjeros",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/mercados/fondos-de-inversion/cmf-multa-a-agf-de-principal-por-deficiencias-en-manejo-de-informacion-de",
+        "fecha": "2026-10-15"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CMF multa con UF 200 a Principal AGF por filtración de cartolas de clientes y venta de fondo extranjero no inscrito",
+        "medio": "CNN Chile",
+        "url": "https://www.cnnchile.com/negocios/cmf-multa-principal-agf-cartolas-clientes-fondo-extranjero-no-inscrito/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "CMF sanciona a Principal Asset Management AGF por deficiencias en manejo de información de clientes y en la oferta de valores extranjeros",
+        "medio": "Diario Estrategia",
+        "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6054304/cmf-sanciona-principal-asset-management-agf-deficiencias-manejo-informacion-clientes-oferta-valores-extranjeros",
+        "fecha": "2026-10-16"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "CMF",
+        "rol": "Sancionó a la administradora con una multa de UF 200 (Resolución Exenta N° 10.995)",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Cartolas de movimientos en fondos",
+        "confirmado": true,
+        "nota": "Consta en la resolución de la CMF, según la citan CNN Chile y Diario Financiero"
+      },
+      {
+        "dato": "Nombre",
+        "confirmado": false,
+        "nota": "Lo señala Diario Financiero en condicional"
+      },
+      {
+        "dato": "RUT",
+        "confirmado": false,
+        "nota": "Lo señala Diario Financiero en condicional"
+      },
+      {
+        "dato": "Dirección",
+        "confirmado": false,
+        "nota": "Lo señala Diario Financiero en condicional"
+      },
+      {
+        "dato": "Plan de asesoría",
+        "confirmado": false,
+        "nota": "Lo señala Diario Financiero en condicional"
+      },
+      {
+        "dato": "Saldos",
+        "confirmado": false,
+        "nota": "Lo señala Diario Financiero en condicional"
+      }
+    ],
+    "notas": "No encontré la resolución ni un comunicado en cmfchile.cl: todo lo atribuido a la CMF viene de la prensa. Conviene ubicar la Resolución 10.995 y agregarla como primera fuente. Es una exposición por error operativo, no un ataque. Cifras: 46 cartolas de 44 partícipes expuestas; 29 cartolas de 28 clientes accedidas. En afectados puse 44 (expuestos). No hay un día único del incidente: la exposición comenzó con la carga del 21 al 29 de noviembre de 2023. Discrepancia: Principal afirma que detectó los hechos por sí misma, pero CNN Chile dice que supo de las cartolas por un reclamo; la autodenuncia documentada es solo la del fondo extranjero. CNN Chile fecha el nuevo protocolo de carga web el 7 de abril de 2025, antes del retiro de los documentos (7 de mayo de 2025); hay que contrastarlo con la resolución."
+  },
+  {
+    "actualiza": true,
+    "slug": "huatacondo-2026-10-29",
+    "fecha": "2026-10-23",
+    "novedad": "Diario Financiero fue el primero en informar el caso, el 23 de octubre de 2026, a partir de la bitácora del Coordinador Eléctrico Nacional, que consigna como causa «ciberataque a las instalaciones de Huatacondo». Según pv magazine, Patricio Leyton, director de ciberseguridad del Coordinador, dijo a T13 que el organismo activó su protocolo de desconexión tras recibir información de la empresa afectada.\n\nEn uno de los oficios del 11 de noviembre, el diputado Cristián Araya pide al Ministerio de Seguridad Pública que la ANCI informe sobre el caso y verifique si se cumplieron las obligaciones de notificación. Al 16 de noviembre no constaban respuestas, según pv magazine.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Coordinador Eléctrico registró ciberataque en planta solar Huatacondo",
+        "medio": "Diario Financiero",
+        "url": "https://www.df.cl/senal-df/datos-de-sobremesa/coordinador-electrico-registro-ciberataque-en-planta-solar-huatacondo",
+        "fecha": "2026-10-23"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "La planta solar Huatacondo y su BESS llevan dos meses fuera de servicio en Chile tras un ciberataque reportado",
+        "medio": "pv magazine Latinoamérica",
+        "url": "https://www.pv-magazine-latam.com/2026/10/28/la-planta-solar-huatacondo-y-su-bess-llevan-dos-meses-fuera-de-servicio-en-chile-tras-un-ciberataque-reportado/",
+        "fecha": "2026-10-28"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "La planta solar Huatacondo sigue desconectada en Chile y el Congreso pide explicaciones sobre el ciberataque",
+        "medio": "pv magazine Latinoamérica",
+        "url": "https://www.pv-magazine-latam.com/2026/11/16/la-planta-solar-huatacondo-sigue-desconectada-en-chile-y-el-congreso-pide-explicaciones-sobre-el-ciberataque/",
+        "fecha": "2026-11-16"
+      }
+    ],
+    "notas": "Fusión revisada a mano el 2026-12-23. Se adelanta la fecha al 23 de octubre (primera nota, de DF) y se mantiene el slug. No se leyeron los registros del Coordinador ni los oficios, solo la prensa que los cita."
+  }
+]

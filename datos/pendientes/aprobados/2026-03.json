@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "pdi-2026-03-05",
+    "organizacion": "Policía de Investigaciones de Chile (PDI)",
+    "sector": "Sector público",
+    "fecha": "2026-03-05",
+    "fecha_incidente": "2025-10-07",
+    "tipo": "filtracion",
+    "estado": "confirmado",
+    "titulo": "Exoficiales de la PDI, detenidos por vender datos de un sistema policial a narcotraficantes",
+    "resumen": "Un subcomisario habría consultado el sistema BRAIN de la PDI para informar a una banda de tráfico de ketamina sobre órdenes de detención, a cambio de pagos, según El Mostrador. En julio de 2026, él y un comisario en retiro fueron condenados en Arica.",
+    "detalle": "Según publicó El Mostrador el 5 de marzo de 2026, un subcomisario de una brigada de robos de Santiago entró al sistema informático BRAIN el 7 de octubre de 2025 y revisó si había órdenes de detención vigentes contra dos líderes de una banda investigada por tráfico de ketamina. El medio describe BRAIN como un sistema que reúne antecedentes de Interpol, del Registro Civil y órdenes de detención.\n\nSegún el mismo medio, el contacto con la banda era un comisario en retiro que cobraba un mínimo de 300 mil pesos por revisar los antecedentes de una persona. El subcomisario habría recibido depósitos por 2,2 millones de pesos. La causa la lleva la Fiscalía Regional de Arica y Parinacota.\n\nEl subcomisario fue detenido el 21 de enero de 2026 y dado de baja el 26 de enero. El comisario en retiro fue detenido el 12 de febrero.\n\nEl Mostrador informó en agosto de 2026 que el Juzgado de Garantía de Arica condenó a ambos en procedimientos abreviados. El subcomisario fue condenado, entre otros delitos, por asociación criminal, cohecho y revelación de secreto, con penas que suman casi cinco años. El comisario en retiro fue condenado por asociación criminal, cohecho activo y tenencia ilegal de arma de fuego, con poco más de cuatro años en total.",
+    "datos_expuestos": "Órdenes de detención vigentes contra dos líderes de la banda y antecedentes policiales sobre ellos, según El Mostrador. No se informó de una extracción masiva de datos.",
+    "afectados": null,
+    "respuesta": "El jefe de Asuntos Públicos de la PDI dijo a El Mostrador que la detención del subcomisario se originó en una denuncia de la propia institución al Ministerio Público y que fue desvinculado a los pocos días. Afirmó que la PDI tiene «una política de transparencia absoluta» ante hechos que puedan ser delito.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Se extiende la metástasis: PDI detiene a exdetectives por vender datos a narcos",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/unidad-de-investigacion/2026/03/05/se-extiende-la-metastasis-pdi-detiene-a-exdetectives-por-vender-datos-a-narcos/",
+        "fecha": "2026-03-05"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Dos exoficiales de la PDI condenados por vender datos a narcos",
+        "medio": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/opinion/columnas/2026/08/03/corrupcion-policial-dos-exoficiales-de-la-pdi-condenados-por-vender-datos-a-narcos/",
+        "fecha": "2026-08-03"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "PDI, Departamento V de Asuntos Internos",
+        "rol": "Detuvo al subcomisario; la PDI dice que denunció el caso al Ministerio Público",
+        "confirmado": true
+      },
+      {
+        "nombre": "Fiscalía Regional de Arica y Parinacota",
+        "rol": "Investigó el caso y acusó a los exoficiales",
+        "confirmado": true
+      },
+      {
+        "nombre": "Juzgado de Garantía de Arica",
+        "rol": "Condenó a los dos exoficiales en procedimiento abreviado",
+        "confirmado": true
+      },
+      {
+        "nombre": "Ministerio de Seguridad Pública",
+        "rol": "Querellante en la causa",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Órdenes de detención vigentes",
+        "confirmado": false,
+        "nota": "Según El Mostrador, que lo atribuye a la investigación de la Fiscalía; se refiere a dos líderes de la banda"
+      },
+      {
+        "dato": "Antecedentes policiales",
+        "confirmado": false,
+        "nota": "Según El Mostrador, el subcomisario revisó los antecedentes que la PDI tenía sobre esas dos personas"
+      }
+    ],
+    "notas": "DECIDIR SI CORRESPONDE: es un abuso de acceso interno y venta de información reservada, no un ciberataque. Se incluye por analogía con otros casos internos del registro (Itaú, BCI, Sodimac). FECHA: se usa la primera nota encontrada (5 de marzo); las detenciones son de enero y febrero y no se descarta una publicación anterior. SENTENCIA: el acta del Juzgado de Garantía de Arica que publicó El Mostrador (RIT O-2484-2025, audiencia del 21 de julio de 2026) consigna el procedimiento abreviado, las penas ofrecidas y «sentencia ejecutoriada»; de ahí sale también que el Ministerio de Seguridad Pública es querellante. No se enlaza porque muestra RUT y domicilios. El Mostrador situó la sentencia en «la semana pasada» respecto del 3 de agosto, y su nota del 25 de noviembre menciona tanto febrero como julio. El acta no describe las consultas a BRAIN. En noviembre de 2026 se informó de otra querella contra el exsubcomisario, por hechos distintos. DESCARTADOS DE MARZO DE 2026 por falta de confirmación de la organización o de un medio serio: SEIT y Pacific Reps (grupo Bashe; solo un blog especializado, que dice no haber recibido respuesta de SEIT); Corporación Colina (grupo The Gentlemen; solo rastreadores de ransomware); Noi Hotels, Universidad Católica de Temuco, Universidad de La Serena, Servicio Civil y plataforma de Ley del Lobby (solo el boletín MeFiltraron). También quedó fuera la filial en Quilicura de una multinacional francesa, cifrada el 29 de marzo: BioBioChile lo publicó el 18 de agosto y no identifica con claridad a la empresa. GORE ARAUCANÍA: no se encontraron novedades importantes posteriores a marzo. LÍMITES: las búsquedas en Reddit no devolvieron hilos y no se revisó directamente el listado de hechos esenciales de la CMF."
+  }
+]

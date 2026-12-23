@@ -1,0 +1,11 @@
+target
+.git
+.impeccable
+.playwright-mcp
+datos
+docs
+jobs
+scripts
+*.md
+Dockerfile
+compose.yaml

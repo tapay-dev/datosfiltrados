@@ -1,0 +1,279 @@
+{% extends "base.html" %}
+
+
+{% block pagina %}p-leyes{% endblock %}
+
+{% block contenido %}
+<article class="guia">
+  <header class="encabezado">
+  <h1 class="titular">Leyes y normas sobre brechas de datos en Chile</h1>
+  <p class="bajada">Quién fiscaliza, quién sanciona, cuánto son las multas, qué plazos hay para reportar y qué puedes hacer si tus datos quedaron expuestos.</p>
+  </header>
+
+  <p class="recuadro"><span class="rotulo">Lo más importante</span>Hoy en Chile <strong>no existe una autoridad que multe por proteger mal los datos personales</strong>. Eso cambia el <strong>15 de octubre de 2027</strong>, cuando empiece a regir la Ley 21.719 y funcione la Agencia de Protección de Datos Personales. Mientras tanto actúan la ANCI (ciberseguridad), la CMF (sector financiero), el SERNAC (consumidores) y los tribunales.</p>
+
+
+  <section class="destacado" id="plazos" aria-labelledby="titulo-plazos">
+    <h2 id="titulo-plazos">Cuándo deben reportar las empresas y qué deben informar</h2>
+
+    <h3>Línea de tiempo de un incidente (servicios esenciales, Ley 21.663)</h3>
+    <div class="riel" aria-hidden="true">
+      <div class="hito-r borde arriba" style="--x: 0%; --t: 0"><span><b>Hora 0</b>La empresa lo sabe</span></div>
+      <div class="hito-r abajo" style="--x: 12.0%; --t: 0.120"><span><b>15 min</b>Bolsas · CMF</span></div>
+      <div class="hito-r arriba" style="--x: 20.4%; --t: 0.204"><span><b>30 min</b>Bancos y seguros · CMF</span></div>
+      <div class="hito-r abajo" style="--x: 37.2%; --t: 0.372"><span><b>2 horas</b>Fondos y corredoras · CMF</span></div>
+      <div class="hito-r arriba anci" style="--x: 42.1%; --t: 0.421"><span><b>3 horas</b>Alerta temprana · ANCI</span></div>
+      <div class="hito-r abajo" style="--x: 67.2%; --t: 0.672"><span><b>24 horas</b>Actualización · vitales</span></div>
+      <div class="hito-r arriba" style="--x: 80.5%; --t: 0.805"><span><b>72 horas</b>Actualización</span></div>
+      <div class="hito-r abajo" style="--x: 90.8%; --t: 0.908"><span><b>7 días</b>Plan de acción</span></div>
+      <div class="hito-r arriba fin" style="--x: 100%; --t: 1"><span><b>15 días</b>Informe final · ANCI</span></div>
+      <span class="reloj"></span>
+    </div>
+    <p class="riel-nota">Escala de tiempo real (logarítmica): cada marca está donde cae su plazo entre la hora cero y los 15 días.</p>
+    <ol class="linea-tiempo">
+      <li><span class="hito">Hora 0</span><span>La empresa conoce el incidente.</span></li>
+      <li><span class="hito">30 minutos</span><span>Bancos y aseguradoras reportan a la CMF (15 minutos las bolsas; 2 horas las administradoras de fondos y corredoras).</span></li>
+      <li><span class="hito">3 horas</span><span>Alerta temprana al CSIRT Nacional de la ANCI.</span></li>
+      <li><span class="hito">24 o 72 horas</span><span>Actualización con evaluación inicial, gravedad e indicadores de compromiso: 24 horas si es un operador de importancia vital con su servicio afectado, 72 horas en los demás casos.</span></li>
+      <li><span class="hito">7 días</span><span>Plan de acción, si es operador de importancia vital.</span></li>
+      <li><span class="hito">15 días</span><span>Informe final a la ANCI, o un informe de situación si el incidente sigue en curso.</span></li>
+      <li><span class="hito">De inmediato</span><span>Si la empresa cotiza en bolsa y el incidente es relevante para los inversionistas, lo informa como hecho esencial a la CMF. Ese documento es público.</span></li>
+    </ol>
+
+    <h3>¿Están obligadas a decir qué información se filtró?</h3>
+    <div class="tabla">
+      <table>
+        <thead><tr><th>Régimen</th><th>A quién reporta</th><th>Plazo</th><th>¿Debe precisar qué datos se filtraron?</th><th>¿Debe avisar a las personas afectadas?</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>ANCI</strong> (servicios esenciales)<br><span class="norma">Ley 21.663, art. 9</span></td>
+            <td>CSIRT Nacional</td>
+            <td>3 h · 24/72 h · 15 días</td>
+            <td><strong class="respuesta">Solo a la ANCI</strong> Debe describir el incidente, su gravedad y su impacto, incluido si afecta sistemas con datos personales. El reporte no debe incluir los datos personales mismos, y la ANCI lo mantiene en reserva.</td>
+            <td><strong class="respuesta">Solo si la ANCI lo pide</strong> Los operadores de importancia vital deben avisar a los potencialmente afectados cuando la ANCI lo requiera (art. 8 letra g).</td>
+          </tr>
+          <tr>
+            <td><strong>CMF</strong> (bancos)<br><span class="norma">RAN 20-8</span></td>
+            <td>CMF</td>
+            <td>30 minutos y reporte de cierre</td>
+            <td><strong class="respuesta">Solo a la CMF</strong> Debe reportar el incidente, incluidas las fugas de información de clientes. La CMF puede pedir informes forenses.</td>
+            <td><strong class="respuesta">Sin plazo fijo</strong> Si se afecta el servicio o el hecho se hace público, debe informar oportunamente a sus clientes y mantenerlos al tanto.</td>
+          </tr>
+          <tr>
+            <td><strong>Hecho esencial</strong> (empresas que cotizan)<br><span class="norma">Ley 18.045, art. 10</span></td>
+            <td>CMF y el mercado</td>
+            <td>De inmediato</td>
+            <td><strong class="respuesta">No expresamente</strong> Debe informar el hecho. En la práctica, las empresas suelen decir si hubo o no datos personales afectados.</td>
+            <td><strong class="respuesta">No</strong> El hecho esencial es público, pero no es un aviso a cada persona.</td>
+          </tr>
+          <tr>
+            <td><strong>SUBTEL</strong> (telecomunicaciones)<br><span class="norma">Res. Ex. 1.318/2020</span></td>
+            <td>SUBTEL</td>
+            <td>Reportes inicial, intermedios y final «oportunos», sin plazo en horas</td>
+            <td><strong class="respuesta">Solo a SUBTEL</strong></td>
+            <td><strong class="respuesta">No lo exige</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Ley de datos personales hoy</strong><br><span class="norma">Ley 19.628</span></td>
+            <td>Nadie</td>
+            <td>No hay obligación de reportar</td>
+            <td><strong class="respuesta">No</strong> Pero si tú se lo pides, debe decirte en 2 días hábiles qué datos tuyos tiene, de dónde vienen y a quién se los entrega.</td>
+            <td><strong class="respuesta">No</strong></td>
+          </tr>
+          <tr class="fila-2027">
+            <td><strong>Ley de datos personales desde el 15 oct. 2027</strong><br><span class="norma">Ley 21.719, art. 14 sexies</span></td>
+            <td>Agencia de Protección de Datos Personales</td>
+            <td>«Sin dilaciones indebidas», sin plazo en horas</td>
+            <td><strong class="respuesta respuesta-si">Sí</strong> Debe registrar cada brecha: qué pasó, qué categorías de datos se afectaron, cuántas personas aproximadamente, qué efectos tuvo y qué medidas tomó.</td>
+            <td><strong class="respuesta respuesta-si">Sí, en ciertos casos</strong> Es obligatorio si se filtraron <strong>datos sensibles</strong> (como salud), <strong>datos de menores de 14 años</strong> o <strong>datos económicos, financieros, bancarios o comerciales</strong>. El aviso, en lenguaje claro, debe decir qué datos se afectaron, sus posibles consecuencias y las medidas adoptadas. Si no se puede avisar a cada uno, se publica en un medio de alcance nacional.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="recuadro"><span class="rotulo">En resumen</span>Hoy las empresas reportan a las autoridades, pero <strong>ninguna ley las obliga a contarte qué datos tuyos se filtraron</strong>, salvo que la ANCI lo ordene. Desde el <strong>15 de octubre de 2027</strong> estarán obligadas a avisarte directamente cuando se filtren datos de salud, de niños o financieros, y omitir ese aviso será una infracción grave, o gravísima si es deliberado.</p>
+  </section>
+
+  <ol class="indice">
+    <li><a href="#plazos">Cuándo deben reportar y qué deben informar</a></li>
+    <li><a href="#resumen">Quién hace qué</a></li>
+    <li><a href="#anci">Ciberseguridad: la ANCI (Ley 21.663)</a></li>
+    <li><a href="#hoy">Datos personales hoy (Ley 19.628)</a></li>
+    <li><a href="#2027">Datos personales desde octubre de 2027 (Ley 21.719)</a></li>
+    <li><a href="#sernac">Consumidores: el SERNAC</a></li>
+    <li><a href="#cmf">Bancos, seguros y empresas que cotizan: la CMF</a></li>
+    <li><a href="#otros">Salud, telecomunicaciones y organismos públicos</a></li>
+    <li><a href="#penal">Delitos informáticos (Ley 21.459)</a></li>
+    <li><a href="#que-hacer">Qué puedes hacer si tus datos se filtraron</a></li>
+    <li><a href="#valores">Valores de referencia</a></li>
+    <li><a href="#dudas">Lo que aún no está claro</a></li>
+  </ol>
+
+  <h2 id="resumen">Quién hace qué</h2>
+  <div class="tabla">
+    <table>
+      <thead><tr><th>Quién</th><th>A quién fiscaliza</th><th>Qué exige</th><th>Sanción máxima</th><th>Desde</th></tr></thead>
+      <tbody>
+        <tr><td><span class="quien">{% if let Some(l) = self.logo("anci") %}<span class="logo-org logo-organismo"><img src="{{ l }}" alt="" loading="lazy" decoding="async"></span>{% else %}<span class="sello" aria-hidden="true">ANCI</span>{% endif %}Agencia Nacional de Ciberseguridad (ANCI)</span><span class="funciones"><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#reporta"></use></svg>Recibe reportes</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#fiscaliza"></use></svg>Fiscaliza</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#sanciona"></use></svg>Sanciona</span></span></td><td>Servicios esenciales y operadores de importancia vital</td><td>Reportar incidentes en 3 horas; medidas de seguridad</td><td>40.000 UTM (≈ $2.912 millones)</td><td>Marzo 2025</td></tr>
+        <tr><td><span class="quien"><span class="sello" aria-hidden="true">APDP</span>Agencia de Protección de Datos Personales</span><span class="funciones"><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#reporta"></use></svg>Recibe reportes</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#fiscaliza"></use></svg>Fiscaliza</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#sanciona"></use></svg>Sanciona</span></span></td><td>Toda organización, pública o privada, que trate datos personales</td><td>Seguridad de los datos y aviso de brechas a la Agencia y a los afectados</td><td>20.000 UTM; más si reincide</td><td>15 oct. 2027</td></tr>
+        <tr><td><span class="quien"><span class="sello" aria-hidden="true">JC</span>Juez civil</span><span class="funciones"><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#sanciona"></use></svg>Sanciona</span></span></td><td>Quien guarda datos personales</td><td>Responder a tus solicitudes sobre tus datos; indemnizar daños</td><td>50 UTM, más indemnización</td><td>Hoy, hasta oct. 2027</td></tr>
+        <tr><td><span class="quien">{% if let Some(l) = self.logo("sernac") %}<span class="logo-org logo-organismo"><img src="{{ l }}" alt="" loading="lazy" decoding="async"></span>{% else %}<span class="sello largo" aria-hidden="true">SERNAC</span>{% endif %}SERNAC y tribunales</span><span class="funciones"><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#fiscaliza"></use></svg>Fiscaliza</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#sanciona"></use></svg>Sanciona</span></span></td><td>Empresas que venden a consumidores</td><td>Seguridad y protección de los datos del consumidor</td><td>300 UTM por infracción; en casos colectivos, hasta 45.000 UTA</td><td>Hoy</td></tr>
+        <tr><td><span class="quien">{% if let Some(l) = self.logo("cmf") %}<span class="logo-org logo-organismo"><img src="{{ l }}" alt="" loading="lazy" decoding="async"></span>{% else %}<span class="sello" aria-hidden="true">CMF</span>{% endif %}Comisión para el Mercado Financiero (CMF)</span><span class="funciones"><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#reporta"></use></svg>Recibe reportes</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#fiscaliza"></use></svg>Fiscaliza</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#sanciona"></use></svg>Sanciona</span></span></td><td>Bancos, seguros, fondos, corredoras, emisores de tarjetas</td><td>Reportar incidentes en 15 minutos a 2 horas; gestión de ciberseguridad</td><td>100.000 UF (≈ $4.161 millones)</td><td>Hoy</td></tr>
+        <tr><td><span class="quien">{% if let Some(l) = self.logo("ministerio-publico") %}<span class="logo-org logo-organismo"><img src="{{ l }}" alt="" loading="lazy" decoding="async"></span>{% else %}<span class="sello" aria-hidden="true">MP</span>{% endif %}Fiscalía y tribunales penales</span><span class="funciones"><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#investiga"></use></svg>Investiga</span><span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#sanciona"></use></svg>Sanciona</span></span></td><td>A quienes atacan</td><td>Delitos informáticos</td><td>Cárcel y multas</td><td>2022</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="norma">Los montos en pesos son referenciales, con la UTM de diciembre de 2026 y la UF del 22 de diciembre de 2026. Ver <a href="#valores">valores de referencia</a>.</p>
+
+  <h2 id="anci">Ciberseguridad: la ANCI (Ley 21.663)</h2>
+  <h3>A quién obliga</h3>
+  <p>A los <strong>prestadores de servicios esenciales</strong>: los organismos del Estado y los privados de energía, combustibles, agua, telecomunicaciones, infraestructura digital y servicios de TI para terceros, transporte, banca y medios de pago, seguridad social, servicios postales, salud (hospitales, clínicas, centros médicos) y farmacéuticas.</p>
+  <p>Entre ellos, la ANCI califica a los <strong>operadores de importancia vital</strong>, que tienen más obligaciones: un sistema de gestión de seguridad, planes de continuidad, capacitación y un delegado de ciberseguridad. Hasta julio de 2026 la ANCI había calificado a <strong>1.154</strong> operadores.</p>
+
+  <h3>Plazos para reportar un incidente al CSIRT Nacional</h3>
+  <div class="tabla">
+    <table>
+      <thead><tr><th>Paso</th><th>Plazo máximo</th></tr></thead>
+      <tbody>
+        <tr><td>Alerta temprana</td><td><strong>3 horas</strong> desde que se conoce el incidente</td></tr>
+        <tr><td>Actualización con evaluación, gravedad e indicadores</td><td>72 horas; <strong>24 horas</strong> si es un operador de importancia vital con su servicio afectado</td></tr>
+        <tr><td>Informe final</td><td>15 días corridos desde la alerta</td></tr>
+        <tr><td>Plan de acción (operadores de importancia vital)</td><td>7 días corridos</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Se reporta todo incidente con <strong>efecto significativo</strong>: el que puede interrumpir un servicio esencial, afectar la salud o integridad de las personas, <strong>o afectar sistemas con datos personales</strong>. Si la ANCI lo pide, el operador debe avisar a las personas potencialmente afectadas.</p>
+
+  <h3>Multas</h3>
+  <div class="tabla">
+    <table>
+      <thead><tr><th>Infracción</th><th>Ejemplos</th><th>Servicio esencial</th><th>Operador de importancia vital</th></tr></thead>
+      <tbody>
+        <tr><td>Leve</td><td>Entregar tarde información no crítica</td><td>5.000 UTM (≈ $364 millones)</td><td>10.000 UTM (≈ $728 millones)</td></tr>
+        <tr><td>Grave</td><td><strong>No reportar un incidente</strong>, no aplicar los estándares, dar información falsa</td><td>10.000 UTM (≈ $728 millones)</td><td>20.000 UTM (≈ $1.456 millones)</td></tr>
+        <tr><td>Gravísima</td><td>Información falsa durante un incidente, desobedecer instrucciones durante un incidente grave</td><td>20.000 UTM (≈ $1.456 millones)</td><td>40.000 UTM (≈ $2.912 millones)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Sanciona la ANCI, o la autoridad del sector si tiene normas de ciberseguridad equivalentes. Si los mismos hechos se pueden sancionar por varias leyes, se aplica solo la sanción más grave. La multa baja un 25% si se paga en 5 días sin reclamar, y se puede reclamar ante la Corte de Apelaciones y luego ante la Corte Suprema.</p>
+  <p><strong>Lo que no es público:</strong> la ley no crea un registro público de sanciones, y el registro de incidentes de la ANCI es secreto. Por eso la ANCI no informa qué organizaciones sufrieron incidentes. Al 22 de diciembre de 2026 no encontramos ninguna sanción publicada.</p>
+  <p class="norma">Ley 21.663, arts. 4 a 9, 27 y 37 a 46 · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1202434" rel="noopener noreferrer">Texto en BCN</a> · Vigencia: DFL 1-21.663 (<a href="https://www.bcn.cl/leychile/navegar?idNorma=1209652" rel="noopener noreferrer">BCN</a>): la ley rige desde el 1 de enero de 2025 y el reporte y las sanciones desde el 1 de marzo de 2025.</p>
+
+  <h2 id="hoy">Datos personales hoy (Ley 19.628)</h2>
+  <p>Hasta el 14 de octubre de 2027 rige la Ley 19.628 sobre protección de la vida privada.</p>
+  <ul>
+    <li><strong>Tus derechos:</strong> pedir gratis a una organización qué datos tuyos tiene, de dónde los sacó, a quién se los entrega y para qué, y pedir que los corrija, elimine o bloquee.</li>
+    <li><strong>Si no te responde en 2 días hábiles</strong> o te dice que no, puedes reclamar ante el juez civil. Si te da la razón, puede multarla con 1 a 10 UTM, o 10 a 50 UTM si se trata de datos económicos, financieros o comerciales.</li>
+    <li><strong>Indemnización:</strong> quien guarda los datos debe cuidarlos con la debida diligencia y responde por el daño patrimonial y moral que cause su mal uso.</li>
+    <li><strong>Lo que no existe:</strong> no hay una autoridad administrativa que multe y no hay una obligación general de avisar las brechas. Hoy solo obligan a avisar las normas de cada sector: ANCI, CMF y SUBTEL.</li>
+  </ul>
+  <p class="norma">Ley 19.628, arts. 11, 12, 16 y 23 · <a href="https://www.bcn.cl/leychile/navegar?idNorma=141599" rel="noopener noreferrer">Texto en BCN</a></p>
+
+  <h2 id="2027">Datos personales desde octubre de 2027 (Ley 21.719)</h2>
+  <p>La Ley 21.719 reescribe la Ley 19.628 y crea la <strong>Agencia de Protección de Datos Personales</strong>. Debía empezar a regir el 1 de diciembre de 2026, pero la <strong>Ley 21.855</strong>, publicada el 23 de noviembre de 2026, la postergó al <strong>15 de octubre de 2027</strong>.</p>
+
+  <h3>Aviso de brechas</h3>
+  <ul>
+    <li><strong>A la Agencia:</strong> toda brecha con riesgo razonable para las personas, «sin dilaciones indebidas». La ley no fija un plazo en horas.</li>
+    <li><strong>A cada persona afectada:</strong> obligatorio si la brecha involucra <strong>datos sensibles</strong> (como salud), <strong>datos de niños menores de 14 años</strong> o <strong>datos económicos, financieros, bancarios o comerciales</strong>. El aviso debe explicar en lenguaje claro qué datos se afectaron, qué consecuencias puede tener y qué se hizo. Si no se puede avisar a cada uno, se publica en un medio de alcance nacional.</li>
+    <li>Cada organización debe llevar un registro interno de todas sus brechas.</li>
+  </ul>
+
+  <h3>Multas</h3>
+  <div class="tabla">
+    <table>
+      <thead><tr><th>Infracción</th><th>Ejemplos</th><th>Multa máxima</th></tr></thead>
+      <tbody>
+        <tr><td>Leve</td><td>No informar lo que corresponde o no responder a las solicitudes de las personas</td><td>Amonestación o 5.000 UTM (≈ $364 millones)</td></tr>
+        <tr><td>Grave</td><td>Tratar datos sin base legal, <strong>no cumplir los deberes de seguridad</strong>, <strong>no avisar una brecha</strong></td><td>10.000 UTM (≈ $728 millones)</td></tr>
+        <tr><td>Gravísima</td><td><strong>Ocultar deliberadamente una brecha</strong>, tratamiento fraudulento, usar a sabiendas datos sensibles o de niños contra la ley</td><td>20.000 UTM (≈ $1.456 millones)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul>
+    <li><strong>Reincidencia</strong> (dos o más sanciones firmes en 30 meses): hasta el triple, es decir, hasta 60.000 UTM (≈ $4.368 millones).</li>
+    <li><strong>Empresas grandes que reinciden</strong> en una infracción grave o gravísima: lo que sea mayor entre el triple y el <strong>2% o 4% de sus ingresos anuales</strong>.</li>
+    <li><strong>Empresas pequeñas:</strong> durante el primer año de vigencia, hasta octubre de 2028, la Agencia puede sancionarlas solo con una amonestación escrita.</li>
+    <li><strong>Organismos públicos:</strong> la multa es de 20% a 50% de la remuneración del jefe del servicio y se publica.</li>
+    <li><strong>Registro público:</strong> las sanciones quedan en el Registro Nacional de Sanciones y Cumplimiento, público y gratuito, durante 5 años.</li>
+  </ul>
+
+  <h3>Tus derechos</h3>
+  <p>Acceso, rectificación, supresión, oposición, portabilidad, bloqueo y a no ser objeto de decisiones automatizadas. La organización debe responder en 30 días, prorrogables a 60. Si no responde o te dice que no, reclamas ante la Agencia en 30 días hábiles, y puedes demandar una indemnización.</p>
+  <p class="norma">Ley 21.719 (arts. 11, 14 sexies, 34 bis a 41 y 47 de la Ley 19.628 modificada; art. sexto transitorio) · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1209272" rel="noopener noreferrer">Texto en BCN</a> · Ley 21.855 · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1230520" rel="noopener noreferrer">Texto en BCN</a></p>
+
+  <h2 id="sernac">Consumidores: el SERNAC</h2>
+  <p>Cuando la brecha afecta a clientes, el SERNAC puede actuar porque la ley del consumidor protege también sus datos personales.</p>
+  <ul>
+    <li><strong>Procedimiento voluntario colectivo:</strong> negociación con la empresa, de hasta 3 meses prorrogables, para acordar compensaciones. Si un juez aprueba el acuerdo, vale para todos los afectados.</li>
+    <li><strong>Demanda colectiva:</strong> la pueden presentar el SERNAC, una asociación de consumidores o un grupo de consumidores. La sentencia beneficia a todos los afectados.</li>
+    <li><strong>Multas:</strong> las fija un tribunal, no el SERNAC. Hasta 300 UTM por infracción (≈ $22 millones). En casos colectivos puede haber una multa por cada consumidor afectado, con tope del 30% de las ventas de la línea afectada o 45.000 UTA (≈ $39.313 millones).</li>
+  </ul>
+  <p><strong>Ejemplo:</strong> por la filtración de Banco Santander de mayo de 2024, el SERNAC abrió un procedimiento voluntario en junio de 2025. Como no hubo acuerdo, presentó una demanda colectiva el 19 de febrero de 2026 en el 3er Juzgado Civil de Santiago (rol C-2541-2026). <a href="/noticia/santander-2024-05-14">Ver la ficha</a>.</p>
+  <p>Desde el 15 de octubre de 2027, la Ley 21.719 deroga el artículo que da al SERNAC competencia expresa sobre datos personales.</p>
+  <p class="norma">Ley 19.496, arts. 15 bis, 24, 24 A, 51 a 54 G y 54 H a 54 S · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1160403" rel="noopener noreferrer">Texto en BCN</a> · <a href="https://www.sernac.cl/portal/604/w3-article-88460.html" rel="noopener noreferrer">Juicio SERNAC con Banco Santander</a></p>
+
+  <h2 id="cmf">Bancos, seguros y empresas que cotizan: la CMF</h2>
+  <h3>Plazos para reportar incidentes a la CMF</h3>
+  <div class="tabla">
+    <table>
+      <thead><tr><th>Quién</th><th>Plazo</th><th>Norma</th></tr></thead>
+      <tbody>
+        <tr><td>Bancos (incluidas fugas de información de clientes)</td><td><strong>30 minutos</strong>, cualquier día y hora</td><td>RAN capítulo 20-8</td></tr>
+        <tr><td>Compañías de seguros</td><td>30 minutos</td><td>NCG 454</td></tr>
+        <tr><td>Bolsas, cámaras de compensación y depósito de valores</td><td>15 minutos</td><td>NCG 510</td></tr>
+        <tr><td>Administradoras de fondos y corredoras</td><td>2 horas</td><td>NCG 510 y 529</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Si el incidente afecta el servicio o se hace público, el banco debe informar a sus clientes y mantenerlos al tanto hasta superarlo. Los bancos también deben tener un sistema de gestión de ciberseguridad (RAN 20-10).</p>
+  <p><strong>Hechos esenciales:</strong> las empresas que cotizan deben informar de inmediato todo hecho que un inversionista consideraría importante, y en la práctica eso incluye los ciberataques. Esos documentos son públicos en el sitio de la CMF; así se conocieron, por ejemplo, los casos de Forus y CCU.</p>
+  <p><strong>Multas:</strong> hasta 100.000 UF (≈ $4.161 millones), hasta 5 veces más con antecedentes previos, o el 30% de las operaciones sancionadas o el doble del beneficio obtenido.</p>
+  <p class="norma"><a href="https://www.cmfchile.cl/portal/normativa/624/articles-28983_doc_pdf.pdf" rel="noopener noreferrer">RAN 20-8</a> · <a href="https://www.cmfchile.cl/normativa/ncg_454_2021.pdf" rel="noopener noreferrer">NCG 454</a> · <a href="https://www.cmfchile.cl/normativa/ncg_510_2024.pdf" rel="noopener noreferrer">NCG 510</a> · Ley 18.045, arts. 9 y 10 (<a href="https://www.bcn.cl/leychile/navegar?idNorma=29472" rel="noopener noreferrer">BCN</a>) · DL 3.538, arts. 36 a 38 (<a href="https://www.bcn.cl/leychile/navegar?idNorma=7168" rel="noopener noreferrer">BCN</a>)</p>
+
+  <h2 id="otros">Salud, telecomunicaciones y organismos públicos</h2>
+  <ul>
+    <li><strong>Salud:</strong> toda la información de la ficha clínica es un dato sensible y confidencial, y no puede verla ni el propio personal que no atiende al paciente. Los reclamos van primero al prestador y luego a la <strong>Superintendencia de Salud</strong>. Los hospitales y clínicas también son servicios esenciales ante la ANCI. <span class="norma">Ley 20.584, arts. 12, 13, 37 y 38 · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1039348" rel="noopener noreferrer">BCN</a></span></li>
+    <li><strong>Telecomunicaciones:</strong> los operadores deben reportar a SUBTEL los ciberincidentes de nivel crítico, muy alto o alto. <span class="norma">Resolución Exenta 1.318 de 2020 · <a href="https://www.diariooficial.interior.gob.cl/publicaciones/2020/08/14/42731/01/1800256.pdf" rel="noopener noreferrer">Diario Oficial</a></span></li>
+    <li><strong>Organismos públicos:</strong> hasta octubre de 2027, el Consejo para la Transparencia vela por que la Administración cumpla la ley de datos personales, pero no puede multar. Después, esa tarea pasa a la Agencia. <span class="norma">Ley 20.285, art. 33 letra m · <a href="https://www.bcn.cl/leychile/navegar?idNorma=276363" rel="noopener noreferrer">BCN</a></span></li>
+  </ul>
+
+  <h2 id="penal">Delitos informáticos (Ley 21.459)</h2>
+  <p>Estas penas son para quienes atacan, no para la organización afectada.</p>
+  <ul>
+    <li><strong>Acceso ilícito</strong> a un sistema: cárcel o multa de 11 a 20 UTM. La pena aumenta si el acceso es para apoderarse de la información o si se divulga.</li>
+    <li><strong>Receptación de datos informáticos:</strong> comprar, vender, transferir o guardar datos sabiendo que fueron robados.</li>
+    <li>También son delito la interceptación ilícita, el ataque a la integridad de los datos o de un sistema, la falsificación informática, el fraude informático y el abuso de dispositivos.</li>
+    <li>Investiga el <strong>Ministerio Público</strong>, con la policía; en la práctica, la Brigada del Cibercrimen de la PDI. La organización afectada puede presentar una querella. Por eso muchos casos de este registro se conocen por querellas.</li>
+    <li>La ley exime de pena al hacking ético que cumple ciertas condiciones, como estar inscrito en la ANCI y reportar el hallazgo.</li>
+  </ul>
+  <p class="norma">Ley 21.459, arts. 1 a 12 · <a href="https://www.bcn.cl/leychile/navegar?idNorma=1177743" rel="noopener noreferrer">Texto en BCN</a></p>
+
+  <h2 id="que-hacer">Qué puedes hacer si tus datos se filtraron</h2>
+  <ul>
+    <li><strong>Cambia tus contraseñas</strong>, empezando por la del servicio afectado y las cuentas donde repites la misma, y activa la verificación en dos pasos. Si se expuso tu ClaveÚnica, cámbiala en claveunica.gob.cl.</li>
+    <li><strong>Si se expusieron tus tarjetas o cuentas:</strong> avisa a tu banco, que debe tener un canal disponible las 24 horas, darte un número de aviso y bloquearlas de inmediato. Tienes 30 días hábiles para desconocer cargos y debes hacer la denuncia ante la Fiscalía, Carabineros o la PDI. El banco debe devolver o anular los cargos en 10 días hábiles, o 15 si son giros o avances. <span class="norma">Ley 20.009 · <a href="https://www.bcn.cl/leychile/navegar?idNorma=236736" rel="noopener noreferrer">BCN</a></span></li>
+    <li><strong>Si perdiste tu cédula o temes que la usen,</strong> puedes bloquearla en el Registro Civil.</li>
+    <li><strong>Pide información a la organización:</strong> qué datos tuyos tiene y cuáles se expusieron. Si no responde en 2 días hábiles, puedes ir al juez civil.</li>
+    <li><strong>Si eres cliente,</strong> presenta un reclamo en el <a href="https://www.sernac.cl" rel="noopener noreferrer">SERNAC</a>.</li>
+    <li><strong>Reporta al CSIRT Nacional</strong> un incidente o un fraude que veas, incluso de forma anónima, en <a href="https://www.csirt.gob.cl/reportar/" rel="noopener noreferrer">csirt.gob.cl/reportar</a> o al teléfono 1510.</li>
+    <li><strong>Desconfía de llamadas, correos y mensajes</strong> que usen tus datos para parecer legítimos. Tu banco nunca te pedirá claves ni códigos.</li>
+  </ul>
+
+  <h2 id="valores">Valores de referencia</h2>
+  <ul>
+    <li>UTM de diciembre de 2026: <strong>$72.802</strong>. UTA: $873.624. <span class="norma"><a href="https://www.sii.cl/valores_y_fechas/utm/utm2026.htm" rel="noopener noreferrer">SII</a></span></li>
+    <li>UF del 22 de diciembre de 2026: <strong>$41.606,18</strong>. <span class="norma"><a href="https://www.sii.cl/valores_y_fechas/uf/uf2026.htm" rel="noopener noreferrer">SII</a></span></li>
+  </ul>
+  <p>Las multas se pagan según el valor de la unidad a la fecha de pago, así que los montos en pesos de esta página son aproximados.</p>
+
+  <h2 id="dudas">Lo que aún no está claro</h2>
+  <ul>
+    <li>Si la ANCI ha aplicado alguna sanción: no la publica y no encontramos ninguna.</li>
+    <li>Si alguna autoridad, como la CMF, ya fue reconocida para sancionar en lugar de la ANCI.</li>
+    <li>El monto exacto de las multas de la Superintendencia de Salud por la ficha clínica.</li>
+    <li>Qué competencia tendrá el SERNAC sobre datos personales después de octubre de 2027.</li>
+  </ul>
+
+  <p class="revision">Revisado el 22 de diciembre de 2026 contra el texto de cada ley y norma. Esta página es informativa y no es asesoría legal.</p>
+</article>
+{% endblock %}

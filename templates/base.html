@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ self.titulo() }}</title>
+  <meta name="description" content="{{ self.descripcion_corta() }}">
+  {% if self.indexar() %}<link rel="canonical" href="{{ self.canonica() }}">{% else %}<meta name="robots" content="noindex, follow">{% endif %}
+  <meta property="og:site_name" content="datosfiltrados.cl">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:type" content="{{ self.tipo_og() }}">
+  <meta property="og:title" content="{{ self.titulo() }}">
+  <meta property="og:description" content="{{ self.descripcion_corta() }}">
+  <meta property="og:url" content="{{ self.canonica() }}">
+  <meta property="og:image" content="{{ self.imagen() }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="datosfiltrados.cl: registro de filtraciones de datos en Chile">
+  <meta name="twitter:card" content="summary_large_image">
+  {% if let Some(j) = self.json_ld() %}<script type="application/ld+json">{{ j|safe }}</script>{% endif %}
+  <meta name="theme-color" content="#f4f4f1">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="/static/marca/isotipo.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fuentes/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body class="{% block pagina %}{% endblock %}">
+  <header class="mancheta">
+    <div class="contenedor">
+      <a class="logo" href="/" aria-label="datosfiltrados.cl, inicio"><svg class="isotipo" viewBox="2 10 60 44" aria-hidden="true"><rect x="2" y="10" width="44" height="44"/><rect class="linea" x="9" y="18" width="28" height="5"/><rect class="fuga" x="9" y="28" width="53" height="7"/><rect class="linea" x="9" y="40" width="22" height="5"/></svg><span>datos<b>filtrados</b>.cl</span></a>
+      <p class="lema">No publicamos datos filtrados.<span>Registro de filtraciones y ciberataques en Chile, con fuentes.</span></p>
+      <nav class="menu" aria-label="Principal">
+        <a href="/">Noticias</a>
+        <a href="/estadisticas">Estadísticas</a>
+        <a href="/leyes-y-normas">Leyes y normas</a>
+        <a href="/criterios">Criterios</a>
+      </nav>
+    </div>
+  </header>
+  {% block franja %}{% endblock %}
+  <main class="contenedor">
+    {% block contenido %}{% endblock %}
+  </main>
+  <footer class="pie">
+    <div class="contenedor">
+      <span class="logo" aria-hidden="true"><svg class="isotipo" viewBox="2 10 60 44" aria-hidden="true"><rect x="2" y="10" width="44" height="44"/><rect class="linea" x="9" y="18" width="28" height="5"/><rect class="fuga" x="9" y="28" width="53" height="7"/><rect class="linea" x="9" y="40" width="22" height="5"/></svg><span>datos<b>filtrados</b>.cl</span></span>
+      <div>
+        <p>Registro informativo e independiente. No publicamos datos filtrados. No es un registro oficial, no tiene relación con ninguna institución pública y no ofrece asesoría legal. Que una organización aparezca aquí no significa que haya infringido la ley. Cada noticia cita sus fuentes y el riesgo es una estimación propia. Los logos pertenecen a sus dueños y solo identifican a cada organización. <a href="/criterios">Así trabajamos</a>.</p>
+        <p class="enlaces-pie"><a href="/que-hacer">Qué hacer si se filtraron tus datos</a> · <a href="/reportar">Reporta un caso</a> · <a href="/criterios">Criterios</a></p>
+        <p class="gracias">Este proyecto está basado en la idea de <a href="https://brechas.es" rel="noopener noreferrer">brechas.es</a>, creado por <a href="https://midu.dev" rel="noopener noreferrer">midudev</a>. ¡Gracias por abrir el camino! <svg class="corazon" aria-hidden="true"><use href="/static/iconos.svg#corazon"></use></svg></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

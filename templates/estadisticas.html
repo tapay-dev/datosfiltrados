@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+
+{% macro grafico(filas, columna, titulo) %}
+<table class="barras">
+  <caption class="oculto">{{ titulo }}</caption>
+  <thead class="oculto"><tr><th scope="col">{{ columna }}</th><th scope="col">Casos</th></tr></thead>
+  <tbody>
+    {% for b in filas %}
+    <tr title="{{ b.etiqueta }}: {{ b.valor }} {% if b.valor == 1 %}caso{% else %}casos{% endif %}">
+      <th scope="row">{{ b.etiqueta }}</th>
+      <td>
+        <span class="barra-pista">{% if b.valor > 0 %}<span class="barra" style="width: {{ b.ancho }}%; --i: {{ loop.index0 }}"></span>{% endif %}<span class="barra-valor">{{ b.valor }}</span></span>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endmacro %}
+
+{% block pagina %}p-estadisticas{% endblock %}
+
+{% block contenido %}
+<article class="guia estadisticas">
+  <header class="encabezado">
+    <h1 class="titular">{{ e.total }} casos de filtraciones y ciberataques desde el {{ e.desde }}</h1>
+    <dl class="cifras-secundarias">
+      <div><dt>Organizaciones</dt><dd>{{ e.organizaciones }}</dd></div>
+      <div><dt>Confirmados</dt><dd>{{ e.confirmados }}</dd></div>
+      <div><dt>Por confirmar</dt><dd>{{ e.por_confirmar }}</dd></div>
+      <div><dt>Desmentidos</dt><dd>{{ e.desmentidos }}</dd></div>
+    </dl>
+  </header>
+  <p class="norma">Los gráficos de casos no cuentan los {{ e.desmentidos }} desmentidos: la organización negó el incidente. Sí aparecen en «Por estado» y en las organizaciones que se repiten.</p>
+
+  <h2>Casos por año</h2>
+  {% call grafico(e.por_anio, "Año", "Casos por año") %}{% endcall %}
+
+  <h2>Casos en los últimos 12 meses</h2>
+  {% call grafico(e.por_mes, "Mes", "Casos por mes en los últimos 12 meses") %}{% endcall %}
+
+  <h2>Organizaciones que se repiten</h2>
+  {% if e.repetidas.is_empty() %}
+  <p>Ninguna organización tiene más de un caso registrado.</p>
+  {% else %}
+  <ul class="repetidas">
+    {% for r in e.repetidas %}
+    <li>
+      <span class="dato">{{ r.organizacion }}</span><span class="cuantos">{{ r.casos.len() }} casos</span>
+      <ul>
+        {% for (slug, fecha, titulo) in r.casos %}
+        <li><a href="/noticia/{{ slug }}">{{ titulo }}</a> <span class="norma">· {{ fecha }}</span></li>
+        {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <h2>Más personas afectadas</h2>
+  <p>Solo los casos con una cifra pública de afectados. {{ e.sin_cifra }} de los {{ e.total + e.desmentidos }} casos registrados no tienen cifra, así que esta lista no es un ranking completo.</p>
+  {% if !e.perjudicadas.is_empty() %}
+  <table class="barras">
+    <caption class="oculto">Casos con más personas afectadas</caption>
+    <thead class="oculto"><tr><th scope="col">Organización</th><th scope="col">Personas afectadas</th></tr></thead>
+    <tbody>
+      {% for p in e.perjudicadas %}
+      <tr title="{{ p.organizacion }}: {{ p.afectados }} afectados ({{ p.estado }})">
+        <th scope="row"><a href="/noticia/{{ p.slug }}">{{ p.organizacion }}</a>{% if !p.confirmado %}<span class="marca marca-supuesto">{{ p.estado }}</span>{% endif %}</th>
+        <td><span class="barra-pista"><span class="barra" style="width: {{ p.ancho }}%; --i: {{ loop.index0 }}"></span><span class="barra-valor">{{ p.afectados }}</span></span></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="norma">El largo de las barras usa una escala de raíz cuadrada para que las cifras pequeñas se vean junto a las de millones. El número es el valor exacto. En varios casos la cifra viene de la prensa o de una denuncia, no de la organización: revisa la ficha.</p>
+  {% endif %}
+
+  <h2>Por riesgo estimado</h2>
+  {% call grafico(e.por_riesgo, "Riesgo", "Casos por riesgo estimado") %}{% endcall %}
+  <p class="norma">El riesgo es una estimación nuestra del daño posible para las personas según los datos expuestos, no una valoración oficial. <a href="/criterios#riesgo">Cómo lo estimamos</a>. Los casos desmentidos no se cuentan.</p>
+
+  <h2>Por sector</h2>
+  {% call grafico(e.por_sector, "Sector", "Casos por sector") %}{% endcall %}
+
+  <h2>Por tipo de incidente</h2>
+  {% call grafico(e.por_tipo, "Tipo", "Casos por tipo de incidente") %}{% endcall %}
+
+  <h2>Por estado</h2>
+  {% call grafico(e.por_estado, "Estado", "Casos por estado") %}{% endcall %}
+
+  <p class="revision">El registro es parcial: incluye solo casos públicos con fuentes que nombran a la organización. Que un sector o una organización tenga más casos puede reflejar que informa más, no que sea menos seguro.</p>
+</article>
+{% endblock %}

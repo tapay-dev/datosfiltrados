@@ -1,0 +1,77 @@
+[
+  {
+    "actualiza": true,
+    "slug": "cancilleria-2026-11-10",
+    "novedad": "Según BioBioChile (25-nov), la Cancillería no precisó el alcance de la vulneración ni si hubo información comprometida. El mismo medio informó que el diputado Nelson Venegas anunció un oficio al ministerio para pedir antecedentes.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Cancillería confirma que neutralizó ciberataque en medio de alertas por la seguridad nacional",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/25/cancilleria-confirma-que-neutralizo-ciberataque-en-medio-de-alertas-por-la-seguridad-nacional.shtml",
+        "fecha": "2026-11-25"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Chile neutralizó un ataque informático contra la Cancillería",
+        "medio": "Infobae",
+        "url": "https://www.infobae.com/america/america-latina/2026/11/26/chile-neutralizo-un-ataque-informatico-contra-la-cancilleria/",
+        "fecha": "2026-11-26"
+      }
+    ],
+    "notas": "Fusión revisada a mano el 2026-12-23. La búsqueda vio en el buscador un oficio de la Cámara del 9 de diciembre dirigido a la ANCI sobre el caso, pero no pudo leerlo (error 403): https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=344791"
+  },
+  {
+    "slug": "buda-com-2026-11-26",
+    "organizacion": "Buda.com",
+    "sector": "Finanzas",
+    "fecha": "2026-11-26",
+    "fecha_incidente": "2026-11-19",
+    "tipo": "credenciales",
+    "estado": "confirmado",
+    "titulo": "Buda.com informa acceso no autorizado a su sistema contable con datos de 190 mil personas",
+    "resumen": "Buda.com informó que el 19 de noviembre de 2026 detectó y bloqueó un acceso no autorizado a su sistema de contabilidad externo, desde donde se copiaron datos de facturación de cerca de 190.000 personas en Chile, Colombia y Perú. Dijo que la plataforma, las wallets y los fondos no se vieron afectados.",
+    "detalle": "Según el comunicado publicado por Buda.com el 26 de noviembre de 2026, el 19 de noviembre la empresa detectó y bloqueó un acceso no autorizado a su sistema de contabilidad, una plataforma externa (Odoo) separada de la plataforma de Buda.com. El atacante entró con la cuenta de un colaborador externo tras adivinar su contraseña y copió datos de facturación.\n\nLa empresa cifra en cerca de 190.000 las personas afectadas en Chile, Colombia y Perú, sin desglose por país. Según el comunicado, se copiaron el nombre, el número de identificación y las comisiones facturadas; de algunos clientes de Colombia también el correo, el teléfono y, en la mayoría de los casos, la dirección, y de algunos clientes de Perú, la dirección. También se vio afectada información de contacto de algunos colaboradores y proveedores.\n\nBuda.com afirmó que el sistema afectado no guarda contraseñas ni saldos y que no encontró evidencia de acceso a la plataforma, las wallets, los fondos ni las cuentas de clientes. Recomendó activar la clave dinámica, cambiar la contraseña si se usa en otros sitios y desconfiar de correos que intenten engañar.",
+    "datos_expuestos": "Según Buda.com: nombre, número de identificación y comisiones facturadas; en algunos clientes de Colombia, correo, teléfono y dirección, y en algunos de Perú, dirección. No se afectaron contraseñas, claves dinámicas, saldos ni documentos de identidad.",
+    "afectados": 190000,
+    "respuesta": "Bloqueó el acceso, cambió las credenciales, aplicó controles adicionales al sistema y a las contraseñas e informó a las autoridades de cada país, sin nombrarlas. Afirma que «saldos y cuentas permanecen seguras».",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Incidente de seguridad en el sistema de contabilidad externo",
+        "medio": "Buda.com",
+        "url": "https://blog.buda.com/incidente-de-seguridad-nov-2026/",
+        "fecha": "2026-11-26"
+      }
+    ],
+    "organismos": [],
+    "datos": [
+      {
+        "dato": "Nombre",
+        "confirmado": true,
+        "nota": "Según el comunicado de Buda.com"
+      },
+      {
+        "dato": "Número de identificación (cédula o DNI)",
+        "confirmado": true,
+        "nota": "Según el comunicado de Buda.com"
+      },
+      {
+        "dato": "Comisiones facturadas",
+        "confirmado": true,
+        "nota": "Según el comunicado de Buda.com"
+      },
+      {
+        "dato": "Correo, teléfono y dirección",
+        "confirmado": true,
+        "nota": "Según el comunicado, de algunos clientes de Colombia; de algunos de Perú, solo la dirección"
+      },
+      {
+        "dato": "Información de contacto de colaboradores y proveedores",
+        "confirmado": true,
+        "nota": "Según el comunicado de Buda.com"
+      }
+    ],
+    "notas": "Agregado a mano el 2026-12-23 desde el comunicado (leído). Las 190.000 personas incluyen a Colombia y Perú; el comunicado no da la cifra de Chile. No se buscó cobertura de prensa. Tipo «credenciales» porque el atacante adivinó la contraseña de un colaborador externo."
+  }
+]

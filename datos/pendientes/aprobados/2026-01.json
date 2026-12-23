@@ -1,0 +1,60 @@
+[
+  {
+    "actualiza": true,
+    "slug": "copec-2026-01-09",
+    "titulo": "Copec confirma acceso no autorizado; prensa reporta datos de trabajadores expuestos",
+    "resumen": "Copec confirmó un acceso no autorizado a un sistema interno de almacenamiento y dijo que lo contuvo sin afectar datos de clientes. El grupo Anubis se atribuyó el ataque, e Interferencia afirma haber constatado datos de trabajadores y de socios comerciales entre los archivos difundidos.",
+    "novedad": "Según Interferencia, el grupo Anubis difundió el material el 9 de enero de 2026. El medio dice que revisó parte de los archivos y constató documentos financieros, informes internos, correos, datos de socios comerciales, cédulas y RUT de trabajadores, documentación médica, contratos de trabajo y salarios. BioBioChile menciona además pasaportes y números de cuentas bancarias.\n\nSegún la versión de Anubis recogida por ambos medios, el grupo pidió US$6 millones de rescate y la empresa habría ofrecido US$120 mil y luego US$400 mil, sin acuerdo. El grupo dice también que entró por una vulnerabilidad en la VPN corporativa. Copec no confirmó a Interferencia esa negociación.",
+    "datos_expuestos": "Según Copec, solo información de un sistema interno, sin datos de clientes. Según Interferencia y BioBioChile, los archivos difundidos incluyen documentos de la empresa y datos de trabajadores, como cédulas, contratos, salarios y documentación médica.",
+    "respuesta": "Contuvo el incidente, notificó a las autoridades y mantiene monitoreo permanente. Descartó que se comprometieran datos de clientes o claves, y no confirmó la supuesta negociación con los atacantes.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo a Copec expone datos empresariales e información de trabajadores: compañía habría ofrecido US$400 mil por rescate",
+        "medio": "Interferencia",
+        "url": "https://interferencia.cl/articulos/hackeo-copec-expone-datos-empresariales-e-informacion-de-trabajadores-compania-habria",
+        "fecha": "2026-01-09"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "“Rescate” fallido: Hackers aseguran que capturaron 6 TB de datos de Copec y amenazan con publicar todo",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/01/09/rescate-fallido-hackers-aseguran-que-capturaron-6-tb-de-datos-de-copec-y-amenazan-con-publicar-todo.shtml",
+        "fecha": "2026-01-09"
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Cédulas y RUT de trabajadores",
+        "confirmado": false,
+        "nota": "Según Interferencia, que dice haber revisado archivos, y BioBioChile"
+      },
+      {
+        "dato": "Contratos de trabajo y salarios",
+        "confirmado": false,
+        "nota": "Según Interferencia y BioBioChile"
+      },
+      {
+        "dato": "Documentación médica de trabajadores",
+        "confirmado": false,
+        "nota": "Según Interferencia y BioBioChile"
+      },
+      {
+        "dato": "Documentos financieros, informes internos y correos",
+        "confirmado": false,
+        "nota": "Según Interferencia y BioBioChile"
+      },
+      {
+        "dato": "Datos de socios comerciales",
+        "confirmado": false,
+        "nota": "Según Interferencia"
+      },
+      {
+        "dato": "Pasaportes y números de cuentas bancarias",
+        "confirmado": false,
+        "nota": "Según BioBioChile; Interferencia no lo menciona"
+      }
+    ],
+    "notas": "Fusión revisada a mano el 2026-12-23 desde la búsqueda de enero. Los 6 TB, los montos y la entrada por VPN vienen de Anubis. Copec no nombró a las autoridades que notificó."
+  }
+]

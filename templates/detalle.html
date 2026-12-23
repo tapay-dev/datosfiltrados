@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+{% block pagina %}p-detalle{% endblock %}
+
+{% block contenido %}
+<article>
+  <a class="volver" href="/"><svg aria-hidden="true"><use href="/static/iconos.svg#flecha"></use></svg>Todas las noticias</a>
+
+  <header class="encabezado">
+    <h1 class="titular">{{ n.titulo }}</h1>
+    {% let s = n.sello() %}
+    <p class="organizacion">{% if let Some(l) = n.logo() %}<span class="logo-org"><img src="{{ l }}" alt=""></span>{% else %}<span class="sello-org{% if s.chars().count() > 3 %} largo{% endif %}" aria-hidden="true">{{ s }}</span>{% endif %}{{ n.organizacion }}</p>
+    <p class="meta">
+      <time datetime="{{ n.fecha }}">{{ n.fecha_larga() }}</time>
+      · {{ n.sector }}
+      · {{ n.tipo_texto() }}
+      <span class="marca marca-{{ n.estado }}">{{ n.estado_texto() }}</span>
+    </p>
+    <p class="bajada">{{ n.resumen }}</p>
+
+    <dl class="cifras-ficha">
+      <div><dt>Personas afectadas</dt>{% if let Some(a) = n.afectados_texto() %}<dd>{{ a }}</dd>{% else %}<dd class="texto">Sin cifra pública</dd>{% endif %}</div>
+      <div><dt>Se hizo público</dt><dd>{{ n.fecha_corta() }}</dd></div>
+      {% if let Some(f) = n.fecha_incidente_larga() %}<div><dt>Ocurrió</dt><dd class="texto">{{ f }}</dd></div>{% endif %}
+      <div><dt>Fuentes</dt><dd>{{ fuentes.len() }}</dd></div>
+      <div><dt>Riesgo estimado</dt><dd class="texto"><a class="riesgo-ficha" href="#riesgo"><span class="medidor riesgo-{{ riesgo.clave() }}" aria-hidden="true">{% for lleno in riesgo.cuadros() %}<i{% if lleno %} class="lleno"{% endif %}></i>{% endfor %}</span><span class="riesgo-texto riesgo-{{ riesgo.clave() }}">{{ riesgo.etiqueta() }}</span></a></dd></div>
+    </dl>
+  </header>
+
+  <div class="caso">
+  <div class="cuerpo">
+    <h2 id="que-paso">Qué pasó</h2>
+    {% for p in n.parrafos() %}<p>{{ p }}</p>{% endfor %}
+
+    <h2 id="datos">Qué datos pudieron quedar expuestos</h2>
+    <p>{{ n.datos_expuestos }}</p>
+    {% if !datos.is_empty() %}
+    <ul class="marcados">
+      {% for d in datos %}
+      <li>
+        <span class="linea-dato">
+          <span class="dato">{{ d.dato }}</span>
+          <span class="censura{% if !d.confirmado %} supuesta{% endif %}" style="--i: {{ loop.index0 }}; --w: {{ 4 + (loop.index0 * 3) % 5 }}rem" aria-hidden="true"></span>
+        </span>
+        <span class="estado-dato">{% if d.confirmado %}<span class="marca marca-confirmado">Confirmado</span>{% else %}<span class="marca marca-supuesto">Supuesto, no confirmado</span>{% endif %}{% if let Some(nota) = d.nota %} <span class="nota-dato">{{ nota }}</span>{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="norma">La barra negra reemplaza al dato: nombramos qué tipo de información quedó expuesta, nunca la información misma.</p>
+    {% endif %}
+
+    <div class="riesgo-caso" id="riesgo">
+      <p class="riesgo-linea"><span class="medidor riesgo-{{ riesgo.clave() }}" aria-hidden="true">{% for lleno in riesgo.cuadros() %}<i{% if lleno %} class="lleno"{% endif %}></i>{% endfor %}</span> Riesgo estimado: <strong class="riesgo-texto riesgo-{{ riesgo.clave() }}">{{ riesgo.etiqueta() }}{% if riesgo.provisional %}, provisional{% endif %}</strong></p>
+      <p>{{ riesgo.motivo }}{% if let Some(d) = riesgo.dato %}: «{{ d }}»{% if riesgo.supuesto %}, un dato que aún no está confirmado{% endif %}{% endif %}.{% if riesgo.manual %} Nivel fijado a mano al revisar el caso.{% endif %} Es una estimación nuestra, no una valoración oficial. <a href="/criterios#riesgo">Cómo estimamos el riesgo</a>.</p>
+    </div>
+
+    <h2 id="organismos">Organismos involucrados</h2>
+    {% if organismos.is_empty() %}
+    <p>No se informa la intervención de otros organismos.</p>
+    {% else %}
+    <ul class="organismos">
+      {% for o in organismos %}
+      {% let s = o.sello() %}
+      <li>
+        {% if let Some(l) = o.logo() %}<span class="logo-org logo-organismo"><img src="{{ l }}" alt="" loading="lazy" decoding="async"></span>{% else %}
+        <span class="sello{% if !o.confirmado %} no-confirmado{% endif %}{% if s.chars().count() > 4 %} largo{% endif %}" aria-hidden="true">{{ s }}</span>{% endif %}
+        <div>
+          <span class="org-nombre">{{ o.nombre }}</span>
+          {% if o.confirmado %}<span class="marca marca-confirmado">Confirmado</span>{% else %}<span class="marca marca-supuesto">No confirmado</span>{% endif %}
+          {% if let Some((icono, etiqueta)) = o.funcion() %}<span class="funcion"><svg aria-hidden="true"><use href="/static/iconos.svg#{{ icono }}"></use></svg>{{ etiqueta }}</span>{% endif %}
+          <span class="org-rol">{{ o.rol }}</span>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    <p class="criterio"><span class="marca marca-confirmado">Confirmado</span> significa que lo afirma la propia institución u organización, o que consta en un documento oficial. <span class="marca marca-supuesto">No confirmado</span> proviene de la prensa o de terceros. Los logos pertenecen a sus dueños y solo identifican a cada organización: no implican relación ni respaldo. Donde no hay logo, usamos un sello propio de iniciales.</p>
+
+    <h2 id="respuesta">Qué dijo la organización</h2>
+    {% for p in n.parrafos_respuesta() %}<p>{{ p }}</p>{% endfor %}
+
+    <h2 id="fuentes">Fuentes</h2>
+    {% if fuentes.is_empty() %}
+    <p>Sin fuentes registradas.</p>
+    {% else %}
+    <ol class="fuentes">
+      {% for f in fuentes %}
+      <li>
+        {% if let Some(url) = f.url %}<a href="{{ url }}" rel="noopener noreferrer nofollow" target="_blank">{{ f.titulo }}</a>{% else %}{{ f.titulo }}{% endif %}
+        <span class="medio">— {{ f.medio }} · {{ f.tipo_texto() }}{% if let Some(fl) = f.fecha_larga() %} · {{ fl }}{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+
+    <p class="revision">Ficha revisada el {{ n.revisado_largo() }}.</p>
+  </div>
+  <nav class="en-este-caso" aria-label="En este caso">
+    <h2>En este caso</h2>
+    <ol>
+      <li><a href="#que-paso">Qué pasó</a></li>
+      <li><a href="#datos">Datos expuestos{% if !datos.is_empty() %}<span class="cuenta">{{ datos.len() }}</span>{% endif %}</a></li>
+      <li><a href="#organismos">Organismos{% if !organismos.is_empty() %}<span class="cuenta">{{ organismos.len() }}</span>{% endif %}</a></li>
+      <li><a href="#respuesta">Qué dijo la organización</a></li>
+      <li><a href="#fuentes">Fuentes<span class="cuenta">{{ fuentes.len() }}</span></a></li>
+    </ol>
+  </nav>
+  </div>
+</article>
+{% endblock %}

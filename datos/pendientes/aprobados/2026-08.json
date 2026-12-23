@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "litellm-instituciones-chilenas-2026-08-14",
+    "organizacion": "Varias instituciones chilenas (hackeo a LiteLLM)",
+    "sector": "Multisectorial",
+    "fecha": "2026-08-14",
+    "fecha_incidente": null,
+    "tipo": "proveedor",
+    "estado": "por_confirmar",
+    "titulo": "ANCI notifica a instituciones chilenas por posible exposición tras hackeo a LiteLLM",
+    "resumen": "La ANCI activó un protocolo preventivo y avisó a las instituciones chilenas potencialmente expuestas por el hackeo a LiteLLM, una herramienta de inteligencia artificial. La agencia habló de una exposición posible y no de un incidente confirmado.",
+    "detalle": "Según BioBioChile, la ANCI tomó conocimiento de la situación el 12 de agosto de 2026 e identificó un riesgo potencial para las instituciones que hubieran descargado la aplicación. Notificó a las entidades nacionales potencialmente afectadas y les dio instrucciones para verificar si sus sistemas y credenciales quedaron expuestos.\n\nEn su comunicado al medio, la agencia precisó que se trataba de una «exposición posible, no de un incidente confirmado» y que no había identificado incidentes de impacto significativo.\n\nLa nota reproduce una lista de 18 dominios chilenos que un investigador de seguridad publicó en redes sociales como posibles afectados. Esa lista no proviene de la ANCI, que no ha nombrado a las instituciones notificadas, por lo que aquí no se reproduce.\n\nEl medio atribuye la alerta internacional a la firma Hudson Rock, que describió el caso como una brecha en la cadena de suministro de herramientas de inteligencia artificial. La nota atribuye el ataque al grupo TeamPCP.",
+    "datos_expuestos": "No hay datos expuestos confirmados en Chile. La ANCI pidió a las instituciones comprobar si sus sistemas y credenciales quedaron expuestos.",
+    "afectados": null,
+    "respuesta": "La ANCI notificó a las instituciones potencialmente afectadas, les entregó instrucciones de verificación y dijo que mantiene el monitoreo. La nota no recoge respuestas de las organizaciones listadas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "ANCI activa protocolo preventivo y notifica a veintena de instituciones chilenas por hackeo a LiteLLM",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/08/14/anci-activa-protocolo-preventivo-y-notifica-a-veintena-de-instituciones-chilenas-por-hackeo-a-litellm.shtml",
+        "fecha": "2026-08-14"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "ANCI",
+        "rol": "Activó un protocolo preventivo, notificó a las instituciones potencialmente afectadas y mantiene el monitoreo",
+        "confirmado": true
+      },
+      {
+        "nombre": "LiteLLM",
+        "rol": "Herramienta de terceros comprometida",
+        "confirmado": false
+      },
+      {
+        "nombre": "Hudson Rock",
+        "rol": "Firma de ciberseguridad a la que el medio atribuye la alerta internacional",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Credenciales de acceso",
+        "confirmado": false,
+        "nota": "La ANCI pidió verificar si estuvieron expuestas; no afirmó que lo estuvieran"
+      }
+    ],
+    "notas": "Revisado a mano el 2026-12-23: se publica como alerta preventiva, sin víctima confirmada. Se quitaron del detalle los dominios de la lista de redes sociales, porque la ANCI no la respalda. CASO LÍMITE: decidir si corresponde publicarlo, porque es una alerta preventiva sin víctima confirmada. Fuente única; no encontramos el comunicado de la ANCI en línea (el medio dice que se lo enviaron). El titular habla de una «veintena», la lista tiene 18 dominios y el texto no da un número oficial de notificados. Otros dominios de la lista: udechile.cl, scd.cl, derco.cl, pedrodevaldivia.cl, tisal.cl, skc.cl, ione.cl, soho.cl, bdo.cl, bdoinventorysolutions.cl, datamart.cl, envision.cl. Conviene evaluar si nombrar organizaciones en el detalle, dado que la lista viene de una red social y la ANCI no la respalda. Un extracto de CronUp sitúa en marzo el ataque a la cadena de suministro de LiteLLM; la alerta en Chile es de agosto. OTROS CASOS DE AGOSTO NO INCLUIDOS: (1) AGUNSA, Difor, Layher, Verbux y Espac, listados por grupos de ransomware; solo hallamos sitios de inteligencia de amenazas y un boletín independiente, sin prensa ni confirmación de las empresas. (2) Supuesto padrón del SERVEL con 13,7 millones de registros, ofrecido en un foro; solo lo publicó DiarioBitcoin (27-08-2026) en una nota redactada con IA, que advierte que no está verificado. (3) Hospital Clínico U. de Chile: Direwolf lo listó el 30-08-2026 y afirma tener 240 GB; puede servir como antecedente del caso ya registrado hospital-clinico-uchile-2026-09-30, pero no está claro que sea el mismo incidente. La búsqueda en Reddit no devolvió hilos."
+  }
+]

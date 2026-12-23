@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "codelco-2026-06-10",
+    "organizacion": "Codelco (a través de su proveedor Datamine Chile, plataforma ZYGHT)",
+    "sector": "Minería",
+    "fecha": "2026-06-10",
+    "fecha_incidente": null,
+    "tipo": "proveedor",
+    "estado": "confirmado",
+    "titulo": "Codelco dice que un ataque a su proveedor Datamine (ZYGHT) no afectó sus sistemas",
+    "resumen": "Codelco informó que un incidente de ciberseguridad afectó a Datamine Chile, operador de la plataforma de gestión preventiva ZYGHT, y no a sus sistemas corporativos. Según su análisis preliminar, unos 4,6 GB de la información comprometida están asociados a la estatal.",
+    "detalle": "El 10 de junio de 2026 el diputado Carlo Arqueros ofició a Codelco tras recibir una denuncia anónima sobre una posible filtración. Según esa denuncia, dos repositorios vinculados a la estatal sumaban cerca de 1,24 TB y más de 1,9 millones de archivos, dentro de una filtración mayor de más de 6 TB de diversas organizaciones. El parlamentario situó los hechos en abril y pidió aclarar si los antecedentes eran efectivos.\n\nEse mismo día, en una declaración recogida por El Diario de Antofagasta, Codelco señaló que el incidente ocurrió en la infraestructura de Datamine Chile S.A., operador de ZYGHT, plataforma que presta servicios a más de 90 organizaciones. Según la empresa, el atacante afirma haber accedido a unos 6,1 TB a nivel global.\n\nCodelco sostuvo que su análisis preliminar identificó unos 4,6 GB asociados a la compañía y que la plataforma no forma parte de su infraestructura crítica, por lo que no hubo efectos en la continuidad operacional ni en los procesos productivos.",
+    "datos_expuestos": "Según Codelco, principalmente fotografías de faenas, documentos rutinarios de seguridad y prevención, y archivos con más de dos años de antigüedad. La empresa agregó que, según el proveedor, no se trata de información confidencial ni crítica.",
+    "afectados": null,
+    "respuesta": "Codelco descartó impacto en sus sistemas corporativos y operaciones. Dijo haber exigido a Datamine reportes forenses detallados, un interlocutor ejecutivo y antecedentes de las medidas correctivas.",
+    "fuentes": [
+      {
+        "tipo": "prensa",
+        "titulo": "Incidente de ciberseguridad: Codelco asegura que hackeo a proveedor externo no afectó sus sistemas críticos ni operaciones",
+        "medio": "El Diario de Antofagasta",
+        "url": "https://www.diarioantofagasta.cl/regional/226529/incidente-de-ciberseguridad-codelco-asegura-que-hackeo-a-proveedor-externo-no-afecto-sus-sistemas-criticos-ni-operaciones/",
+        "fecha": "2026-06-10"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Codelco descarta afectación a sus sistemas tras incidente de ciberseguridad en proveedor externo",
+        "medio": "Calama en Línea",
+        "url": "https://noticias.calamaenlinea.cl/mineria/codelco-descarta-afectacion-a-sus-sistemas-tras-incidente-de-ciberseguridad-en-proveedor-externo/",
+        "fecha": "2026-06-10"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "¡Máxima gravedad!: Investigan masivo incidente de ciberseguridad que golpearía directo a Codelco",
+        "medio": "El Diario de Antofagasta",
+        "url": "https://www.diarioantofagasta.cl/politica/226501/maxima-gravedad-investigan-masivo-incidente-de-ciberseguridad-que-golpearia-directo-a-codelco/",
+        "fecha": "2026-06-10"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Diputado Arqueros oficia a Codelco por presunto incidente de ciberseguridad",
+        "medio": "El América",
+        "url": "https://elamerica.cl/2026/06/11/diputado-arqueros-oficia-a-codelco-por-presunto-incidente-de-ciberseguridad/",
+        "fecha": "2026-06-11"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Datamine Chile S.A. (ZYGHT)",
+        "rol": "Proveedor en cuya infraestructura ocurrió el incidente, según Codelco",
+        "confirmado": true
+      },
+      {
+        "nombre": "Diputado Carlo Arqueros",
+        "rol": "Ofició a Codelco para pedir información, tras recibir una denuncia anónima",
+        "confirmado": false
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Fotografías de faenas",
+        "confirmado": true,
+        "nota": "Lo afirma Codelco en su análisis preliminar"
+      },
+      {
+        "dato": "Documentos rutinarios de seguridad y prevención",
+        "confirmado": true,
+        "nota": "Lo afirma Codelco en su análisis preliminar"
+      },
+      {
+        "dato": "Archivos históricos de más de dos años",
+        "confirmado": true,
+        "nota": "Lo afirma Codelco; agrega que parte serían archivos en blanco"
+      }
+    ],
+    "notas": "Discrepancia fuerte de volumen: 4,6 GB según Codelco frente a 1,24 TB según la denuncia anónima; ninguna cifra tiene verificación independiente. Codelco no da fecha del incidente; la denuncia habla de abril de 2026. No se encontró el comunicado en codelco.com ni una declaración propia de Datamine: la versión del proveedor llega solo a través de Codelco. El texto de Calama en Línea se leyó solo en parte. La página del oficio en diputadosrepublicanos.cl dio error 502. Pista no usada como fuente: el buscador mostró una publicación en X, al parecer de abril, sobre la venta de datos de ZYGHT, que mencionaba datos personales y médicos de trabajadores y nombraba a otras empresas clientes; no se halló confirmación de ninguna de ellas.\n\nCasos de junio de 2026 NO incluidos, porque solo aparecen en sitios que rastrean a grupos criminales y en el blog independiente security-chu.com, sin prensa ni confirmación: Clínica Maitenes (Qilin, 2 de junio), ATCOM Outsourcing (Qilin, 18 de junio), Renta Nacional Seguros (foro, 18 y 28 de junio) y Enciso Ltda (The Gentlemen, 15 de junio, solo en un rastreador). Conviene volver a revisarlos si aparece un comunicado o una nota de prensa.\n\nLímites de la búsqueda: el buscador no devolvió hilos de Reddit ni hechos esenciales de junio de 2026, así que la cobertura de esas dos vías es incompleta."
+  },
+  {
+    "actualiza": true,
+    "slug": "santander-2024-05-14",
+    "novedad": "El 2 de junio de 2026, Bit Life Media informó, citando la demanda del SERNAC, que la base de datos contenía información de 4,9 millones de consumidores y que el organismo reprocha la falta de ciertos protocolos de autenticación en algunos sistemas. Esa cifra no figura en la ficha del juicio del SERNAC, y otras fuentes hablan de cerca de 4 millones. Según el mismo medio, el banco sostiene que cualquier indemnización debe analizarse caso a caso, con prueba de daños concretos.",
+    "fuentes": [
+      {
+        "tipo": "regulador",
+        "titulo": "SERNAC oficia Grupo Santander tras reporte de filtración de datos personales que afectaría a clientes",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/604/w3-article-79979.html",
+        "fecha": "2024-05-14"
+      },
+      {
+        "tipo": "regulador",
+        "titulo": "SERNAC inicia Procedimiento Voluntario Colectivo con Banco Santander tras vulneración de datos personales",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/portal/604/w3-article-86388.html",
+        "fecha": "2025-06-27"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Sernac oficia a Grupo Santander por filtración de datos personales de clientes de Chile",
+        "medio": "BioBioChile",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2024/05/14/sernac-oficia-a-grupo-santander-por-filtracion-de-datos-personales-de-clientes-de-chile.shtml",
+        "fecha": "2024-05-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "El Banco Santander recibe una denuncia colectiva en Chile por un ciberataque",
+        "medio": "Bit Life Media",
+        "url": "https://bitlifemedia.com/2026/06/banco-santander-denuncia-chile-ciberataque/",
+        "fecha": "2026-06-02"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "SERNAC",
+        "rol": "Ofició al banco en 2024, abrió en 2025 un procedimiento voluntario colectivo que fracasó y presentó una demanda colectiva en 2026 (rol C-2541-2026)",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Información de empleados y algunos exempleados",
+        "confirmado": true,
+        "nota": "Lo confirmó Grupo Santander en 2024, según BioBioChile"
+      },
+      {
+        "dato": "Datos de identificación, de contacto y contractuales de clientes",
+        "confirmado": false,
+        "nota": "Según la demanda del SERNAC citada por Bit Life Media; no se leyó la demanda"
+      }
+    ],
+    "notas": "Fusión revisada a mano el 2026-12-23 de las búsquedas de febrero, mayo y junio. La demanda de febrero ya estaba en la ficha. Se mantiene afectados = 4.000.000: los 4,9 millones vienen de una sola nota que cita la demanda sin que la hayamos leído."
+  },
+  {
+    "actualiza": true,
+    "slug": "leon-corp-2025-11-18",
+    "titulo": "SERNAC cierra sin acuerdo el procedimiento con León Corp por presunta filtración de datos",
+    "resumen": "Tras una denuncia de ODECU, el SERNAC abrió en noviembre de 2025 un Procedimiento Voluntario Colectivo contra León Corp por la supuesta aparición en la deep web de datos de unas 392 mil personas. Lo declaró fracasado el 1 de junio de 2026 y rechazó el recurso de la empresa el 4 de noviembre. La empresa niega una filtración masiva.",
+    "novedad": "León Corp aceptó participar en el procedimiento y el 11 de mayo de 2026 formalizó una propuesta: evaluar caso a caso las solicitudes y, si se verificaba una afectación, compensar con una inspección de 13 puntos del vehículo.\n\nEn la Resolución Exenta N° 400, del 1 de junio de 2026, el SERNAC consideró insuficiente la propuesta, porque imponía requisitos excesivos, compensaba con servicios del propio giro de la empresa y tenía plazos extensos e inciertos, y decidió no perseverar. La empresa presentó un recurso de reposición el 8 de junio, en el que pidió reabrir el procedimiento y ofreció ajustes. El SERNAC lo rechazó en todas sus partes mediante la Resolución Exenta N° 839, del 4 de noviembre de 2026.",
+    "respuesta": "Niega una filtración masiva y reconoce solo un incidente acotado a un cliente. En el procedimiento ofreció evaluar solicitudes caso a caso y una inspección vehicular como compensación; tras el cierre recurrió, sin éxito.",
+    "fuentes": [
+      {
+        "tipo": "regulador",
+        "titulo": "Resolución Exenta N° 400: dispone el término fracasado del Procedimiento Voluntario Colectivo con León Corp SpA",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/portal/609/articles-87726_archivo_05.pdf?ts=1780413615",
+        "fecha": "2026-06-01"
+      },
+      {
+        "tipo": "regulador",
+        "titulo": "Resolución Exenta N° 839: resuelve recurso de reposición interpuesto por León Corp SpA",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/portal/609/articles-87726_archivo_06.pdf?ts=1794316362",
+        "fecha": "2026-11-04"
+      },
+      {
+        "tipo": "regulador",
+        "titulo": "PVC: SERNAC por Denuncia Fundada de ODECU con León Corp SpA",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/portal/609/w3-article-87726.html",
+        "fecha": "2025-11-18"
+      },
+      {
+        "tipo": "regulador",
+        "titulo": "SERNAC inicia procedimiento compensatorio con empresa automotriz por filtración de datos personales",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/portal/604/w3-article-87727.html",
+        "fecha": "2025-11-18"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "SERNAC",
+        "rol": "Abrió un procedimiento voluntario colectivo, lo declaró fracasado y rechazó el recurso de la empresa",
+        "confirmado": true
+      }
+    ],
+    "notas": "Fusión revisada a mano el 2026-12-23 de las búsquedas de abril y junio. Se mantiene por_confirmar (la búsqueda de abril proponía desmentido): la empresa niega una filtración masiva, pero admite un incidente y el SERNAC lo trata como filtración. Las resoluciones las leyó completas la búsqueda de junio; incluyen el nombre del representante legal, que no se reproduce."
+  }
+]

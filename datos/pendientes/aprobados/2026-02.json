@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "indh-2026-02-05",
+    "organizacion": "Instituto Nacional de Derechos Humanos (INDH)",
+    "sector": "Sector público",
+    "fecha": "2026-02-05",
+    "fecha_incidente": "2026-02-04",
+    "tipo": "otro",
+    "estado": "confirmado",
+    "titulo": "INDH informa incidente informático y descarta que haya información comprometida",
+    "resumen": "El INDH informó que el 4 de febrero de 2026 activó su procedimiento de seguridad digital por un incidente informático, contenido junto a la ANCI. Según el instituto, no hubo información ni infraestructura comprometida, aunque un grupo de ransomware se atribuyó después el ataque.",
+    "detalle": "El Instituto Nacional de Derechos Humanos comunicó que el miércoles 4 de febrero de 2026 activó su procedimiento de seguridad digital tras registrarse un incidente informático. Según el comunicado, sus equipos lo analizaron y contuvieron en coordinación con la Agencia Nacional de Ciberseguridad (ANCI).\n\nEl instituto afirmó que «no existe información ni infraestructura institucional comprometida» y que sus servicios funcionaban con normalidad. En lo citado del comunicado no se precisa el tipo de ataque ni los sistemas involucrados.\n\nSegún el blog especializado Security Chu, el grupo de ransomware The Gentlemen se atribuyó el ataque y el 20 de febrero difundió archivos que serían del INDH. No se encontró una confirmación del instituto sobre esa difusión.\n\nEl 10 de febrero, el CSIRT Nacional publicó una investigación técnica sobre The Gentlemen basada en un incidente en una organización que no nombra. Describe una transferencia de datos anómala que podría indicar extracción de información. El blog la relaciona con el INDH, pero la alerta no lo menciona.",
+    "datos_expuestos": "El INDH sostiene que no hubo información comprometida. Según Security Chu, el grupo atacante difundió archivos que incluirían correos, minutas, denuncias ciudadanas, finiquitos y currículums.",
+    "afectados": null,
+    "respuesta": "Activó su procedimiento de seguridad digital, contuvo el incidente en coordinación con la ANCI y afirmó que no hubo información ni infraestructura comprometida y que los servicios operaban con normalidad.",
+    "fuentes": [
+      {
+        "tipo": "oficial",
+        "titulo": "Comunicado",
+        "medio": "Instituto Nacional de Derechos Humanos",
+        "url": "https://www.indh.cl/comunicado/",
+        "fecha": "2026-02-05"
+      },
+      {
+        "tipo": "otro",
+        "titulo": "Instituto Nacional de Derechos Humanos (INDH) sufrió un incidente informático (ransomware)",
+        "medio": "Security Chu",
+        "url": "https://www.security-chu.com/2026/02/incidente-informatico-INDH-Chile.html",
+        "fecha": "2026-02-09"
+      },
+      {
+        "tipo": "regulador",
+        "titulo": "The Gentlemen Ransomware - Investigación de Amenazas",
+        "medio": "CSIRT Nacional",
+        "url": "https://csirt.gob.cl/alertas/aia26-00012/",
+        "fecha": "2026-02-10"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI)",
+        "rol": "Coordinó con el INDH el análisis y la contención del incidente, según el instituto",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Correos y minutas",
+        "confirmado": false,
+        "nota": "Lo afirma Security Chu sobre archivos difundidos por el grupo atacante; el INDH dijo que no hubo información comprometida"
+      },
+      {
+        "dato": "Denuncias ciudadanas",
+        "confirmado": false,
+        "nota": "Lo afirma Security Chu; no se encontró confirmación del INDH"
+      },
+      {
+        "dato": "Finiquitos y currículums",
+        "confirmado": false,
+        "nota": "Lo afirma Security Chu; no se encontró confirmación del INDH"
+      }
+    ],
+    "notas": "REVISAR ANTES DE PUBLICAR: no pude abrir indh.cl/comunicado (error de certificado). El contenido sale del resultado del buscador, que coincide con lo que transcribe Security Chu. Hay que abrirlo y confirmar el titular y la fecha: el 5 de febrero lo indica el blog. No encontré cobertura de prensa general. El estado «confirmado» se refiere al incidente, no a una filtración, que el INDH descartó antes de la supuesta difusión del 20 de febrero. Puse tipo «otro» porque el ransomware solo consta por el grupo y por terceros. La entrada del blog está fechada el 9 de febrero, pero relata hechos del 20, así que fue actualizada.\n\nVistos en febrero y no incluidos porque solo encontré como base foros, sitios criminales o rastreadores: Comunidad Feliz, Aventura Motors, Sociedad Punta del Cobre (Pucobre), Ducasse Comercial, Conectados Chile y Graneles de Chile. El blog muestra una imagen bajo el título «Comunicado Comunidad Feliz» que no pude leer; conviene mirarla.\n\nSobre telecomunicaciones-2026-08-08, ya registrado: el caso se conoció sin nombres de empresas el 23 de febrero, cuando habló el embajador de EE.UU., y el 25 de febrero se informó de la investigación de la Fiscalía Centro Norte. En agosto, 24horas, citando a El Mercurio, nombró también a la constructora Brotec. No lo reenvío porque no pude ver el texto actual de la ficha."
+  },
+  {
+    "actualiza": true,
+    "slug": "clinica-davila-2025-12-19",
+    "titulo": "Clínica Dávila: datos de pacientes robados se publican y enfrenta una demanda colectiva",
+    "resumen": "Clínica Dávila sufrió en diciembre de 2025 un ataque atribuido al grupo Devman, con robo de datos de pacientes. En febrero de 2026 otro grupo publicó unos 180 GB del mismo material, la clínica inició la notificación individual de los afectados y un juzgado declaró admisible una demanda colectiva de Adelco.",
+    "novedad": "Según OhMyGeek, el 20 de febrero de 2026 el grupo LockBit publicó cerca de 180 GB. Interferencia informó en marzo que son los mismos documentos sustraídos en diciembre y que LockBit no se adjudicó el ataque original. Las fuentes no explican la diferencia con los 250 GB informados en diciembre.\n\nEn su respuesta a Interferencia, la clínica dijo haber identificado la información «sustraída y posteriormente divulgada por un tercero no autorizado», que comenzó «el proceso de notificación individual» y que denunció el delito ante el Ministerio Público.\n\nLa Asociación del Consumidor Adelco presentó una demanda colectiva de indemnización de perjuicios (rol C-217-2026). Según el aviso judicial publicado el 2 de diciembre de 2026, el 11° Juzgado Civil de Santiago la declaró admisible el 10 de febrero de 2026. Adelco pide una multa de 300 UTM y, para cada consumidor afectado, 10 UF por daño emergente y 10 UF por daño moral. El aviso da 20 días hábiles desde su publicación para hacerse parte o reservar derechos.",
+    "datos_expuestos": "La clínica reconoce que hubo información de pacientes sustraída y divulgada, sin detallar qué datos. Según la prensa y, de forma preliminar, el SERNAC: fichas clínicas, diagnósticos, exámenes sensibles (incluido VIH), copias de cédulas de identidad y bases operativas.",
+    "respuesta": "Activó protocolos de mitigación, informó a las autoridades, hizo un análisis forense y denunció el delito ante el Ministerio Público. En 2026 dijo haber identificado la información sustraída e inició la notificación individual de los pacientes. No pagó el rescate, según la prensa.",
+    "fuentes": [
+      {
+        "tipo": "regulador",
+        "titulo": "SERNAC oficia a Clínica Dávila tras incidente de ciberseguridad: se filtraron 250 GB de información",
+        "medio": "SERNAC",
+        "url": "https://www.sernac.cl/portal/604/w3-article-87923.html",
+        "fecha": "2025-12-24"
+      },
+      {
+        "tipo": "oficial",
+        "titulo": "Aviso a los consumidores, demanda colectiva rol C-217-2026, 11° Juzgado Civil de Santiago",
+        "medio": "11° Juzgado Civil de Santiago (aviso en Cooperativa Legales)",
+        "url": "https://legales.cooperativa.cl/wp-content/uploads/2026/12/VERSI%C3%93N-IMPRESA-EXTRACTO-ROL-C-217-2026.pdf",
+        "fecha": "2026-12-02"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackers publican información de pacientes de Clínica Dávila robada en diciembre por otro grupo",
+        "medio": "Interferencia",
+        "url": "https://interferencia.cl/articulos/hackers-publican-informacion-de-pacientes-de-clinica-davila-robada-en-diciembre-por-otro",
+        "fecha": "2026-03-18"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Clínica Dávila confirma publicación de 180GB de datos robados por hackers",
+        "medio": "SuperGeek",
+        "url": "https://www.supergeek.cl/noticias/tecnologia/ciberseguridad/clinica-davila-confirma-publicacion-de-180gb-de-datos-robados-por-hackers/2026-03-19/123410.html",
+        "fecha": "2026-03-19"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Hackeo a Clínica Dávila escaló: datos robados en diciembre son liberados totalmente por otro grupo",
+        "medio": "OhMyGeek!",
+        "url": "https://ohmygeek.net/2026/03/20/filtran-todo-el-hackeo-a-clinica-davila/",
+        "fecha": "2026-03-20"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Roban 250 GB de datos confidenciales de pacientes de Clínica Dávila",
+        "medio": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/salud/atencion-privada/roban-250-gb-de-datos-confidenciales-de-pacientes-de-clinica-davila/2025-12-25/185806.html",
+        "fecha": "2025-12-25"
+      }
+    ],
+    "organismos": [
+      {
+        "nombre": "Ministerio Público",
+        "rol": "Recibió la denuncia de la clínica",
+        "confirmado": true
+      },
+      {
+        "nombre": "Asociación del Consumidor Adelco",
+        "rol": "Presentó la demanda colectiva (rol C-217-2026)",
+        "confirmado": true
+      },
+      {
+        "nombre": "11° Juzgado Civil de Santiago",
+        "rol": "Declaró admisible la demanda colectiva el 10 de febrero de 2026",
+        "confirmado": true
+      }
+    ],
+    "datos": [
+      {
+        "dato": "Información de pacientes, sin detalle de qué datos",
+        "confirmado": true,
+        "nota": "La clínica reconoce que fue sustraída y divulgada, según Interferencia"
+      },
+      {
+        "dato": "Bases de datos operativas",
+        "confirmado": false,
+        "nota": "Según el SERNAC, como antecedente preliminar"
+      }
+    ],
+    "notas": "Fusión revisada a mano el 2026-12-23 de las búsquedas de enero y febrero. No se usó el comunicado de davila.cl/comunicados: no se pudo abrir y su texto solo se conoce por la cita de un blog. El aviso judicial lo leyó la búsqueda de enero; incluye nombres de representantes legales, que no se reproducen. El día 20 de febrero lo da solo OhMyGeek."
+  }
+]

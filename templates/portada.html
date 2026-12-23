@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+
+{% block pagina %}p-noticias{% endblock %}
+
+{% macro medidor(r) %}<span class="medidor riesgo-{{ r.clave() }}" aria-hidden="true">{% for lleno in r.cuadros() %}<i{% if lleno %} class="lleno"{% endif %}></i>{% endfor %}</span>{% endmacro %}
+
+{% macro identidad(n) %}{% let s = n.sello() %}{% if let Some(l) = n.logo() %}<span class="logo-org"><img src="{{ l }}" alt="" loading="lazy" decoding="async"></span>{% else %}<span class="sello-org{% if s.chars().count() > 3 %} largo{% endif %}" aria-hidden="true">{{ s }}</span>{% endif %}{% endmacro %}
+
+{% block contenido %}
+<header class="registro-cabecera">
+  <h1 class="titular">Filtraciones de datos en Chile</h1>
+  <p class="entradilla">Casos públicos de filtraciones y ciberataques que exponen datos de personas en Chile, con sus fuentes y el riesgo estimado de cada uno. No publicamos datos filtrados. <span class="actualizado">Actualizado el {{ actualizado }}.</span></p>
+</header>
+
+<section class="registro-bloque" aria-label="Registro de casos">
+<form class="barra-registro" method="get" action="/" role="search" aria-label="Buscar y filtrar casos">
+  {% if f.vista == "organizaciones" %}<input type="hidden" name="vista" value="organizaciones">{% endif %}
+  {% if !f.org.is_empty() %}<input type="hidden" name="org" value="{{ f.org }}">{% endif %}
+  <input type="checkbox" id="ver-filtros" class="oculto"{% if f.cuantos() > 0 %} checked{% endif %} aria-controls="panel-filtros">
+  <div class="barra-fila">
+  <nav class="pestanas" aria-label="Vista">
+    <a href="{{ f.a_vista("casos") }}"{% if f.vista == "casos" %} aria-current="page"{% endif %}>Casos <span class="cuenta">{{ total }}</span></a>
+    <a href="{{ f.a_vista("organizaciones") }}"{% if f.vista == "organizaciones" %} aria-current="page"{% endif %}>Organizaciones <span class="cuenta">{{ organizaciones }}</span></a>
+  </nav>
+
+  <div class="buscador">
+    <label for="q" class="oculto">Buscar organización o dato</label>
+    <svg class="lupa" aria-hidden="true"><use href="/static/iconos.svg#buscar"></use></svg>
+    <input id="q" name="q" type="search" value="{{ f.q }}" placeholder="Buscar organización o dato…" autocomplete="off">
+    <button type="submit" class="oculto">Buscar</button>
+  </div>
+
+    <label for="ver-filtros" class="boton-filtros"><svg aria-hidden="true"><use href="/static/iconos.svg#filtros"></use></svg>Filtros{% if f.cuantos() > 0 %} <span class="cuantos-filtros">{{ f.cuantos() }}</span>{% endif %}</label>
+  </div>
+  <div class="selectores" id="panel-filtros">
+      <label>Año
+        <select name="anio">
+          <option value="">Todos</option>
+          {% for a in anios %}<option{% if f.anio.as_str() == a.as_str() %} selected{% endif %}>{{ a }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Riesgo
+        <select name="riesgo">
+          <option value="">Todos</option>
+          {% for (clave, etiqueta) in f.niveles() %}<option value="{{ clave }}"{% if f.riesgo.as_str() == clave %} selected{% endif %}>{{ etiqueta }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Sector
+        <select name="sector">
+          <option value="">Todos</option>
+          {% for s in sectores %}<option{% if f.sector.as_str() == s.as_str() %} selected{% endif %}>{{ s }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Estado
+        <select name="estado">
+          <option value="">Todos</option>
+          <option value="confirmado"{% if f.estado == "confirmado" %} selected{% endif %}>Confirmado</option>
+          <option value="por_confirmar"{% if f.estado == "por_confirmar" %} selected{% endif %}>Por confirmar</option>
+          <option value="desmentido"{% if f.estado == "desmentido" %} selected{% endif %}>Desmentido</option>
+        </select>
+      </label>
+      <label>Orden
+        <select name="orden">
+          <option value="recientes"{% if f.orden == "recientes" %} selected{% endif %}>Más recientes</option>
+          <option value="antiguas"{% if f.orden == "antiguas" %} selected{% endif %}>Más antiguos</option>
+          <option value="mayor-riesgo"{% if f.orden == "mayor-riesgo" %} selected{% endif %}>Mayor riesgo</option>
+        </select>
+      </label>
+      <label class="casilla"><input type="checkbox" name="repetidas" value="1"{% if f.repetidas %} checked{% endif %}> Con más de un caso</label>
+      <span class="acciones">
+        <button type="submit" class="boton">Aplicar</button>
+        {% if f.activos() || f.orden != "recientes" %}<a href="{{ f.a_vista(f.vista.as_str()) }}" class="limpiar">Limpiar</a>{% endif %}
+      </span>
+    </div>
+</form>
+
+{% if !f.org.is_empty() && f.vista == "casos" %}
+<div class="org-cabecera">
+  {% if let Some(p) = filas.first() %}{% call identidad(p.n) %}{% endcall %}{% endif %}
+  <div>
+    <h2>{{ f.org }}</h2>
+    <p role="status"><b>{{ coincidencias }}</b> {% if coincidencias == 1 %}caso{% else %}casos{% endif %} en el registro · <a href="/?vista=organizaciones">Todas las organizaciones</a></p>
+  </div>
+</div>
+{% else if f.activos() %}
+<p class="resultado" role="status">{% if f.vista == "organizaciones" %}<b>{{ coincidencias_orgs }}</b> {% if coincidencias_orgs == 1 %}organización{% else %}organizaciones{% endif %}{% else %}<b>{{ coincidencias }}</b> de {{ total }} casos{% endif %}{% if !f.q.is_empty() %} para «{{ f.q }}»{% endif %} · <a href="{{ f.a_vista(f.vista.as_str()) }}">Quitar filtros</a></p>
+{% endif %}
+
+{% if f.vista == "organizaciones" %}
+
+{% if orgs.is_empty() %}
+<p class="vacio">Ninguna organización coincide con esos filtros. <a href="/?vista=organizaciones">Ver todas</a>.</p>
+{% else %}
+<table class="registro registro-orgs">
+  <caption class="oculto">Organizaciones del registro</caption>
+  <colgroup><col class="col-org-ancha"><col class="col-casos"><col class="col-fecha"><col class="col-riesgo"><col class="col-ir"></colgroup>
+  <thead>
+    <tr>
+      <th scope="col">Organización</th>
+      <th scope="col" class="c-casos">Casos</th>
+      <th scope="col">Último caso</th>
+      <th scope="col">Mayor riesgo <a class="ayuda" href="/criterios#riesgo" title="Cómo estimamos el riesgo"><span aria-hidden="true">?</span><span class="oculto">Cómo estimamos el riesgo</span></a></th>
+      <th scope="col"><span class="oculto">Ver</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for o in orgs %}
+    <tr>
+      <td class="c-org"><div class="org">{% call identidad(o.ultimo) %}{% endcall %}<span class="org-texto"><a class="org-enlace" href="{{ o.enlace() }}">{{ o.nombre }}</a></span></div></td>
+      <td class="c-casos">{{ o.casos }}</td>
+      <td class="c-fecha"><time datetime="{{ o.ultimo.fecha }}">{{ o.ultimo.fecha_corta() }}</time></td>
+      <td class="c-riesgo">{% call medidor(o.riesgo) %}{% endcall %}<span class="riesgo-texto riesgo-{{ o.riesgo.clave() }}">{{ o.riesgo.etiqueta() }}</span></td>
+      <td class="c-ir"><svg aria-hidden="true"><use href="/static/iconos.svg#flecha"></use></svg></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% if !f.todos && !f.activos() && organizaciones > orgs.len() %}
+<p class="ver-todos"><a href="{{ f.ver_todos() }}">Ver las {{ organizaciones }} organizaciones <svg aria-hidden="true"><use href="/static/iconos.svg#flecha"></use></svg></a></p>
+{% endif %}
+{% endif %}
+
+{% else %}
+
+{% if filas.is_empty() %}
+<p class="vacio">Ningún caso coincide con esos filtros. Prueba con el nombre de la organización o un tipo de dato, o <a href="/">vuelve a la lista completa</a>.</p>
+{% else %}
+<table class="registro">
+  <caption class="oculto">Casos del registro</caption>
+  <colgroup><col class="col-fecha"><col class="col-org"><col class="col-datos"><col class="col-riesgo"><col class="col-ir"></colgroup>
+  <thead>
+    <tr>
+      <th scope="col"><a class="orden{% if f.orden != "mayor-riesgo" %} activo{% endif %}" href="{% if f.orden == "recientes" %}{{ f.a_orden("antiguas") }}{% else %}{{ f.a_orden("recientes") }}{% endif %}">Fecha <span aria-hidden="true">{% if f.orden == "antiguas" %}↑{% else %}↓{% endif %}</span><span class="oculto">{% if f.orden == "recientes" %}, ordenar de la más antigua a la más reciente{% else %}, ordenar de la más reciente a la más antigua{% endif %}</span></a></th>
+      <th scope="col">Organización</th>
+      <th scope="col">Datos expuestos</th>
+      <th scope="col"><a class="orden{% if f.orden == "mayor-riesgo" %} activo{% endif %}" href="{{ f.a_orden("mayor-riesgo") }}">Riesgo <span aria-hidden="true">↓</span><span class="oculto">, ordenar de mayor a menor riesgo</span></a> <a class="ayuda" href="/criterios#riesgo" title="Cómo estimamos el riesgo"><span aria-hidden="true">?</span><span class="oculto">Cómo estimamos el riesgo</span></a></th>
+      <th scope="col"><span class="oculto">Ver</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for fila in filas %}
+    {% let n = fila.n %}
+    <tr class="caso-{{ n.estado }}">
+      <td class="c-fecha"><time datetime="{{ n.fecha }}">{{ n.fecha_corta() }}</time></td>
+      <td class="c-org"><div class="org">{% call identidad(n) %}{% endcall %}<span class="org-texto"><a class="org-enlace" href="/noticia/{{ n.slug }}">{{ n.organizacion }}</a>{% if n.estado == "desmentido" %}<span class="marca marca-desmentido">{{ n.estado_texto() }}</span>{% endif %}</span></div></td>
+      <td class="c-datos"><div class="datos-recorte">{% if fila.datos.is_empty() %}<span class="sin-dato">Sin detalle público</span>{% else %}{% for d in fila.datos %}{% if !loop.first %}, {% endif %}{{ d }}{% endfor %}{% if fila.mas > 0 %} <span class="sin-dato">y {{ fila.mas }} más</span>{% endif %}{% endif %}</div></td>
+      <td class="c-riesgo">{% call medidor(fila.riesgo) %}{% endcall %}<span class="riesgo-texto riesgo-{{ fila.riesgo.clave() }}">{{ fila.riesgo.etiqueta() }}</span></td>
+      <td class="c-ir"><svg aria-hidden="true"><use href="/static/iconos.svg#flecha"></use></svg></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% if !f.todos && !f.activos() && total > filas.len() %}
+<p class="ver-todos"><a href="{{ f.ver_todos() }}">Ver los {{ total }} casos <svg aria-hidden="true"><use href="/static/iconos.svg#flecha"></use></svg></a></p>
+{% endif %}
+{% endif %}
+
+{% endif %}
+
+<p class="nota-riesgo">El riesgo es nuestra estimación del daño posible para las personas según los datos que se mencionan, confirmados o no. No es una valoración oficial. <a href="/criterios#riesgo">Cómo estimamos el riesgo</a>.</p>
+</section>
+
+<nav class="guias" aria-label="Guías">
+  <a class="guia-link" href="/que-hacer">
+    <strong>¿Se filtraron tus datos?</strong>
+    <span>Qué hacer según los datos expuestos, y dónde reclamar o denunciar.</span>
+  </a>
+  <a class="guia-link" href="/reportar">
+    <strong>Reporta un caso</strong>
+    <span>De forma anónima: sin IP ni cookies. Lo revisamos antes de publicar.</span>
+  </a>
+  <a class="guia-link" href="/leyes-y-normas">
+    <strong>¿Quién multa y cuánto?</strong>
+    <span>Plazos para reportar, quién fiscaliza y qué deben contarte las empresas.</span>
+  </a>
+</nav>
+{% endblock %}
