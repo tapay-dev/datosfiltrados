@@ -5,3 +5,4 @@
 /.playwright-mcp
 # Configuración local: el comando del agente de búsqueda.
 /jobs/buscador.local
+__pycache__/
