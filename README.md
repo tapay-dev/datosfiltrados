@@ -40,7 +40,7 @@ Nunca adjuntes datos filtrados ni enlaces a sitios de filtración, ni en *issues
 
 ## Levantarlo en local
 
-Hace falta [Rust](https://rustup.rs) (edición 2024).
+Hace falta [Rust](https://rustup.rs) estable y reciente (1.85 o más nuevo). Con `rustup update` quedas en la última versión.
 
 ```bash
 cargo run
