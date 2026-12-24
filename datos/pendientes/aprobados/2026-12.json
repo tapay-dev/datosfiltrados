@@ -1,255 +1,164 @@
 [
   {
-    "slug": "latam-airlines-2026-12-15",
-    "organizacion": "LATAM Airlines",
-    "sector": "Transporte",
+    "slug": "nuso-2026-12-15",
+    "organizacion": "Nuso",
+    "sector": "Sin determinar",
     "fecha": "2026-12-15",
-    "fecha_incidente": "2026-12-14",
-    "tipo": "otro",
-    "estado": "por_confirmar",
-    "titulo": "Caída de los canales digitales de LATAM: la empresa no explicó la causa",
-    "resumen": "Entre el 14 y el 18 de diciembre de 2026, el sitio web y la aplicación de LATAM Airlines presentaron intermitencias que dejaron sin servicio la compra de pasajes, el check-in en línea y LATAM Pass en Chile, Perú, Colombia y Brasil. La compañía no informó la causa y algunos medios especializados plantearon la posibilidad de un ciberataque, sin confirmación.",
-    "detalle": "Según Diario Financiero y BioBioChile, el 15 de diciembre de 2026 el sitio web y la aplicación móvil de LATAM Airlines estaban fuera de servicio. En su propio aviso en el sitio, citado por BioBioChile, la aerolínea señalaba que la compra de pasajes, los canjes y los servicios de LATAM Pass no estaban disponibles. La empresa habló solo de «intermitencias en algunos de sus sistemas», recomendó llegar con más anticipación al aeropuerto y hacer el check-in en los mostradores, y habilitó atención por WhatsApp, según los mismos medios y Pauta.\n\nDe acuerdo con el medio especializado El Aéreo, durante el martes 15 algunos medios informaron la posibilidad de un ciberataque, «sin tener claridad si los problemas estaban asociados a esta amenaza»; el mismo artículo subraya que LATAM no precisó el origen de las fallas. Ni Diario Financiero ni BioBioChile mencionan un ciberataque o un incidente de seguridad.\n\nSegún el boletín NewsChu del 20 de diciembre, que cita un comunicado de la aerolínea del 18 de diciembre, las intermitencias se extendieron entre el 14 y el 18 de diciembre, los vuelos no se vieron afectados y la compañía informó el restablecimiento de sus sistemas críticos. Hasta el cierre de esta búsqueda no hay información oficial sobre la causa ni sobre afectación de datos de pasajeros.",
-    "datos_expuestos": "No hay reportes de datos expuestos. Según el comunicado de la aerolínea citado por NewsChu, las interrupciones no comprometieron la seguridad de las operaciones ni las cuentas, millas y beneficios de LATAM Pass.",
-    "afectados": null,
-    "respuesta": "LATAM reconoció públicamente las intermitencias, derivó la atención a mostradores y WhatsApp, pidió disculpas por los inconvenientes y, según su comunicado del 18 de diciembre citado por NewsChu, informó el restablecimiento de sus sistemas críticos sin entregar detalles técnicos ni explicar el origen de la falla.",
-    "fuentes": [
-      {
-        "tipo": "prensa",
-        "titulo": "Latam Airlines reporta caída de su sitio web y app, pero dice que mantiene sus vuelos operando con normalidad",
-        "medio": "Diario Financiero",
-        "url": "https://www.df.cl/empresas/industria/latam-airlines-reporta-caida-de-su-sitio-web-y-app-pero-mantiene-sus",
-        "fecha": "2026-12-15"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Fallas en sistemas digitales de Latam Airlines complican gestión de servicios a pasajeros",
-        "medio": "BioBioChile",
-        "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/15/fallas-en-sistemas-digitales-de-latam-airlines-complican-gestion-de-servicios-a-pasajeros.shtml",
-        "fecha": "2026-12-15"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "LATAM confirma problemas en sus plataformas y sugieren llegar con mayor anticipación al aeropuerto",
-        "medio": "Pauta",
-        "url": "https://www.pauta.cl/actualidad/2026/12/15/latam-confirma-problemas-en-sus-plataformas-y-sugieren-llegar-con-mayor-anticipacion-al-aeropuerto.html",
-        "fecha": "2026-12-15"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "LATAM completa un día de fallas tecnológicas que afectan sus plataformas y servicios digitales",
-        "medio": "El Aéreo",
-        "url": "https://elaereo.com/2026/12/latam-completa-un-dia-de-fallas-tecnologicas-que-afectan-sus-plataformas-y-servicios-digitales/",
-        "fecha": null
-      },
-      {
-        "tipo": "otro",
-        "titulo": "Boletín Informativo [10] NewsChu",
-        "medio": "NewsChu (Substack)",
-        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-10",
-        "fecha": "2026-12-20"
-      }
-    ],
-    "organismos": [],
-    "datos": [],
-    "riesgo": "",
-    "riesgo_nota": "",
-    "sigla": "",
-    "notas": "Caso dudoso en cuanto a su naturaleza: ningún medio confirmó un ciberataque ni una brecha de datos, y LATAM solo habló de «intermitencias». La mención a un posible ciberataque viene de El Aéreo, que a su vez atribuye la hipótesis a «algunos medios» sin identificarlos; Diario Financiero, BioBioChile y Pauta no la recogen. Se incluye como por_confirmar por analogía con el caso de AFP Cuprum, pero puede tratarse de una falla técnica sin relación con seguridad: conviene revisar antes de publicar. No encontré el comunicado oficial del 18 de diciembre en el sitio de LATAM; la referencia proviene del boletín NewsChu, que lo cita. Revisar si LATAM Airlines tiene logo en static/logos/logos.tsv; si no, queda pendiente anotar fuente, licencia y autor."
-  },
-  {
-    "slug": "itau-2026-12-10",
-    "organizacion": "Banco Itaú Chile",
-    "sector": "Banca",
-    "fecha": "2026-12-10",
-    "fecha_incidente": "2026-12-07",
-    "tipo": "credenciales",
-    "estado": "confirmado",
-    "titulo": "Itaú se querella por fraude de $1.046 millones con credenciales de una jefa de operaciones",
-    "resumen": "Banco Itaú presentó una querella por un fraude de $1.046.380.200 cometido el 7 de diciembre de 2026 en su sucursal de Las Condes. Según el escrito citado por la prensa, una cajera usó las credenciales de su jefa de operaciones para validar en la plataforma bancaria depósitos de cheques como si fueran efectivo, mientras un grupo de personas distraía al personal del mesón.",
-    "detalle": "Según la querella del banco reseñada por The Clinic y Enfoque Digital, la mañana del 7 de diciembre de 2026 un grupo coordinado se presentó en la sucursal de Las Condes de Banco Itaú. Cuatro personas provocaron un alboroto dejando caer monedas en el mesón de cajas, con el propósito aparente de distraer a los funcionarios, mientras se ingresaban dos operaciones de depósito a cuentas de empresas de servicios informáticos. En total se retiraron $1.046.380.200.\n\nLa clave del fraude, de acuerdo con el mismo relato, fue informática: la cajera habría ingresado las operaciones marcando los montos como efectivo y no como documentos, con lo que el dinero quedó acreditado de inmediato y sin la retención que corresponde al canje de cheques. Para autorizar operaciones de ese monto se requería un perfil superior, y según el banco la validación se hizo con las credenciales de la jefa de operaciones de la sucursal. Itaú señala en la querella que aún investiga cómo la funcionaria obtuvo esas claves.\n\nLa acción penal se presentó ante el 4° Juzgado de Garantía de Santiago contra tres personas, entre ellas la cajera, y vincula a dos empresas que recibieron los fondos. Según Enfoque Digital, la Fiscalía Local de Las Condes coordina las diligencias, con revisión de cámaras, registros de transacciones y seguimiento de los flujos de dinero posteriores. Revista Seguridad & Defensa agrega que los documentos presentados en el mesón habrían sido cheques clonados del banco BCI, dato que no aparece en las demás publicaciones revisadas.",
-    "datos_expuestos": "No hay antecedentes de datos personales de clientes expuestos. Lo comprometido fueron credenciales internas: las claves de la jefa de operaciones de la sucursal, usadas para autorizar las operaciones.",
-    "afectados": null,
-    "respuesta": "Banco Itaú presentó una querella criminal ante el 4° Juzgado de Garantía de Santiago contra tres personas y declaró que investiga cómo se obtuvieron las credenciales de la jefa de operaciones. Según Enfoque Digital, reforzó los protocolos de auditoría en sus sucursales. No ha emitido un comunicado público sobre el caso.",
-    "fuentes": [
-      {
-        "tipo": "prensa",
-        "titulo": "Un alboroto con monedas, una cajera imputada y dos empresas involucradas: el cinematográfico y millonario fraude a Banco Itaú en Las Condes",
-        "medio": "The Clinic",
-        "url": "https://www.theclinic.cl/2026/12/10/un-alboroto-con-monedas-una-cajera-imputada-y-dos-empresas-involucradas-el-cinematografico-y-millonario-fraude-a-banco-itau-en-las-condes/",
-        "fecha": "2026-12-10"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Fraude millonario a Banco Itaú en Las Condes: cajera imputada y dos empresas vinculadas a maniobra con monedas",
-        "medio": "Enfoque Digital",
-        "url": "https://enfoquedigital.cl/fraude-millonario-a-banco-itau-en-las-condes-cajera-imputada-y-dos-empresas-vinculadas-a-maniobra-con-monedas/",
-        "fecha": "2026-12-10"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Caso fraude en Banco Itaú, las principales conclusiones y lecciones del incidente",
-        "medio": "Revista Seguridad & Defensa",
-        "url": "https://revistaseguridad.cl/2026/12/11/caso-fraude-en-banco-itau-las-principales-conclusiones-y-lecciones-del-incidente/",
-        "fecha": "2026-12-11"
-      }
-    ],
-    "organismos": [
-      {
-        "nombre": "4° Juzgado de Garantía de Santiago",
-        "rol": "Recibió la querella criminal del banco contra tres personas",
-        "confirmado": true
-      },
-      {
-        "nombre": "Fiscalía Local de Las Condes",
-        "rol": "Coordina las diligencias de la investigación, según Enfoque Digital",
-        "confirmado": false
-      },
-      {
-        "nombre": "BCI",
-        "rol": "Banco al que pertenecerían los cheques clonados presentados en el mesón, según Revista Seguridad & Defensa",
-        "confirmado": false
-      }
-    ],
-    "datos": [
-      {
-        "dato": "Credenciales de acceso de una jefa de operaciones de sucursal",
-        "confirmado": true,
-        "nota": "Según la querella del banco citada por The Clinic; Itaú dice investigar aún cómo se obtuvieron"
-      }
-    ],
-    "riesgo": "",
-    "riesgo_nota": "",
-    "notas": "Verificar si Banco Itaú Chile ya tiene logo en static/logos/logos.tsv (existe la ficha itau-2024-07-09). Discrepancias y vacíos: (1) el monto $1.046.380.200 y el uso de las credenciales de la jefa de operaciones provienen de la querella citada por la prensa, no de un comunicado del banco, que no se ha pronunciado públicamente; (2) solo Revista Seguridad & Defensa menciona que los documentos eran cheques clonados de BCI y que la cajera actuó en complicidad: el resto habla de una cajera imputada sin precisar el origen de los cheques; (3) no se sabe cómo se obtuvieron las claves de la jefa de operaciones (¿entrega voluntaria, robo, mala práctica de resguardo?); (4) la URL de The Clinic devuelve 403 a lectores automáticos, el contenido se verificó por buscador y por la réplica de Enfoque Digital. Revisar si en enero hay formalización, para actualizar la ficha."
-  },
-  {
-    "slug": "gajardo-consultores-2026-12-04",
-    "organizacion": "Gajardo Consultores",
-    "sector": "Servicios profesionales",
-    "fecha": "2026-12-04",
     "fecha_incidente": null,
     "tipo": "ransomware",
     "estado": "por_confirmar",
-    "titulo": "El grupo The Gentlemen reclama un ataque a la consultora Gajardo Consultores",
-    "resumen": "A comienzos de diciembre de 2026 el grupo de ransomware The Gentlemen incluyó a la consultora contable y tributaria chilena Gajardo Consultores en su sitio de filtraciones. La empresa no se ha pronunciado y no hay confirmación independiente del ataque.",
-    "detalle": "El boletín NewsChu del 5 de diciembre de 2026, del sitio especializado Security-CHU, informó que el grupo de ransomware The Gentlemen publicó a Gajardo Consultores (Chile) en su sitio de filtraciones. El boletín de la newsletter Me Filtraron correspondiente a la tercera semana de diciembre también registra a Gajardo Consultores como víctima reclamada por ese actor, junto con Fundación Integra.\n\nNinguna de las dos publicaciones entrega detalles sobre qué información habría sido sustraída, el volumen comprometido ni la fecha del ataque, y ambas se basan en el aviso del propio grupo criminal, no en una verificación independiente. The Gentlemen opera con doble extorsión: cifra archivos y amenaza con publicar la información robada.\n\nNo encontré pronunciamientos de la empresa ni cobertura de medios generales, ni registros de denuncias ante la Fiscalía, la PDI o la ANCI asociadas a este caso.",
-    "datos_expuestos": "No hay información pública sobre qué datos habrían sido sustraídos.",
+    "titulo": "El grupo Play incluye a la empresa Nuso, identificada como chilena, en su sitio de filtraciones",
+    "resumen": "Según el medio especializado CiberLATAM, el 15 de diciembre de 2026 el grupo de ransomware Play incluyó en su sitio de filtraciones a Nuso, a la que describe como una empresa chilena. No hay confirmación independiente de una intrusión ni pronunciamiento de la compañía.",
+    "detalle": "CiberLATAM informó el 17 de diciembre de 2026 que tres plataformas de seguimiento de ransomware (Ransomware.live, OffSet7 y Prompt IT Intel) coincidían en que el grupo Play había listado a Nuso como víctima en Chile el 15 de diciembre de 2026. En una segunda nota del mismo día, el medio se refiere a «la empresa chilena Nuso» junto a otro listado del grupo TheGentlemen contra la costarricense ITS InfoCom, del 11 de diciembre.\n\nEl propio medio subraya que lo único públicamente verificable es la existencia del reclamo en el sitio de filtraciones: no hay verificación independiente de un compromiso de sistemas ni de una exfiltración de datos, y no se conoce el volumen ni el contenido del material que el grupo dice tener. No se registra declaración pública de la empresa ni de autoridades chilenas, y ningún medio general chileno ha cubierto el caso hasta ahora.",
+    "datos_expuestos": "No hay información pública sobre qué datos estarían comprometidos: el grupo no detalló el contenido y ninguna fuente independiente lo verificó.",
     "afectados": null,
-    "respuesta": "No se conocen declaraciones ni comunicados de la empresa.",
+    "respuesta": "No consta un pronunciamiento público de la empresa, según CiberLATAM.",
     "fuentes": [
       {
         "tipo": "otro",
-        "titulo": "Boletín Informativo [8] NewsChu",
-        "medio": "NewsChu (Substack) / Security-CHU",
-        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-8",
-        "fecha": "2026-12-05"
+        "titulo": "Nuso: Play la habría listado en Chile",
+        "medio": "CiberLATAM",
+        "url": "https://ciberlatam.com/noticias/nuso-play-habria-listado-chile",
+        "fecha": "2026-12-17"
       },
       {
         "tipo": "otro",
-        "titulo": "Filtraciones de Diciembre",
-        "medio": "Me Filtraron",
-        "url": "https://news.mefiltraron.com/p/filtraciones-de-diciembre-43c",
-        "fecha": null
+        "titulo": "Play y TheGentlemen apuntan a Nuso e ITS InfoCom",
+        "medio": "CiberLATAM",
+        "url": "https://ciberlatam.com/noticias/play-thegentlemen-apuntan-nuso-infocom",
+        "fecha": "2026-12-17"
       }
     ],
     "organismos": [],
     "datos": [],
     "riesgo": "",
     "riesgo_nota": "",
-    "sigla": "",
-    "notas": "Caso sostenido solo por dos newsletters especializadas que reportan la publicación del grupo criminal en su sitio de filtraciones; no hay confirmación de la empresa ni cobertura de medios generales. Si el criterio del registro es más estricto con este tipo de fuentes, correspondería descartarlo. Rastreadores de ransomware (que no uso como fuente) estiman el ataque el 2 de diciembre y el reclamo el 4 de diciembre; por eso `fecha_incidente` queda en null. Por el giro de la empresa (asesoría contable, tributaria y laboral a pymes, según los rastreadores) un ataque podría involucrar datos tributarios y laborales de terceros, pero eso no está verificado. Sin logo conocido: queda pendiente para revisión."
+    "notas": "Caso débil, publicado solo por un medio especializado que a su vez se apoya en rastreadores de sitios de filtraciones. Dos dudas de fondo antes de publicarlo: (1) CiberLATAM habla de «la empresa chilena Nuso», pero no describe su rubro, y el dominio que los rastreadores asocian a la víctima (nuso.cloud) corresponde a un proveedor de comunicaciones en la nube con presencia en Estados Unidos, por lo que la etiqueta de país podría venir de metadatos del rastreador y no de una verificación; (2) ningún medio chileno general ni la empresa han dicho nada. Si no se logra identificar a una organización chilena concreta, recomiendo no publicar. Por la misma regla dejé fuera el listado del grupo Ammit contra «Workmate + ITVis» del 23 de diciembre de 2026 (empresas chilenas que operan SUCAL, la plataforma de acreditación laboral de Codelco y otras mineras): solo aparece en rastreadores de sitios de filtraciones, sin cobertura periodística ni confirmación, aunque conviene seguirlo porque, de confirmarse, tocaría datos de trabajadores de faenas mineras. Sin logo en logos.tsv: queda anotado para revisión, no se descargó ninguno.",
+    "sigla": ""
   },
   {
-    "actualiza": true,
-    "slug": "fundacion-integra-2026-12-12",
-    "tipo": "ransomware",
-    "estado": "confirmado",
-    "resumen": "Fundación Integra confirmó un incidente de ciberseguridad ocurrido el 27 de noviembre de 2026 que afectó sus plataformas digitales y, según T13, dificultó el pago de las remuneraciones de diciembre. El grupo de ransomware WallStreet la incluyó en su sitio de filtraciones el 1 de diciembre y el 8 de diciembre publicó información que, según el sitio especializado Security-CHU, corresponde a nóminas, certificados y cédulas de identidad de personal y a documentación de jardines infantiles.",
-    "novedad": "El 1 de diciembre de 2026, el grupo de ransomware WallStreet incluyó a Fundación Integra en su sitio de filtraciones de la dark web y, al vencer su cuenta regresiva, el 8 de diciembre publicó la información que dice haber sustraído, según el sitio especializado Security-CHU. Ese medio estima el volumen en torno a 96 GB, con reservas sobre la cifra exacta, y describe material organizado por regiones y clasificado como de infraestructura, jurídico y pedagógico: nóminas de personal, certificados (de antecedentes, de título y de inhabilidades), cédulas de identidad de trabajadores e información de jardines infantiles. Según la misma publicación, hasta ese momento no se observaron datos de niños ni de apoderados.\n\nSecurity-CHU señala que la fundación emitió comunicados sobre la recuperación de sus sistemas, pero no se pronunció sobre la presencia de datos personales robados en la dark web. En su boletín del 20 de diciembre de 2026, el mismo autor indicaba que el sitio web institucional aún no había sido restablecido.",
-    "datos_expuestos": "Según Security-CHU, entre el material publicado hay nóminas de personal, cédulas de identidad de trabajadores, certificados de antecedentes, de título y de inhabilidades, y documentación de jardines infantiles por región. El mismo sitio indica que no observó datos de niños ni de apoderados.",
+    "slug": "operacion-silent-payout-2026-12-04",
+    "organizacion": "Varias organizaciones chilenas (Operación Silent Payout)",
+    "sector": "Varios",
+    "fecha": "2026-12-04",
+    "fecha_incidente": "2026-07-24",
+    "tipo": "credenciales",
+    "estado": "por_confirmar",
+    "titulo": "Informe «Silent Payout» describe fraude por $249 millones en un riel de pagos chileno",
+    "resumen": "La firma de inteligencia de amenazas Hunt.io publicó a comienzos de diciembre de 2026 un informe sobre una campaña de fraude de pagos centrada en Chile, en la que se habrían movido unos $249 millones (US$265 mil) usando un certificado de pagos y una clave de firma robados. Según el reporte, los operadores también interceptaron códigos OTP de clientes bancarios desde una plataforma chilena de envío masivo de SMS y automatizaron accesos a la consola del Registro Civil (SRCEI) y a cuentas de ClaveÚnica; ninguna organización chilena se ha pronunciado.",
+    "detalle": "El 4 de diciembre de 2026, según la cobertura de Security Affairs, la firma Hunt.io publicó el informe «Operation Silent Payout», sobre una campaña de fraude financiero que habría afectado a instituciones financieras y plataformas de pago de al menos nueve países, con Chile en el centro. De acuerdo con esa cobertura y con la de GBHackers del 7 de diciembre, los operadores habrían usado una clave de firma y un certificado mTLS robados para enviar 49 solicitudes de pago aceptadas por un riel bancario chileno en producción, a favor de 44 empresas beneficiarias, por unos CLP 249 millones (alrededor de US$265 mil), todo dentro de una hora el 24 de julio de 2026.\n\nSegún GBHackers, entre el material revisado por Hunt.io había 23.259 registros de sesiones de phishing asociadas a kits que suplantaban a Correos de Chile, 78 códigos OTP interceptados, 1.027 cuentas con semillas TOTP y 11.102 registros de clientes de puntos de venta, además de números de tarjeta, CVV y PIN. El boletín chileno NewsChu del 5 de diciembre resumió que los atacantes habrían comprometido una plataforma chilena de envío masivo de SMS usada por bancos, AFP y retailers, forjando sesiones administrativas con credenciales robadas y secretos escritos en el código para leer los mensajes con códigos de un solo uso.\n\nLa parte del informe referida al Estado describe, según Security Affairs, un bot de Telegram que automatizaba el acceso a la consola del Servicio de Registro Civil e Identificación (SRCEI) con credenciales de funcionarios comprometidas, permitiendo obtener fotografías de cédulas y registros de enrolamiento, y cambiar el correo de recuperación asociado a cuentas de ClaveÚnica. Hunt.io señala haber hecho divulgación coordinada con CERT nacionales antes de publicar. A la fecha de esta revisión no hay pronunciamiento público del Registro Civil, de la Secretaría de Gobierno Digital, de la ANCI ni de las plataformas de pago y SMS involucradas, que el informe no identifica por nombre.",
+    "datos_expuestos": "Según la cobertura del informe de Hunt.io: números de tarjeta, CVV, PIN y códigos OTP de clientes bancarios, semillas TOTP, registros de clientes de puntos de venta y registros de sesiones de phishing. En el componente estatal, fotografías de cédulas de identidad y registros de enrolamiento obtenidos desde la consola del SRCEI, y la posibilidad de cambiar el correo de recuperación de cuentas de ClaveÚnica.",
+    "afectados": null,
+    "respuesta": "Ninguna de las organizaciones chilenas mencionadas se ha pronunciado públicamente. Hunt.io afirma haber coordinado la divulgación con equipos de respuesta a incidentes nacionales antes de publicar el informe.",
     "fuentes": [
       {
+        "tipo": "otro",
+        "titulo": "Operation Silent Payout: Payment Fraud Across Latin America and Beyond, and a Quarter-Million-Dollar Theft",
+        "medio": "Hunt.io",
+        "url": "https://hunt.io/blog/operation-silent-payout-payment-fraud-latin-america",
+        "fecha": "2026-12-04"
+      },
+      {
         "tipo": "prensa",
-        "titulo": "Ciberataque a Fundación Integra Chile: WallStreet publica datos de jardines infantiles y empleados",
-        "medio": "Security-CHU",
-        "url": "https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html",
-        "fecha": "2026-12-08"
+        "titulo": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
+        "medio": "Security Affairs",
+        "url": "https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html",
+        "fecha": "2026-12-04"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Operation Silent Payout Exposes Banking OTPs and Payment Systems Across Nine Countries",
+        "medio": "GBHackers",
+        "url": "https://gbhackers.com/operation-silent-payout-exposes-banking-otps-and-payment-systems-across-nine-countries/",
+        "fecha": "2026-12-07"
       },
       {
         "tipo": "otro",
-        "titulo": "Boletín Informativo [10] NewsChu",
-        "medio": "NewsChu (Substack)",
-        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-10",
-        "fecha": "2026-12-20"
-      }
-    ],
-    "organismos": [],
-    "datos": [
-      {
-        "dato": "Nóminas de personal",
-        "confirmado": false,
-        "nota": "Según Security-CHU, que revisó la publicación del grupo WallStreet."
-      },
-      {
-        "dato": "Cédula de identidad de trabajadores",
-        "confirmado": false,
-        "nota": "Según Security-CHU."
-      },
-      {
-        "dato": "Certificados de antecedentes, de título y de inhabilidades",
-        "confirmado": false,
-        "nota": "Según Security-CHU."
-      },
-      {
-        "dato": "Documentación interna de jardines infantiles (infraestructura, jurídica y pedagógica)",
-        "confirmado": false,
-        "nota": "Según Security-CHU."
-      }
-    ],
-    "riesgo": "",
-    "riesgo_nota": "",
-    "notas": "La atribución a WallStreet y el contenido publicado provienen de Security-CHU (medio especializado) a partir del sitio de filtraciones del grupo; la fundación no ha confirmado ni desmentido que haya datos personales publicados, por lo que los elementos de `datos` quedan como no confirmados. El tipo se cambia a ransomware por esta atribución. El volumen de 96 GB es una estimación del propio medio, que la plantea con signos de interrogación. No verifiqué por fuente oficial si el sitio web seguía caído después del 20 de diciembre."
-  },
-  {
-    "actualiza": true,
-    "slug": "anglo-american-los-bronces-2026-12-22",
-    "novedad": "El 23 de diciembre de 2026, tras la declaración como imputado del CEO global de Anglo American, Duncan Wanblad, ante la Fiscalía Metropolitana Oriente, el Ministerio Público confirmó que abrió una arista por el presunto ciberataque a la compañía. La fiscal especializada en medio ambiente Ana María Aldana señaló que las diligencias por ese hecho están a cargo de Cibercrimen, según recogieron El Desconcierto, Meganoticias y Radio Concierto.\n\nLa indagatoria por el presunto ciberataque corre en paralelo a la investigación principal por los derrames al río Mapocho y al estero San Francisco ocurridos el 25 y 27 de noviembre y el 18 de diciembre de 2026, en la que la Fiscalía trabaja con un equipo multidisciplinario. Al 23 de diciembre, la empresa seguía sin confirmar públicamente una filtración de datos o una vulneración de sus sistemas.",
-    "fuentes": [
-      {
-        "tipo": "prensa",
-        "titulo": "Sin cautelares para CEO de Anglo American: Fiscalía indaga tres hechos y abre arista por presunto ciberataque",
-        "medio": "El Desconcierto",
-        "url": "https://eldesconcierto.cl/actualidad/sin-cautelares-ceo-anglo-american-fiscalia-indaga-tres-hechos-y-abre-arista-presunto-ciberataque-n5465191",
-        "fecha": "2026-12-23"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Fiscalía revela nuevos detalles tras declaración del CEO de Anglo American: Investigan presunto ciberataque",
-        "medio": "Meganoticias",
-        "url": "https://www.meganoticias.cl/nacional/539348-fiscalia-revela-nuevos-detalles-tras-declaracion-de-ceo-de-anglo-american-duncan-wanblad-derrames-los-bronces-23-12-2026.html",
-        "fecha": "2026-12-23"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Ciberataque, muerte de animales y derrames: las nuevas líneas de investigación que complican a Anglo American",
-        "medio": "Radio Concierto",
-        "url": "https://www.concierto.cl/2026/12/ciberataque-muerte-de-animales-y-derrames-las-nuevas-lineas-de-investigacion-que-complican-a-anglo-american",
-        "fecha": "2026-12-23"
+        "titulo": "Boletín Informativo [8] NewsChu",
+        "medio": "NewsChu",
+        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-8",
+        "fecha": "2026-12-05"
       }
     ],
     "organismos": [
       {
-        "nombre": "Ministerio Público (Fiscalía Metropolitana Oriente)",
-        "rol": "Abrió una arista por el presunto ciberataque, según declaró la fiscal Ana María Aldana el 23 de diciembre de 2026",
-        "confirmado": true
+        "nombre": "Servicio de Registro Civil e Identificación",
+        "rol": "Organismo cuya consola SRCEI habría sido accedida con credenciales de funcionarios comprometidas, según el informe de Hunt.io citado por Security Affairs; no se ha pronunciado",
+        "confirmado": false
       },
       {
-        "nombre": "Cibercrimen",
-        "rol": "Tiene a su cargo las diligencias por el presunto ciberataque, según la fiscal Ana María Aldana",
+        "nombre": "Secretaría de Gobierno Digital (ClaveÚnica)",
+        "rol": "Según el informe, el bot permitía cambiar el correo de recuperación de cuentas de ClaveÚnica; no se ha pronunciado",
+        "confirmado": false
+      },
+      {
+        "nombre": "Correos de Chile",
+        "rol": "Marca suplantada en los kits de phishing cuyos registros de sesión encontró Hunt.io, según GBHackers; no implica una vulneración de sus sistemas",
+        "confirmado": false
+      },
+      {
+        "nombre": "Agencia Nacional de Ciberseguridad (ANCI) / CSIRT Nacional",
+        "rol": "Hunt.io dice haber coordinado la divulgación con CERT nacionales antes de publicar; no hay declaración pública sobre el caso",
         "confirmado": false
       }
     ],
+    "datos": [
+      {
+        "dato": "Números de tarjeta, CVV y PIN",
+        "confirmado": false,
+        "nota": "Según el informe de Hunt.io, en la cobertura de GBHackers"
+      },
+      {
+        "dato": "Códigos OTP de autenticación bancaria",
+        "confirmado": false,
+        "nota": "78 códigos interceptados, según GBHackers citando a Hunt.io"
+      },
+      {
+        "dato": "Semillas TOTP de cuentas",
+        "confirmado": false,
+        "nota": "1.027 cuentas, según GBHackers citando a Hunt.io"
+      },
+      {
+        "dato": "Registros de clientes de puntos de venta",
+        "confirmado": false,
+        "nota": "11.102 registros, según GBHackers citando a Hunt.io"
+      },
+      {
+        "dato": "Fotografías de cédulas de identidad y registros de enrolamiento",
+        "confirmado": false,
+        "nota": "Obtenidas desde la consola del SRCEI mediante un bot, según Hunt.io en la cobertura de Security Affairs"
+      },
+      {
+        "dato": "Credenciales y correo de recuperación de cuentas de ClaveÚnica",
+        "confirmado": false,
+        "nota": "Según Hunt.io en la cobertura de Security Affairs y GBHackers"
+      },
+      {
+        "dato": "Registros de sesiones de phishing con datos de usuarios",
+        "confirmado": false,
+        "nota": "23.259 registros asociados a kits que suplantaban a Correos de Chile, según GBHackers citando a Hunt.io"
+      }
+    ],
+    "riesgo": "",
+    "riesgo_nota": "",
+    "notas": "El informe original de Hunt.io no se pudo abrir directamente (la conexión se cortó en dos intentos); todo lo descrito proviene de las coberturas de Security Affairs (4 de diciembre), GBHackers (7 de diciembre) y del boletín chileno NewsChu (5 de diciembre), que lo citan. Queda por aclarar: el informe no identifica al banco, a la plataforma de pagos ni a la empresa de SMS chilenas involucradas, y no hay confirmación del Registro Civil, de Gobierno Digital ni de la ANCI; conviene oficiar o consultar a esas instituciones antes de subir el estado. Los 23.259 registros de phishing corresponden a kits que imitaban a Correos de Chile y no implican, por sí mismos, una vulneración de esa empresa. Un agregador (zerohour.day) data el reporte el 15 de diciembre, lo que no coincide con la fecha de Security Affairs (4 de diciembre). Sin logo: el caso es multiorganización, habría que decidir si se usa un ícono genérico.",
+    "sigla": ""
+  },
+  {
+    "actualiza": true,
+    "slug": "huatacondo-2026-10-29",
+    "novedad": "Al 7 de diciembre de 2026, los informes diarios del Coordinador Eléctrico Nacional seguían registrando 0,00% de disponibilidad tanto para el parque fotovoltaico Huatacondo como para su sistema de baterías, según revisó el medio especializado CiberLATAM en una nota del 11 de diciembre de 2026. Eso deja la instalación fuera de servicio por más de tres meses desde la desconexión forzada del 27 de agosto de 2026, sin que se hayan publicado hallazgos técnicos del incidente ni el informe solicitado por la Cámara de Diputados.",
+    "fuentes": [
+      {
+        "tipo": "otro",
+        "titulo": "Huatacondo sigue indisponible en la red chilena",
+        "medio": "CiberLATAM",
+        "url": "https://ciberlatam.com/noticias/huatacondo-sigue-indisponible-red-chilena",
+        "fecha": "2026-12-11"
+      }
+    ],
+    "organismos": [],
     "datos": [],
-    "notas": "La fiscal habla de «Cibercrimen» sin precisar si se refiere a la Brigada Investigadora del Cibercrimen de la PDI o a una unidad del Ministerio Público; conviene confirmarlo antes de publicar el nombre completo del organismo. Tampoco está claro si la arista investiga el presunto ciberataque como delito contra la empresa o si busca determinar el origen de los documentos difundidos en medio de la crisis ambiental por los derrames de Los Bronces. La empresa sigue sin confirmar filtración de datos."
+    "notas": "La novedad es solo la continuidad de la indisponibilidad: el dato duro (0,00% de disponibilidad al 7 de diciembre) sale de los informes diarios del Coordinador Eléctrico Nacional, que CiberLATAM cita pero que no revisé directamente. No encontré, en diciembre, respuesta del Coordinador ni del titular de la planta a los oficios de la Cámara de Diputados."
   }
 ]
