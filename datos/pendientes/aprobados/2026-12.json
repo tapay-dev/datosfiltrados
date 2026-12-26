@@ -1,250 +1,82 @@
 [
   {
-    "slug": "conaf-2026-12-22",
-    "organizacion": "Corporación Nacional Forestal (CONAF)",
-    "sector": "Sector público",
-    "fecha": "2026-12-22",
+    "slug": "workmate-itvis-2026-12-25",
+    "organizacion": "Workmate SpA e ITVis SpA (plataforma de acreditación SUCAL)",
+    "sector": "Tecnología",
+    "fecha": "2026-12-25",
     "fecha_incidente": null,
-    "tipo": "filtracion",
+    "tipo": "ransomware",
     "estado": "por_confirmar",
-    "titulo": "Alerta atribuye al actor «Korruptex» una filtración de registros de CONAF",
-    "resumen": "Una plataforma de inteligencia de amenazas alertó que el actor «Korruptex» amenazaba con publicar más de 46.000 registros de la Corporación Nacional Forestal, y un analista citado por la prensa afirmó que el mismo actor ya había difundido datos de trabajadores del servicio. CONAF no se ha pronunciado y no hay confirmación de una intrusión a sus sistemas.",
-    "detalle": "Según el sitio especializado Magno Security, el 21 de diciembre de 2026 —un día antes de la alerta por la supuesta filtración de documentos de Anglo American— una plataforma de seguimiento de filtraciones difundió un aviso que atribuía al actor «Korruptex» la amenaza de publicar más de 46.000 registros de CONAF. El mismo sitio subraya que la alerta se presentó como presunta y sin confirmar, y que no se acompañó evidencia que respaldara la afirmación.\n\nEl 24 de diciembre de 2026, G5noticias publicó un artículo basado en el análisis de Fernando Lagos, CEO de la firma chilena NIVEL4, en el que se señala que antes de Anglo American el mismo actor se había atribuido la difusión de datos de autoridades chilenas y de trabajadores de la Corporación Nacional Forestal. Según ese análisis, el canal de Telegram desde el que opera «Korruptex» fue creado el 2 de diciembre de 2026 y el 23 de diciembre abrió una consulta entre sus seguidores para elegir nuevos objetivos en Chile, Perú y otros países.\n\nHasta el 25 de diciembre de 2026 no hay pronunciamiento de CONAF, ni constancia pública de una notificación de la ANCI, ni verificación independiente del material. Tampoco se ha publicado el tipo de datos que contendrían los registros mencionados en la alerta.",
-    "datos_expuestos": "La alerta citada por Magno Security habla de más de 46.000 registros de CONAF, sin detallar su contenido. G5noticias, citando a NIVEL4, menciona datos de trabajadores del servicio. Ninguna de las dos afirmaciones está verificada.",
+    "titulo": "Grupo Ammit reclama un ataque a Workmate e ITVis, operadoras de la plataforma SUCAL",
+    "resumen": "Según la firma de inteligencia de amenazas DeXpose, el grupo de ransomware Ammit se atribuyó el 25 de diciembre de 2026 un ataque contra las empresas chilenas Workmate e ITVis, proveedoras de servicios TI y operadoras de la plataforma de acreditación laboral SUCAL. Las compañías no se han pronunciado y ninguna fuente independiente ha verificado una intrusión ni el alcance de los datos involucrados.",
+    "detalle": "El 25 de diciembre de 2026, el blog de inteligencia de amenazas DeXpose informó que el grupo de ransomware Ammit publicó en su sitio de extorsión a «Workmate + ITVis» (workmate.cl), a la que describe como una proveedora chilena de servicios TI, y amenazó con difundir información sensible si la empresa no iniciaba negociaciones. Según el mismo reporte, se trata de un grupo de aparición reciente, por lo que la afirmación debe tomarse con cautela mientras no exista verificación independiente.\n\nWorkmate SpA, junto a ITVis SpA, opera SUCAL, la plataforma de acreditación y control laboral que, según las propias comunicaciones de la empresa, implementó Codelco para acreditar a trabajadores de empresas contratistas. Ese rol es relevante porque las plataformas de acreditación de contratistas concentran documentación personal de miles de trabajadores de faenas mineras.\n\nA la fecha de este registro no hay comunicado de Workmate ni de ITVis, no hay cobertura de prensa chilena ni de los medios especializados que siguen habitualmente estos casos, y tampoco se conocen pronunciamientos de Codelco ni de la Agencia Nacional de Ciberseguridad. No está confirmado que haya existido una intrusión ni qué información, si alguna, fue extraída.",
+    "datos_expuestos": "No hay inventario verificado de datos. El grupo afirma tener información sensible de la plataforma y amenaza con publicarla, sin que ninguna fuente independiente lo haya comprobado.",
     "afectados": null,
-    "respuesta": "CONAF no ha emitido declaraciones públicas sobre el caso hasta el 25 de diciembre de 2026.",
+    "respuesta": "Ni Workmate ni ITVis han emitido comunicados públicos sobre el caso al 26 de diciembre de 2026. Workmate mantiene publicada en su sitio su recertificación ISO/IEC 27001:2022, pero no ha hecho referencia a un incidente.",
     "fuentes": [
       {
-        "tipo": "prensa",
-        "titulo": "Experto en ciberseguridad advierte: autor de ciber ataque a Anglo American ya busca nuevos objetivos",
-        "medio": "G5noticias",
-        "url": "https://g5noticias.cl/2026/12/24/experto-en-ciberseguridad-advierte-autor-de-ciber-ataque-a-anglo-american-ya-busca-nuevos-objetivos/",
-        "fecha": "2026-12-24"
+        "tipo": "oficial",
+        "titulo": "SUCAL: Workmate y Codelco transforman el proceso de acreditación laboral con innovadora plataforma",
+        "medio": "Workmate",
+        "url": "https://www.workmate.cl/sucal-workmate-y-codelco-transforman-el-proceso-de-acreditacion-laboral-con-innovadora-plataforma/",
+        "fecha": null
       },
       {
         "tipo": "otro",
-        "titulo": "Presunto hackeo a Anglo American expondría documentos, RUT y firmas",
-        "medio": "Magno Security",
-        "url": "https://magnosecurity.com/hackeo-anglo-american-los-bronces/",
-        "fecha": "2026-12-22"
+        "titulo": "Ammit Ransomware Strikes Workmate + ITVis in Chile",
+        "medio": "DeXpose",
+        "url": "https://www.dexpose.io/ammit-ransomware-strikes-workmate-itvis-in-chile/",
+        "fecha": "2026-12-25"
       }
     ],
     "organismos": [
       {
-        "nombre": "NIVEL4",
-        "rol": "Su CEO, Fernando Lagos, analizó las publicaciones del canal del actor y atribuyó a «Korruptex» la difusión previa de datos de trabajadores de CONAF, según G5noticias",
-        "confirmado": false
-      },
-      {
-        "nombre": "Vecert",
-        "rol": "Plataforma de seguimiento de filtraciones que difundió la alerta preventiva sobre los supuestos registros de CONAF, según Magno Security",
+        "nombre": "Codelco",
+        "rol": "Mandante de la plataforma SUCAL, según las comunicaciones de Workmate; no se ha pronunciado sobre el supuesto ataque",
         "confirmado": false
       }
     ],
-    "datos": [
-      {
-        "dato": "Registros de trabajadores de CONAF (tipo de datos no detallado)",
-        "confirmado": false,
-        "nota": "Según la alerta de Vecert citada por Magno Security (más de 46.000 registros) y el análisis de NIVEL4 difundido por G5noticias; CONAF no se ha pronunciado"
-      }
-    ],
+    "datos": [],
     "riesgo": "",
     "riesgo_nota": "",
-    "sigla": "CONAF",
-    "notas": "Caso débilmente documentado: la única cobertura es de un medio digital pequeño (G5noticias, 24 de diciembre) y de un blog de ciberseguridad (Magno Security, 22 de diciembre), y ambos se apoyan en publicaciones del propio actor y en alertas de plataformas de inteligencia. No se revisó el canal de Telegram del actor. Falta por saber: si la ANCI notificó a CONAF, si el material existe y es auténtico, qué datos contiene y si el origen es un sistema de CONAF o de un tercero (en el caso de Anglo American, NIVEL4 apunta a una plataforma de proveedor). G5noticias también menciona una supuesta difusión previa de «datos de autoridades chilenas», sin más detalle: podría corresponder a otro caso que convendría rastrear. Revisar si CONAF tiene logo en static/logos/logos.tsv; si no, queda anotado para revisión (no se descargó ninguno)."
-  },
-  {
-    "slug": "fonasa-2026-12-20",
-    "organizacion": "Fondo Nacional de Salud (Fonasa)",
-    "sector": "Salud",
-    "fecha": "2026-12-20",
-    "fecha_incidente": null,
-    "tipo": "otro",
-    "estado": "por_confirmar",
-    "titulo": "Reportan falla en MiFonasa que permitía entrar a cuentas solo con el RUT",
-    "resumen": "Un boletín especializado informó que un investigador reportó a la ANCI una falla crítica en la sucursal virtual MiFonasa que permitía saltarse la autenticación con ClaveÚnica e ingresar con solo el RUT de un beneficiario. Según el mismo boletín, el CSIRT Nacional validó la vulnerabilidad y notificó a Fonasa para su mitigación.",
-    "detalle": "El boletín chileno NewsChu informó el 20 de diciembre de 2026 que un investigador de seguridad, conocido en X como NicoTorresDev, detectó una vulnerabilidad crítica en la Sucursal Virtual de Fonasa (MiFonasa) que permitía eludir la autenticación con ClaveÚnica y acceder al portal de cualquier beneficiario usando únicamente su RUT. Según la publicación, el hallazgo fue reportado en septiembre de 2026 por el canal de reporte ciudadano de la ANCI y no era el primer aviso del mismo investigador sobre plataformas de Fonasa.\n\nDe acuerdo con el boletín, la ANCI y el CSIRT Nacional validaron la vulnerabilidad y notificaron a Fonasa para su mitigación inmediata. La publicación dimensiona el alcance potencial en los datos personales de cerca de 17 millones de personas afiliadas al seguro público, pero no indica que la falla haya sido explotada por terceros ni que se hayan extraído datos, y tampoco precisa la fecha en que quedó corregida.\n\nHasta el 25 de diciembre de 2026 no hay pronunciamiento público de Fonasa ni de la ANCI sobre este reporte, ni cobertura en medios de prensa generales.",
-    "datos_expuestos": "Según el boletín, la falla habría permitido ingresar a la cuenta de cualquier beneficiario con solo su RUT, lo que expone la información de afiliación y de trámites de salud que la plataforma muestra. No consta que alguien distinto del investigador haya accedido a esos datos.",
-    "afectados": null,
-    "respuesta": "Fonasa no ha emitido declaraciones públicas sobre este reporte. Según NewsChu, el servicio fue notificado por la ANCI y el CSIRT Nacional para mitigar la falla.",
-    "fuentes": [
-      {
-        "tipo": "otro",
-        "titulo": "NewsChu – Boletín Informativo 10",
-        "medio": "NewsChu",
-        "url": "https://newschu.substack.com/p/newschu-boletin-informativo-10",
-        "fecha": "2026-12-20"
-      }
-    ],
-    "organismos": [
-      {
-        "nombre": "Agencia Nacional de Ciberseguridad (ANCI) / CSIRT Nacional",
-        "rol": "Recibió el reporte del investigador por su canal de reporte ciudadano, validó la vulnerabilidad y notificó a Fonasa para su mitigación, según NewsChu",
-        "confirmado": false
-      }
-    ],
-    "datos": [
-      {
-        "dato": "RUT (usado como único factor para ingresar a la cuenta)",
-        "confirmado": false,
-        "nota": "Según el boletín NewsChu, que describe la falla reportada por el investigador"
-      },
-      {
-        "dato": "Información de la cuenta de un beneficiario en MiFonasa (datos de afiliación y trámites de salud)",
-        "confirmado": false,
-        "nota": "Según NewsChu; no hay detalle de qué campos quedaban visibles ni confirmación de Fonasa"
-      }
-    ],
-    "riesgo": "bajo",
-    "riesgo_nota": "Es una vulnerabilidad reportada por un investigador y, según el boletín, notificada para su mitigación: no consta que haya sido explotada ni que se hayan extraído datos de personas, por lo que la cifra de 17 millones de beneficiarios describe una exposición potencial y no afectados.",
     "sigla": "",
-    "notas": "La única fuente es el boletín NewsChu del 20 de diciembre de 2026; el reporte original circuló en la cuenta de X del investigador, que no se usa como fuente ni se citó. No hay confirmación de Fonasa ni de la ANCI, ni cobertura en prensa general, y no se sabe cuándo quedó corregida la falla ni si hubo accesos de terceros. El hallazgo es de septiembre de 2026, pero se hizo público en diciembre; si se prefiere fechar por el incidente, habría que ajustar. Caso distinto de fonasa-2026-05-02 (anomalía desmentida) y de fonasa-2023-02-27."
+    "notas": "Caso débilmente respaldado: la única fuente que no es el propio grupo es el blog de DeXpose, una empresa de monitoreo que replica reclamos de sitios de extorsión. No encontré cobertura de prensa chilena ni de medios especializados (Security-CHU, CiberLATAM, NIVEL4) ni comunicado de las empresas. Recomiendo no publicar hasta tener una segunda fuente o una respuesta de Workmate/ITVis.\n\nLos rastreadores de filtraciones listan cifras detalladas atribuidas al grupo (cientos de miles de trabajadores con RUT, documentos de identidad, contratos y datos bancarios). No las incluí porque provienen del propio reclamo difundido en el sitio de extorsión y no están verificadas; si el usuario quiere consignarlas, deberían ir atribuidas explícitamente al grupo.\n\nEl vínculo con el caso anglo-american-los-bronces-2026-12-22 (NIVEL4 sostiene que el material salió de la plataforma de un proveedor de documentación de contratistas, no identificada) es solo una hipótesis mía: no hay ninguna fuente que relacione ambos hechos.\n\nLogos: ni Workmate ni ITVis figuran en static/logos/logos.tsv; queda anotado para revisión, sin descargar nada.\n\nFuera del período consultado, pero sin ficha en el registro: Isapre Consalud (reclamo de Qilin, 2026-11-02, según CiberLATAM), Factotal S.A. (SafePay, 2026-11-21, datos publicados el 24 según Security-CHU), ANWO S.A. (SafePay, 2026-10-05, según NewsChu), Convertech S.A. (Qilin, 2026-11-30, según CiberLATAM) y la condena a un cabo de la FACh por filtrar un manual secreto del F-16 (pública el 2026-11-27, BioBioChile). Por si el usuario quiere cubrirlos en una pasada de noviembre.\n\nTambién quedó sin ficha, por falta de organización nombrada, la explotación de la falla NemesIIS (CVE-2026-142748): BioBioChile informó el 15 de diciembre de 2026, citando a CronUp, al menos tres intrusiones a empresas chilenas de minería, agricultura y logística, cuyos nombres la firma mantiene en reserva. Lo mismo con el fallo de la Corte Suprema del 24 de diciembre de 2026 que confirmó el pago de $326.445.357 a una productora de eventos por 82 transferencias fraudulentas no detectadas: ni Diario Constitucional ni el Poder Judicial identifican al banco."
   },
   {
     "actualiza": true,
-    "slug": "anglo-american-los-bronces-2026-12-22",
-    "novedad": "El 24 de diciembre de 2026, la firma chilena NIVEL4 informó que el actor «Korruptex» publicó en Telegram cerca de 20 GB en dos archivos comprimidos, con más de 11.000 documentos atribuidos a Anglo American, entre ellos documentos escaneados, planes de emergencia, RUT, correos electrónicos y firmas. Según el análisis de su CEO, Fernando Lagos, el material no provendría de la red interna ni de los servidores de la minera, sino de la plataforma de un proveedor donde contratistas almacenan documentación: el propio actor publicó credenciales de acceso a ese sistema. G5noticias, que recogió ese análisis el mismo día, menciona más de 3.000 contraseñas expuestas y añade que el canal del actor fue creado el 2 de diciembre, que el 23 de diciembre abrió una consulta entre sus seguidores para elegir nuevos objetivos en Chile y Perú, y que el 24 difundió un video presentándose como un movimiento contra la corrupción en Latinoamérica.\n\nEl 24 de diciembre de 2026, el medio Reportea publicó un reportaje basado en más de 8.200 documentos internos del material difundido (unos 14,5 GB, fechados en su mayoría entre 2018 y 2026), entre ellos un informe interno sobre un incidente ambiental de enero de 2019 en que unos 408.000 litros habrían llegado al río Colina. Según el medio, Anglo American no respondió las preguntas que le envió para ese reportaje. La compañía sigue sin confirmar públicamente una filtración de datos.",
-    "datos_expuestos": "El material difundido incluiría, según NIVEL4 y los sitios especializados, documentos internos y escaneados, planes de emergencia, RUT, correos electrónicos y firmas de trabajadores y contratistas, además de credenciales de acceso a la plataforma de un proveedor. Nada de esto ha sido confirmado por la empresa.",
-    "fuentes": [
-      {
-        "tipo": "otro",
-        "titulo": "Publican casi 20 GB de documentos atribuidos a Anglo American",
-        "medio": "NIVEL4 Labs",
-        "url": "https://blog.nivel4.com/ciberamenazas/publican-documentos-atribuidos-anglo-american",
-        "fecha": "2026-12-24"
-      },
-      {
-        "tipo": "otro",
-        "titulo": "Anglo American investiga evento de ciberseguridad alertado por la ANCI",
-        "medio": "NIVEL4 Labs",
-        "url": "https://blog.nivel4.com/incidente/anglo-american-investiga-evento-ciberseguridad",
-        "fecha": "2026-12-23"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Experto en ciberseguridad advierte: autor de ciber ataque a Anglo American ya busca nuevos objetivos",
-        "medio": "G5noticias",
-        "url": "https://g5noticias.cl/2026/12/24/experto-en-ciberseguridad-advierte-autor-de-ciber-ataque-a-anglo-american-ya-busca-nuevos-objetivos/",
-        "fecha": "2026-12-24"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "No solo el Mapocho: hackeo a Anglo American expone episodio de rebalse de más de 400.000 litros de agua contaminada en Colina",
-        "medio": "Reportea",
-        "url": "https://reportea.cl/2026/12/24/no-solo-el-mapocho-hackeo-a-anglo-american-expone-episodio-de-rebalse-de-mas-de-400-000-litros-de-agua-contaminada-en-colina/",
-        "fecha": "2026-12-24"
-      },
-      {
-        "tipo": "otro",
-        "titulo": "Presunto hackeo a Anglo American expondría documentos, RUT y firmas",
-        "medio": "Magno Security",
-        "url": "https://magnosecurity.com/hackeo-anglo-american-los-bronces/",
-        "fecha": "2026-12-22"
-      }
-    ],
-    "organismos": [
-      {
-        "nombre": "NIVEL4",
-        "rol": "Analizó el material publicado y sostiene que el origen sería la plataforma de un proveedor y no los sistemas de la minera",
-        "confirmado": false
-      },
-      {
-        "nombre": "Proveedor no identificado (plataforma de documentación de contratistas)",
-        "rol": "Plataforma desde la que habría salido el material, según el análisis de NIVEL4; no ha sido identificada ni se ha pronunciado",
-        "confirmado": false
-      }
-    ],
-    "datos": [
-      {
-        "dato": "RUT de trabajadores y contratistas",
-        "confirmado": false,
-        "nota": "Según NIVEL4 y Magno Security, a partir del material difundido por el actor"
-      },
-      {
-        "dato": "Correos electrónicos",
-        "confirmado": false,
-        "nota": "Según NIVEL4 y Magno Security"
-      },
-      {
-        "dato": "Firmas (escaneadas o digitalizadas)",
-        "confirmado": false,
-        "nota": "Según NIVEL4 y Magno Security"
-      },
-      {
-        "dato": "Credenciales de acceso a la plataforma de un proveedor (más de 3.000 contraseñas, según G5noticias)",
-        "confirmado": false,
-        "nota": "Según el análisis de NIVEL4 citado por G5noticias"
-      },
-      {
-        "dato": "Documentos internos de la operación, incluidos planes de emergencia e informes de incidentes ambientales",
-        "confirmado": false,
-        "nota": "Según NIVEL4 y el reportaje de Reportea del 24 de diciembre de 2026"
-      }
-    ],
-    "riesgo": "",
-    "riesgo_nota": "",
-    "notas": "Las cifras del volumen difieren según la fuente: NIVEL4 habla de unos 20 GB y más de 11.000 documentos; Reportea, de 14,5 GB y más de 8.200 documentos (probablemente el subconjunto que revisó). El origen en una plataforma de proveedor es una hipótesis de NIVEL4, no una conclusión oficial, y el proveedor no está identificado. Anglo American no ha confirmado la filtración ni respondió a Reportea. No se revisó el canal de Telegram del actor ni se accedió al material."
-  },
-  {
-    "actualiza": true,
-    "slug": "latam-airlines-2026-12-15",
-    "resumen": "Entre el 14 y el 18 de diciembre de 2026, el sitio web y la aplicación de LATAM Airlines presentaron intermitencias que dejaron sin servicio la compra de pasajes, el check-in en línea y LATAM Pass en Chile, Perú, Colombia y Brasil. El 18 de diciembre la compañía informó que restableció sus sistemas críticos tras una «restauración controlada» y aseguró que las cuentas y millas de sus clientes están protegidas, sin explicar la causa de las fallas.",
-    "respuesta": "LATAM sostuvo durante el episodio que sus vuelos seguían operando con normalidad y recomendó anticipar la llegada al aeropuerto. El 18 de diciembre de 2026 comunicó el restablecimiento de todos sus sistemas críticos, dijo que por precaución había iniciado un proceso de restauración controlada de los sistemas involucrados, afirmó que en ningún momento se vio afectada la seguridad de las operaciones ni de los clientes y pidió disculpas por las molestias. No informó la causa, el número de usuarios afectados ni si todos sus canales digitales quedaron plenamente operativos.",
-    "novedad": "El 18 de diciembre de 2026 LATAM comunicó que había restablecido todos sus sistemas críticos tras las intermitencias de los días anteriores. Según el comunicado recogido por la prensa, la compañía inició «por precaución» un proceso de restauración controlada de los sistemas involucrados para asegurar su funcionamiento, afirmó que en ningún momento se vio comprometida la seguridad de las operaciones ni de los clientes y pidió a los usuarios tener «la tranquilidad de que tu cuenta, tus millas LATAM Pass y todos tus beneficios están seguros». El mismo día, según medios especializados en aviación, envió a sus clientes un correo firmado por el gerente general de LATAM Pass con el estado de los servicios y de las cuentas del programa.\n\nLa empresa no explicó qué originó las fallas, cuántos usuarios se vieron afectados ni si todos sus canales digitales recuperaron por completo la normalidad, por lo que sigue sin haber confirmación de que el episodio tuviera origen en un ciberataque.",
+    "slug": "grupo-defensa-2026-05-14",
+    "novedad": "El 9 de diciembre de 2026, una operación internacional coordinada por Europol y Eurojust, bautizada «Operación Dystopia», desarticuló la infraestructura del grupo de ransomware Akira, el mismo que atacó a Grupo Defensa. Según Security Affairs y BleepingComputer, las policías de trece países interrumpieron o incautaron más de 300 servidores y dominios, obtuvieron copias forenses de más de 750 servidores, se incautaron de unos 3 millones de euros en criptomonedas y efectivo, y detuvieron en Rumania a un sospechoso acusado de operar el servicio de hosting a prueba de balas que usaba la banda. El anuncio público se hizo a mediados de diciembre de 2026.\n\nDe acuerdo con la misma cobertura, la investigación estima que Akira extorsionó cerca de 355 millones de euros desde marzo de 2023 y afectó a más de 12.000 organizaciones en el mundo. La operación apunta al grupo atacante y no modifica lo informado sobre el incidente de Grupo Defensa, que no ha hecho nuevas declaraciones públicas.",
     "fuentes": [
       {
         "tipo": "prensa",
-        "titulo": "Latam restablece sistemas críticos tras fallas en sus canales digitales",
-        "medio": "Emisora Atlántico",
-        "url": "https://emisoraatlantico.com.co/economia/latam-restablece-sistemas-criticos-tras-fallas-en-sus-canales-digitales/",
-        "fecha": "2026-12-18"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Latam normaliza sistema e assegura proteção de contas e milhas",
-        "medio": "Panrotas",
-        "url": "https://www.panrotas.com.br/aviacao/empresas/2026/12/latam-normaliza-sistema-e-assegura-protecao-de-contas-e-milhas_234646.html",
-        "fecha": "2026-12-18"
-      }
-    ],
-    "organismos": [],
-    "datos": [],
-    "riesgo": "",
-    "riesgo_nota": "",
-    "notas": "No encontré cobertura chilena del comunicado de cierre del 18 de diciembre: las notas revisadas son de medios colombianos y brasileños de aviación (Emisora Atlántico, Panrotas; también Aeroin, que no pude abrir). Si se quiere una fuente chilena o el comunicado propio de LATAM, convendría buscarlo en el sitio de prensa de la aerolínea. Sigue sin aclararse la causa de las fallas, por lo que el estado se mantiene en «por_confirmar»."
-  },
-  {
-    "actualiza": true,
-    "slug": "afp-cuprum-2026-12-11",
-    "resumen": "El sitio web y el centro telefónico de AFP Cuprum estuvieron varios días sin servicio mientras su matriz estadounidense, Principal, enfrentaba un incidente de seguridad detectado el 2 de diciembre de 2026. El 15 de diciembre Principal informó que sus sistemas centrales volvieron a estar en línea y, según Investing.com, señaló que su investigación no encontró impacto en los datos ni en las cuentas de los clientes. El vínculo con la caída en Chile no está confirmado oficialmente.",
-    "respuesta": "AFP Cuprum informó que su sitio seguía temporalmente indisponible mientras su centro telefónico operaba, y habilitó una guía de trámites y contactos alternativos para sus afiliados. Su matriz, Principal, comunicó el 15 de diciembre de 2026 que había restablecido las capacidades centrales para clientes y que, según su investigación, no hubo impacto en los datos ni en las cuentas.",
-    "novedad": "Según Insurance Journal, Principal Financial Group identificó la actividad sospechosa la noche del 2 de diciembre de 2026 y al día siguiente desconectó los sistemas de cara a clientes para proteger sus datos y cuentas. El 15 de diciembre de 2026, tras cerca de dos semanas de interrupción, su CEO, Deanna Strable, comunicó que las capacidades centrales para clientes estaban restablecidas y que todos los usuarios podían iniciar sesión y ver sus saldos; Investing.com informó que la compañía sostuvo que su investigación no encontró impacto en los datos ni en las cuentas y que los ahorros previsionales seguían seguros e invertidos. Insurance Journal agregó que Fitch Ratings advirtió que una eventual exposición de datos podría incidir en las clasificaciones de la empresa.\n\nNo hay información pública sobre la fecha exacta en que AFP Cuprum restableció su sitio web en Chile, ni un pronunciamiento de la administradora o de la Superintendencia de Pensiones sobre el resultado del oficio enviado el 9 de diciembre.",
-    "fuentes": [
-      {
-        "tipo": "prensa",
-        "titulo": "Principal Financial Restores Systems After Nearly Two-Week Cyber Disruption",
-        "medio": "Insurance Journal",
-        "url": "https://www.insurancejournal.com/news/national/2026/12/15/895965.htm",
-        "fecha": "2026-12-15"
-      },
-      {
-        "tipo": "prensa",
-        "titulo": "Principal Financial restaura el acceso de clientes tras un ciberataque",
-        "medio": "Investing.com",
-        "url": "https://es.investing.com/news/stock-market-news/principal-financial-restaura-el-acceso-de-clientes-tras-un-ciberataque-3964771",
+        "titulo": "Akira ransomware gang disrupted: one arrest and EUR 3 million seized",
+        "medio": "Security Affairs",
+        "url": "https://securityaffairs.com/205549/cyber-crime/akira-ransomware-gang-disrupted-one-arrest-and-eur-3-million-seized.html",
         "fecha": "2026-12-14"
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+        "medio": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+        "fecha": null
+      },
+      {
+        "tipo": "prensa",
+        "titulo": "Operación Dystopia: Ransomware Akira is dead",
+        "medio": "Segu-Info",
+        "url": "https://blog.segu-info.com.ar/2026/12/operacion-dystopia-ransomware-akira-is.html",
+        "fecha": null
       }
     ],
     "organismos": [
       {
-        "nombre": "Fitch Ratings",
-        "rol": "Advirtió que una eventual exposición de datos por el incidente podría afectar las clasificaciones de Principal, según Insurance Journal",
+        "nombre": "Europol y Eurojust",
+        "rol": "Coordinaron la «Operación Dystopia», que desarticuló la infraestructura de Akira el 9 de diciembre de 2026",
         "confirmado": false
       }
     ],
     "datos": [],
-    "riesgo": "",
-    "riesgo_nota": "",
-    "notas": "Las declaraciones sobre el restablecimiento y la ausencia de impacto en datos son de Principal (Estados Unidos) y se refieren a sus clientes globales; ninguna fuente chilena confirma qué pasó con los datos de afiliados de AFP Cuprum ni cuándo volvió a operar su sitio. Investing.com fecha el anuncio el 14 de diciembre e Insurance Journal el 15; ambas describen la misma comunicación de la CEO. Queda pendiente el resultado del oficio de la Superintendencia de Pensiones."
+    "notas": "La novedad es sobre el grupo atacante, no sobre Grupo Defensa: inclúyela solo si al sitio le sirve ese contexto en la ficha. La cobertura internacional (Security Affairs, BleepingComputer, The Hacker News, Segu-Info) no menciona víctimas chilenas; el resumen de portada de Magno Security afirma que Akira atacó al menos a seis organizaciones en Chile, pero no pude verificar esa cifra en un artículo citable, así que no la incluí. Tampoco está confirmado el efecto de la operación sobre los datos de Grupo Defensa; varios reportes señalan que el sitio de filtraciones del grupo siguió en línea tras el operativo. No verifiqué la fecha exacta de publicación del artículo de BleepingComputer ni el de Segu-Info."
   }
 ]
